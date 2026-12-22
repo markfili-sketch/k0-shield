@@ -1,0 +1,240 @@
+{
+ "pilot": false,
+ "books listed": 1263,
+ "stores": 876,
+ "5 books in common, 0.3 the same": {
+  "groups of two or more": 10,
+  "stores in them": 135,
+  "largest": 113,
+  "development books": {
+   "books": 1163,
+   "one store at random": 0.66039,
+   "counting voices (N)": 0.86314,
+   "counting origins (U)": 0.67178,
+   "gain": -0.19136,
+   "gain_low": -0.21253,
+   "gain_high": -0.17003,
+   "books better": 13,
+   "books worse": 292,
+   "placebo, mean": 0.8606,
+   "placebo, 95% below": 0.8673,
+   "some store is right": 0.97163
+  },
+  "test books": {
+   "books": 100,
+   "one store at random": 0.61806,
+   "counting voices (N)": 0.8,
+   "counting origins (U)": 0.59083,
+   "gain": -0.20917,
+   "gain_low": -0.295,
+   "gain_high": -0.12417,
+   "books better": 5,
+   "books worse": 28,
+   "placebo, mean": 0.79993,
+   "placebo, 95% below": 0.82342,
+   "some store is right": 0.97
+  }
+ },
+ "5 books in common, 0.5 the same": {
+  "groups of two or more": 14,
+  "stores in them": 106,
+  "largest": 40,
+  "development books": {
+   "books": 1163,
+   "one store at random": 0.66039,
+   "counting voices (N)": 0.86314,
+   "counting origins (U)": 0.84784,
+   "gain": -0.01531,
+   "gain_low": -0.02436,
+   "gain_high": -0.00674,
+   "books better": 22,
+   "books worse": 49,
+   "placebo, mean": 0.86268,
+   "placebo, 95% below": 0.86552,
+   "some store is right": 0.97163
+  },
+  "test books": {
+   "books": 100,
+   "one store at random": 0.61806,
+   "counting voices (N)": 0.8,
+   "counting origins (U)": 0.7975,
+   "gain": -0.0025,
+   "gain_low": -0.0475,
+   "gain_high": 0.0425,
+   "books better": 5,
+   "books worse": 5,
+   "placebo, mean": 0.80018,
+   "placebo, 95% below": 0.81,
+   "some store is right": 0.97
+  }
+ },
+ "5 books in common, 0.8 the same": {
+  "groups of two or more": 14,
+  "stores in them": 73,
+  "largest": 17,
+  "development books": {
+   "books": 1163,
+   "one store at random": 0.66039,
+   "counting voices (N)": 0.86314,
+   "counting origins (U)": 0.86113,
+   "gain": -0.00201,
+   "gain_low": -0.00917,
+   "gain_high": 0.00487,
+   "books better": 23,
+   "books worse": 24,
+   "placebo, mean": 0.86289,
+   "placebo, 95% below": 0.86443,
+   "some store is right": 0.97163
+  },
+  "test books": {
+   "books": 100,
+   "one store at random": 0.61806,
+   "counting voices (N)": 0.8,
+   "counting origins (U)": 0.8275,
+   "gain": 0.0275,
+   "gain_low": -0.005,
+   "gain_high": 0.065,
+   "books better": 6,
+   "books worse": 2,
+   "placebo, mean": 0.80028,
+   "placebo, 95% below": 0.805,
+   "some store is right": 0.97
+  }
+ },
+ "10 books in common, 0.3 the same": {
+  "groups of two or more": 13,
+  "stores in them": 87,
+  "largest": 50,
+  "development books": {
+   "books": 1163,
+   "one store at random": 0.66039,
+   "counting voices (N)": 0.86314,
+   "counting origins (U)": 0.81889,
+   "gain": -0.04425,
+   "gain_low": -0.05741,
+   "gain_high": -0.03175,
+   "books better": 26,
+   "books worse": 97,
+   "placebo, mean": 0.86278,
+   "placebo, 95% below": 0.86572,
+   "some store is right": 0.97163
+  },
+  "test books": {
+   "books": 100,
+   "one store at random": 0.61806,
+   "counting voices (N)": 0.8,
+   "counting origins (U)": 0.76583,
+   "gain": -0.03417,
+   "gain_low": -0.08667,
+   "gain_high": 0.015,
+   "books better": 6,
+   "books worse": 10,
+   "placebo, mean": 0.80012,
+   "placebo, 95% below": 0.81,
+   "some store is right": 0.97
+  }
+ },
+ "10 books in common, 0.5 the same": {
+  "groups of two or more": 15,
+  "stores in them": 70,
+  "largest": 18,
+  "development books": {
+   "books": 1163,
+   "one store at random": 0.66039,
+   "counting voices (N)": 0.86314,
+   "counting origins (U)": 0.85901,
+   "gain": -0.00413,
+   "gain_low": -0.01175,
+   "gain_high": 0.00321,
+   "books better": 24,
+   "books worse": 29,
+   "placebo, mean": 0.86296,
+   "placebo, 95% below": 0.86357,
+   "some store is right": 0.97163
+  },
+  "test books": {
+   "books": 100,
+   "one store at random": 0.61806,
+   "counting voices (N)": 0.8,
+   "counting origins (U)": 0.8025,
+   "gain": 0.0025,
+   "gain_low": -0.0375,
+   "gain_high": 0.045,
+   "books better": 5,
+   "books worse": 5,
+   "placebo, mean": 0.79997,
+   "placebo, 95% below": 0.805,
+   "some store is right": 0.97
+  }
+ },
+ "10 books in common, 0.8 the same": {
+  "groups of two or more": 15,
+  "stores in them": 53,
+  "largest": 10,
+  "development books": {
+   "books": 1163,
+   "one store at random": 0.66039,
+   "counting voices (N)": 0.86314,
+   "counting origins (U)": 0.86615,
+   "gain": 0.00301,
+   "gain_low": -0.00315,
+   "gain_high": 0.00931,
+   "books better": 26,
+   "books worse": 16,
+   "placebo, mean": 0.86302,
+   "placebo, 95% below": 0.86357,
+   "some store is right": 0.97163
+  },
+  "test books": {
+   "books": 100,
+   "one store at random": 0.61806,
+   "counting voices (N)": 0.8,
+   "counting origins (U)": 0.8275,
+   "gain": 0.0275,
+   "gain_low": -0.005,
+   "gain_high": 0.065,
+   "books better": 6,
+   "books worse": 2,
+   "placebo, mean": 0.79995,
+   "placebo, 95% below": 0.8,
+   "some store is right": 0.97
+  }
+ },
+ "20 books in common, 0.5 the same": {
+  "groups of two or more": 13,
+  "stores in them": 48,
+  "largest": 9,
+  "development books": {
+   "books": 1163,
+   "one store at random": 0.66039,
+   "counting voices (N)": 0.86314,
+   "counting origins (U)": 0.86131,
+   "gain": -0.00183,
+   "gain_low": -0.00926,
+   "gain_high": 0.0053,
+   "books better": 25,
+   "books worse": 25,
+   "placebo, mean": 0.86308,
+   "placebo, 95% below": 0.86357,
+   "some store is right": 0.97163
+  },
+  "test books": {
+   "books": 100,
+   "one store at random": 0.61806,
+   "counting voices (N)": 0.8,
+   "counting origins (U)": 0.8025,
+   "gain": 0.0025,
+   "gain_low": -0.0375,
+   "gain_high": 0.045,
+   "books better": 5,
+   "books worse": 5,
+   "placebo, mean": 0.8,
+   "placebo, 95% below": 0.8,
+   "some store is right": 0.97
+  }
+ },
+ "conditions": {
+  "origins beat voices": false,
+  "origins beat the placebo": true
+ }
+}

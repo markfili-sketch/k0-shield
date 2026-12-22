@@ -1,0 +1,112 @@
+{
+ "pilot": false,
+ "threads": 285,
+ "threads by label of the first tweet": {
+  "support": 264,
+  "deny": 11,
+  "comment": 10
+ },
+ "main": {
+  "replies": 4186,
+  "labels by people": {
+   "comment": 2978,
+   "deny": 292,
+   "query": 358,
+   "support": 558
+  },
+  "no filter": {
+   "counted by mistake": 3628,
+   "false origins": 1.0,
+   "upper end": 1.0,
+   "confirmations found": 1.0,
+   "precision": 0.1333,
+   "denials counted as confirmations": 1.0
+  },
+  "words": {
+   "counted by mistake": 1758,
+   "false origins": 0.48456,
+   "upper end": 0.50969,
+   "confirmations found": 0.62186,
+   "precision": 0.16485,
+   "denials counted as confirmations": 0.33562,
+   "denials found": 0.26027,
+   "questions found": 0.7486
+  },
+  "trained": {
+   "counted by mistake": 997,
+   "false origins": 0.27481,
+   "upper end": 0.29369,
+   "confirmations found": 0.4767,
+   "precision": 0.21061,
+   "denials counted as confirmations": 0.27055,
+   "denials found": 0.36301,
+   "questions found": 0.63687
+  },
+  "rules": {
+   "counted by mistake": 109,
+   "false origins": 0.03004,
+   "upper end": 0.04075,
+   "confirmations found": 0.10753,
+   "precision": 0.35503,
+   "denials counted as confirmations": 0.0137,
+   "denials found": 0.05137,
+   "questions found": 0.24302
+  }
+ },
+ "all threads": {
+  "replies": 4495,
+  "labels by people": {
+   "comment": 3174,
+   "deny": 328,
+   "query": 390,
+   "support": 603
+  },
+  "no filter": {
+   "counted by mistake": 3892,
+   "false origins": 1.0,
+   "upper end": 1.0,
+   "confirmations found": 1.0,
+   "precision": 0.13415,
+   "denials counted as confirmations": 1.0
+  },
+  "words": {
+   "counted by mistake": 1869,
+   "false origins": 0.48022,
+   "upper end": 0.50472,
+   "confirmations found": 0.59701,
+   "precision": 0.16151,
+   "denials counted as confirmations": 0.33841,
+   "denials found": 0.26524,
+   "questions found": 0.74359
+  },
+  "trained": {
+   "counted by mistake": 1065,
+   "false origins": 0.27364,
+   "upper end": 0.29171,
+   "confirmations found": 0.46103,
+   "precision": 0.207,
+   "denials counted as confirmations": 0.28049,
+   "denials found": 0.35061,
+   "questions found": 0.63333
+  },
+  "rules": {
+   "counted by mistake": 115,
+   "false origins": 0.02955,
+   "upper end": 0.0399,
+   "confirmations found": 0.10116,
+   "precision": 0.34659,
+   "denials counted as confirmations": 0.01829,
+   "denials found": 0.04878,
+   "questions found": 0.24359
+  }
+ },
+ "first tweets linked to an earlier one of the same event": {
+  "tweets": 261,
+  "linked": 2
+ },
+ "conditions": {
+  "false origins below 5%": true,
+  "precision above no filter": true,
+  "finds half of the confirmations": false
+ }
+}

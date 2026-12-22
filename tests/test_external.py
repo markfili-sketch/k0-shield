@@ -1,5 +1,6 @@
 """The rules of EXP-11 to EXP-13 on small invented cases. No outside data needed."""
 
+import json
 import sys
 from pathlib import Path
 
@@ -42,3 +43,28 @@ def test_origins_can_reverse_a_vote():
     assert len(set(origin.values())) == 3
     assert choose(listed["b0"], right, alone) == 0 and choose(listed["b0"], right, origin) == 1
     assert choose({"p": ("", right), "x": ("", wrong)}, right, alone) == .5
+
+
+def test_results_page_matches_the_saved_results():
+    root = Path(__file__).parents[1]
+    page = (root / "docs/results-external.md").read_text(encoding="utf-8")
+    load = lambda n: json.loads((root / f"results/exp{n}-main/analysis.json").read_text())
+    row = lambda *cells: "| " + " | ".join(cells) + " |" in page
+    percent = lambda v: f"{100 * v:.1f}%"
+    a = load(11)["main"]
+    assert a["replies"] == 4186
+    for name, arm in (("Same words, no grammar", "words"), ("Small trained classifier", "trained"),
+                      ("**Rules with spaCy**", "rules")):
+        cells = [percent(a[arm][k]) for k in ("false origins", "upper end", "confirmations found", "precision",
+                                              "denials counted as confirmations")]
+        assert row(name, *([f"**{c}**" for c in cells] if arm == "rules" else cells)), name
+    b = load(12)
+    for name, key in (("Identical text", "identical text"), ("80% of the pieces", "similarity 0.8"),
+                      ("60% of the pieces (main)", "similarity 0.6"), ("40% of the pieces", "similarity 0.4")):
+        r = b[key]
+        cells = [name, f"{r['recorded origins']:,}", f"{r['different texts']:,}",
+                 percent(r["false origins, share of recorded origins"]), f"{r['largest groups'][0]:,}"]
+        assert row(*([f"**{c}**" for c in cells] if key.endswith("0.6") else cells)), cells
+    c = load(13)["10 books in common, 0.8 the same"]
+    cells = [f"{100 * c[k]['counting origins (U)'] + 1e-9:.1f}%" for k in ("test books", "development books")]
+    assert row("**Most origins ($U$)**", *(f"**{v}**" for v in cells))
