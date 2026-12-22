@@ -22,6 +22,7 @@ jobs:
       - run: make exp4
       - run: python -m replication.check detection results/exp2-main
       - run: python -m replication.check separation results/exp4-main
+      - run: python -m replication.check early results/exp10-main
   browser:
     runs-on: ubuntu-latest
     strategy:

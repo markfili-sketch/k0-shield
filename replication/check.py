@@ -5,6 +5,7 @@ python -m replication.check spread results/exp1-main [networks]
 python -m replication.check checkers results/exp3-main [networks]
 python -m replication.check detection results/exp2-main
 python -m replication.check separation results/exp4-main
+python -m replication.check early results/exp10-main
 
 Networks are rebuilt with the project's generator, then checked by properties. Spreading and
 algebra are recomputed with replication/ only. Starting positions repeat the declared recipe.
@@ -26,6 +27,7 @@ import numpy as np
 
 from k0shield.networks import grouped
 from replication.algebra import modulo
+from replication.early import early
 from replication.origins import detection, separation
 from replication.spread import spread
 
@@ -109,29 +111,32 @@ def checker_runs(seed):
     return out
 
 
+TABLES = {"detection": (detection, 500000, 1000), "separation": (separation, 900000, 1000),
+          "early": (early, 1500000, 2000)}
+SLACK = {"both_detected": 3, "minutes_earlier_than_N": 0.2, "limit": 0.03}
+
+
 def table(pool, what, folder):
-    """EXP-2 and EXP-4: every saved number except the bootstrap intervals."""
-    seed, size = {"detection": (500000, 1000), "separation": (900000, 1000)}[what]
+    """EXP-2, EXP-4 and EXP-10: every saved number except the bootstrap intervals."""
+    function, seed, size = TABLES[what]
     with open(folder / f"{what}.csv") as file:
         saved = list(csv.DictReader(file))
-    found = {"detection": detection, "separation": separation}[what](pool, seed, size)
     compared, widest = 0, 0.0
-    for a, b in zip(saved, found, strict=True):
+    for a, b in zip(saved, function(pool, seed, size), strict=True):
         for name, value in b.items():
             if isinstance(value, str) or a[name] == "":
                 assert a[name] == value, (name, a, b)
             elif a.get("score") == "all":
-                # Two solvers of one logistic model stop at slightly different points.
+                # EXP-2 stopped its solver early: the two models differ a little.
                 gap = abs(float(a[name]) - value)
-                assert gap <= {"both_detected": 3, "minutes_earlier_than_N": 0.2, "limit": 0.03}.get(name, 0.01), (
-                    name, a, b)
+                assert gap <= SLACK.get(name, 0.01), (name, a, b)
                 if name in ("detected", "false_alarms", "echo", "quiet", "newsletter"):
                     widest = max(widest, gap)
             else:
                 assert isclose(float(a[name]), value, rel_tol=1e-5, abs_tol=1e-9), (name, a, b)
             compared += 1
     print(f"{what}: {compared} numbers agree with {folder}"
-          + (f", alarm rates of the model within {100 * widest:.1f} points" if what == "detection" else ""))
+          + (f", alarm rates of the model within {100 * widest:.1f} points" if widest else ""))
 
 
 def main():
@@ -147,7 +152,7 @@ def main():
             for a, b in zip(saved, found, strict=True):
                 assert np.allclose(a, b, rtol=1e-5, atol=1e-5), (a, b)
             print(f"{data.size} runs agree with {folder}")
-        elif what in ("detection", "separation"):
+        elif what in TABLES:
             table(pool, what, folder)
         else:
             rows = rows_of(folder / "graphs.csv.gz")

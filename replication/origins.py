@@ -100,7 +100,8 @@ def detection(pool, seed, size):
         return np.array(pool.map(minutes, [(s, kind, lost, false)
                                            for s in range(first, first + size)], chunksize=50))
     used = [0, 1, 2, 4, 5, 6]
-    learn = [values(0, k)[:, 4::5][:, :, used].reshape(-1, 6) for k in ("campaign", "echo", "quiet")]
+    learn = [values(0, k)[:, 4::5][:, :, used].reshape(-1, 6)
+             for k in ("campaign", "echo", "quiet")]
     model = logistic(np.concatenate(learn),
                      np.repeat([1.0, 0.0, 0.0], [len(v) for v in learn]))
 
@@ -108,7 +109,8 @@ def detection(pool, seed, size):
         return np.maximum.accumulate(np.dstack([v[:, :, :5], model(v[:, :, used])]), axis=1)
     out, clean = [], None
     for lost, false in LEVELS:
-        calm = np.concatenate([running(values(1, k, lost, false))[:, -1] for k in ("echo", "quiet")])
+        calm = np.concatenate([running(values(1, k, lost, false))[:, -1]
+                               for k in ("echo", "quiet")])
         same = np.array([smallest(column) for column in calm.T])
         clean = same if clean is None else clean
         found = {k: running(values(2, k, lost, false))
@@ -131,10 +133,10 @@ def detection(pool, seed, size):
     return out
 
 
-def smallest(column):
-    """Smallest observed value exceeded by at most 5% of the column."""
+def smallest(column, one_in=20):
+    """Smallest observed value that at most one episode in `one_in` exceeds."""
     for v in np.unique(column):
-        if 20 * int((column > v).sum()) <= len(column):
+        if one_in * int((column > v).sum()) <= len(column):
             return v
 
 
