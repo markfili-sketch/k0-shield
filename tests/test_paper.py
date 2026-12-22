@@ -152,6 +152,11 @@ def test_experiment_14():
     assert f"In {sum(counts.values())} news stories" in readme
 
 
+def test_experiment_15():
+    full = (ROOT / "docs/results-exp15.md").read_text()       # checked by tests/test_copies.py
+    assert "finds only 6 of 57 copies" in full and "found only 6 of the 57 copies" in PAPER
+
+
 def test_experiment_10():
     with open(ROOT / "results/exp10-main/early.csv") as file:
         rows = {(r["domain"], r["quality"], r["score"]): r for r in csv.DictReader(file)}

@@ -60,8 +60,8 @@ def ancestors(name, recorded):
 def ingest(data, language_filter=None, join_copies=False):
     """From a messages file (schemas/messages-v1.json) to an events file (events-v1.json).
 
-    join_copies: a post that repeats an earlier text becomes a copy of it, with a score. Links and
-    source names written by a person are never changed.
+    join_copies: a post that repeats an earlier text becomes a copy of it, with a score. Recorded
+    links and named sources are never changed. An origin without a name can become a copy.
     """
     if not isinstance(data, dict) or data.get("version") != 1:
         raise ValueError('unknown file version: expected "version": 1')
