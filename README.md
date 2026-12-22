@@ -32,7 +32,7 @@ We tested the idea mostly on invented data, and some parts on data of other peop
 | **Does counting sources find the truth more often than counting voices?** | Not shown. On 100 books listed by online shops: 82.8% against 80.0%, too close to tell. In 90 news stories, the number of sources did not tell true from false. |
 | **Is a reply that agrees just an echo?** | Often not. In 137 real stories, 63% of the agreeing replies cited some evidence. We had expected at most 30%. |
 | **Does counting sources raise the alarm earlier?** | Yes, but not safely. It rang about 27 minutes earlier on emails and 33 hours earlier on news. When disguised copies become more common, false alarms jump from 4% to about 25%. So the tool sets no alarm. |
-| **Can a program recognise who confirms and who denies?** | Ours cannot. It recognised only about one confirmation in nine, in English and in Italian, and no more on 4,186 real replies in English. It stays switched off. So does a rule that joins equal texts, which found 6 copies out of 57. |
+| **Can a program recognise who confirms and who denies?** | Ours cannot. It recognised only about one confirmation in nine, in English and in Italian, and no more on 4,186 real replies in English. It stays switched off. So do two rules that join equal texts, which found 6 copies out of 57 and 106 out of 423. |
 | **Does advanced mathematics (K-theory) predict how messages spread?** | No, in none of three kinds of network. On new networks of the same kind the best improvement was 0.02 points, and we had asked for at least 1. |
 
 **In short:** count sources, not reports. Write "unknown" when you do not know. Contact two sources before you trust the count.
@@ -52,7 +52,7 @@ The tool gives no scores to people, does not judge truth and takes no action by 
 
 - [Paper](paper/paper.md) ([PDF](paper/paper.pdf)): methods, numbers and figures
 - [Technical guide](docs/technical.md): use it on your own file, repeat the experiments
-- [Data of other people](docs/results-external.md): real replies, posts and book lists, and [137 news stories](docs/results-exp14.md)
+- [Data of other people](docs/external-summary.md), what is settled and what is not: real replies, posts and book lists, and [137 news stories](docs/results-exp14.md)
 - [Networks closer to real ones](docs/results-networks.md): people who differ, people who can stop
 - [The language filter](docs/language.md) and why it failed
 - [The six measures](docs/measures.md), [the model](docs/model.md), [K-theory](docs/ktheory.md), [decisions and state](docs/state.md)

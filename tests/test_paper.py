@@ -157,6 +157,12 @@ def test_experiment_15():
     assert "finds only 6 of 57 copies" in full and "found only 6 of the 57 copies" in PAPER
 
 
+def test_experiment_16():
+    full = (ROOT / "docs/results-exp16.md").read_text()       # checked by tests/test_external.py
+    assert all(n in full for n in ("25.1%", "| Partially derived | 288 |", "| 177 | 6 | 0 |"))
+    assert "106 of 423 derived stories (25.1%) and joined 6 of 177" in PAPER
+
+
 def test_experiment_10():
     with open(ROOT / "results/exp10-main/early.csv") as file:
         rows = {(r["domain"], r["quality"], r["score"]): r for r in csv.DictReader(file)}
