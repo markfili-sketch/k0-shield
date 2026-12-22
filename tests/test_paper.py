@@ -115,6 +115,31 @@ def test_experiments_6_to_9():
     assert f"{r['for good']['mean']:.1f}% must stop for good" in PAPER
 
 
+def test_experiments_6_and_11_to_13():
+    six = read("exp6-main/analysis.json")
+    span = lambda r: f"({abs(r['low']):.1f} to {abs(r['high']):.1f})"
+    many, near = six["share 0.2"]["primary cascade_k2s3"], six["share 0.1"]["primary cascade_k2s3"]
+    r = many["more triangles"]
+    assert f"add {r['mean']:.1f} points of cascades {span(r)}" in PAPER
+    r = many["longer distance"]
+    assert f"removes {-r['mean']:.1f} ({-r['high']:.1f} to {-r['low']:.1f})" in PAPER
+    r = near["longer distance"]
+    assert f"*adds* {r['mean']:.1f} points {span(r)}" in PAPER
+    assert near["more triangles"]["low"] < 0 < near["more triangles"]["high"]
+    readme = (ROOT / "README.md").read_text()
+    replies = read("exp11-main/analysis.json")["main"]
+    rules = replies["rules"]
+    assert (f"counts {100 * rules['false origins']:.1f}% of the others as confirmations (up to "
+            f"{100 * rules['upper end']:.1f}%) but finds only {100 * rules['confirmations found']:.1f}%") in PAPER
+    assert f"{replies['replies']:,} replies" in PAPER and f"{replies['replies']:,} real replies" in readme
+    posts = read("exp12-main/analysis.json")
+    main, same = posts["similarity 0.6"], posts["identical text"]
+    share = lambda r: f"{100 * r['false origins, share of recorded origins']:.1f}%"
+    for text in (f"{main['recorded origins']:,}", f"{main['largest groups'][0]:,} accounts"):
+        assert text in PAPER and text in readme
+    assert f"{share(main)} repeat the text" in PAPER and f"and {share(same)} when it must be identical" in PAPER
+
+
 def test_experiment_10():
     with open(ROOT / "results/exp10-main/early.csv") as file:
         rows = {(r["domain"], r["quality"], r["score"]): r for r in csv.DictReader(file)}

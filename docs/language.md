@@ -75,8 +75,8 @@ No person labelled anything. The reference comes from an AI writer and two **sim
 three gave the same label to all 600 sentences. People do not agree like that on irony and hints. Three copies
 of one model are close to one opinion, and sentences written to fit a label are easier to label than real ones.
 We checked file access times and found no sign that the annotators opened the answer files in the repository. For the writers' drafts
-the times cannot tell. **So these labels cannot stand in for agreement between two people**, and the
-real error on real messages is unknown. The failure does not depend on this: it would take very different
+the times cannot tell. **So these labels cannot stand in for agreement between two people**.
+On English replies labelled by people the filter fails in the same way ([EXP-11](results-external.md)). For Italian the real error is unknown. The failure does not depend on this: it would take very different
 labels to turn 12% into an acceptable share.
 
 ## Links between messages
