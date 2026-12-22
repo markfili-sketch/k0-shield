@@ -67,8 +67,32 @@ Everybody shares, then a random part of the people stops. Percentage needed to e
 
 The start is the worst case, everybody shares, and nobody gets tired in this model. So these numbers describe the rule and are not advice for a real crisis.
 
-@@EXP6@@
+## EXP-6. Triangles or distance?
+
+Four networks from each of 600 starting networks. Every person keeps the same number of ties into each group. Only the arrangement changes. Points of cascades, 98.75% intervals:
+
+| Cross-group ties | More triangles inside groups | Longer mean distance |
+|---:|---|---|
+| 10% | +0.6 (−0.3 to 1.4) | +2.3 (1.4 to 3.3) |
+| 20% | +4.0 (3.8 to 4.2) | −1.2 (−1.4 to −0.9) |
+
+1. **The two measures do different things**, and an experiment that moves both cannot tell them apart.
+2. **Triangles help at 20%**, where a message seldom gets lost between groups. Nothing is claimed at 10%, because the interval contains zero.
+3. **Distance changes sign.** A longer distance helps at 10% and harms at 20%. So "shorter distances spread more" is not a rule for messages that need two confirmations.
+
+A possible reason: networks with longer distances also have about 120 more squares, and squares let two people confirm the same message to a third across a group border. That matters most when borders are hard to cross. We did not test this reason.
+
+The effects are small and belong to small changes: about 109 to 142 more triangles, and 0.06 to 0.13 more steps. No set was left out.
 
 ## Checks
 
-@@CHECKS@@
+Networks are built once, by the project's generators, and checked by their properties. Everything after that is computed again by programs that import nothing from `k0shield` for it.
+
+| Experiment | Second implementation |
+|---|---|
+| EXP-6 | 40 sets: triangles, distance, ties of each person, 163,840 runs |
+| EXP-7 | All 1,188,000 runs |
+| EXP-8 | 300 networks with every rule, every step of the loop |
+| EXP-9 | $K_0$ and $K_1$ of all 11,100 networks: ranks, factors divisible by 2, 3 and 7, order when the determinant is not zero. Spreading on 80 |
+
+`make check` repeats them. The exploratory table of EXP-7 has no second implementation. When the determinant is zero, the exact order and the largest factor rest on FLINT alone.
