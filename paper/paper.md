@@ -13,6 +13,7 @@ spectral quantity. Second, counting origins still separates wide campaigns from 
 of the same quality. Copies that pass for originals are worse: with 10% of them and an alarm tuned on clean data, false alarms
 rise to 19%. Third, when some people require two distinct origins before sharing, an echo stops with 40 to 50% of random checkers. Whether it is better to
 start with the people who connect groups depends on the network, and a second origin defeats most of the defence. Fourth, no measure can expose a forger who places invented origins with care, while a careless one lowers the entropy of the origins. Checking two sources in person does what the records cannot.
+
 Version 2 adds six experiments. K-theory fails again on directed and on uneven networks. When people differ, random checkers are much weaker than the third experiment suggested, and the best connected people are the ones who should check. An alarm on origins rings earlier than one on volume, but becomes unsafe when disguised copies grow more common. A language filter built on rules fails in English and in Italian. Effectiveness with real people has not been tested, and we claim no protection.
 
 ## 1. Question

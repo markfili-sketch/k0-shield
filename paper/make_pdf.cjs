@@ -9,7 +9,7 @@ body { font: 10.5pt/1.5 "Liberation Serif", "Times New Roman", serif; color: #19
 h1 { font-size: 19pt; line-height: 1.25; margin: 0 0 10pt } h2 { font-size: 13.5pt; margin: 18pt 0 5pt }
 h1, h2 { break-after: avoid } p { margin: 0 0 7pt; orphans: 3; widows: 3 } a { color: inherit }
 img { max-width: 100%; display: block; margin: 8pt auto 4pt } p:has(> img) { break-after: avoid; break-inside: avoid }
-table { border-collapse: collapse; width: 100%; font-size: 8pt; line-height: 1.35; margin: 6pt 0 10pt }
+table { border-collapse: collapse; width: 100%; font-size: 8pt; line-height: 1.35; margin: 6pt 0 10pt; break-inside: avoid }
 th, td { text-align: left; padding: 2.5pt 5pt 2.5pt 0; vertical-align: top; border-bottom: .5pt solid #ccc }
 th { border-bottom: 1pt solid #191919 } tr { break-inside: avoid } col { width: auto !important }
 math[display=block] { margin: 6pt 0 } code { font-size: 9pt }`;
