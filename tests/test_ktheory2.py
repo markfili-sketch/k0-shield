@@ -82,7 +82,7 @@ def test_networks_of_the_experiment(silent):
     a = hears(net)
     group, k1 = groups_of(a)
     assert group.free_rank - k1 == silent == classic(a, net.groups)["sinks"]
-    if not silent and not group.free_rank:                                             # THM-20
+    if not silent and not group.free_rank:                                             # THM-23
         assert math.isclose(group.log_order, log_volume(a), rel_tol=1e-9)
         m = np.eye(net.n, dtype=int) - a
         for p in (2, 3, 7):

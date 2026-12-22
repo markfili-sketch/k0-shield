@@ -1,0 +1,15 @@
+{
+ "seed": 1900000,
+ "starts": 512,
+ "networks": {
+  "directed main": 900,
+  "directed silent": 40,
+  "directed unequal": 40,
+  "uneven main": 900,
+  "uneven unequal": 40
+ },
+ "failed": {
+  "directed": 0,
+  "uneven": 0
+ }
+}

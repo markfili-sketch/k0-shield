@@ -87,3 +87,53 @@ Same network, same $K_0$, opposite outcomes.
 | LEM-3 | Quotient $\mathbb Z/(d-1)$ | Complete | EXP-1, regular families | Self-review |
 
 None of these is claimed as new. None is formalized in Lean.
+
+# Directed networks
+
+Added for EXP-9. An arrow $i\to j$ means that $j$ hears $i$, and $A_{ij}$ counts it. There are no loops. A **sink** is a person whom nobody
+hears. Let $R$ be the set of the others. For a finite directed graph (REF-008, Theorem 3.1)
+
+$$K_0(C^*(E))\cong\operatorname{coker}\big(B:\mathbb Z^{R}\to\mathbb Z^{n}\big),\qquad K_1(C^*(E))\cong\ker B,\qquad
+B=(I-A^{T})|_{\mathbb Z^R}.$$
+
+The sign of $B$ does not change the groups. The ranks satisfy $\operatorname{rank}K_0-\operatorname{rank}K_1=n-|R|$, the number of sinks. So with sinks $K_1$ is not
+a copy of $K_0$, and both ranks are given to the model with K-theory.
+
+## THM-23. Size and volume
+
+**Statement.** Let $B$ be a nonzero integer $n\times m$ matrix of rank $r$ and let $\operatorname{vol}B$ be the product of its nonzero
+singular values. Let $\operatorname{covol}(L)=\sqrt{\det(N^TN)}$ for a lattice $L$ with basis $N$, and $\operatorname{covol}(0)=1$. Then
+
+$$\operatorname{vol}B=|\operatorname{tors}\operatorname{coker}B|\cdot\operatorname{covol}(\ker B\cap\mathbb Z^m)\cdot\operatorname{covol}(\ker B^{T}\cap\mathbb Z^n).$$
+
+**Proof.** Let $M\subset\mathbb Z^n$ be the integer points of the rational column space of $B$, and $M'\subset\mathbb Z^m$ those of its row space. Both are direct summands of rank
+$r$. The $r$-th compound matrix $C_r(B)$ has rank one, its columns are multiples of the vector $p$ of maximal minors of a basis of $M$, and its rows are multiples
+of the corresponding vector $q$ of $M'$. Both vectors are primitive, so $C_r(B)=c\,pq^T$ with $c$ an integer, and $|c|$ is the greatest common divisor of the
+entries, that is $d_1\cdots d_r=|\operatorname{tors}\operatorname{coker}B|$. The singular values of $C_r(B)$ are the products of $r$ singular values of $B$, and only one is
+not zero. So $\operatorname{vol}B=|c|\,|p|\,|q|$. By Cauchy and Binet $|p|=\operatorname{covol}(M)$ and $|q|=\operatorname{covol}(M')$. A primitive lattice and the integer points of its
+orthogonal space have equal covolume, and those spaces are $\ker B^T$ and $\ker B$. $\square$
+
+**Consequence.** Without sinks and with $\det B\ne0$ both kernels are zero and $|K_0|=\operatorname{vol}B=|\det(I-A)|$: the size is classic, as in THM-1. So `log_volume`
+belongs to the classic measures of directed networks. In the other cases the size of the torsion is not a function of the
+singular values alone and stays with K-theory, which favours it.
+
+## THM-22. A rule in which $K_0$ must count
+
+Consider an artificial rule, over the integers modulo a prime $p$: $x_i(t+1)=b_i+\sum_{j\in N(i)}x_j(t)$, with a constant push $b_i$ from outside. For $p=2$ a person shares when the
+number of sharing contacts plus the push is odd.
+
+**Statement.** Without sinks, let $f$ be the free rank of $K_0$ and $r_p$ the number of torsion factors divisible by $p$. A state that stands still exists for a fraction $p^{-(f+r_p)}$ of
+all pushes $b$. When one exists, there are exactly $p^{\,f+r_p}$.
+
+**Proof.** States that stand still solve $(I-A^T)x=b$ over $\mathbb F_p$. The image has codimension $\dim\operatorname{coker}(I-A^T)\otimes\mathbb F_p=\dim K_0\otimes\mathbb F_p=f+r_p$, because
+tensoring with $\mathbb F_p$ preserves cokernels. For a square matrix the kernel has the same dimension. $\square$
+
+So the shape of $K_0$ is exactly what decides here. The threshold rule is not linear, and this proof says nothing about it. We know no theorem that links $K_0$ to
+threshold spreading. EXP-9 uses the parity rule to check that the instrument can see K-theory where it does count.
+
+| ID | Statement | Proof | Checks | Review |
+|---|---|---|---|---|
+| THM-22 | Parity rule | Complete, elementary | All states of 60 small networks | Self-review |
+| THM-23 | Size and volume | Complete | 200 small directed graphs, second program | Self-review |
+
+Neither is claimed as new or formalized in Lean.
