@@ -11,11 +11,14 @@ algebra are recomputed with replication/ only. Starting positions repeat the dec
 import csv
 import gzip
 import json
+import os
 import random
 import sys
 from math import exp, isclose
 from multiprocessing import Pool
 from pathlib import Path
+
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")     # four processes, one thread each
 
 import numpy as np
 

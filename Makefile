@@ -20,8 +20,8 @@ exp3:
 	python experiments/exp3_run.py build/exp3 --seed 700000 --size 1000
 	diff -r results/exp3-main build/exp3
 check:
-	python -m replication.check algebra results/exp1-main 100
-	python -m replication.check spread results/exp1-main 8
+	python -m replication.check algebra results/exp1-main
+	python -m replication.check spread results/exp1-main 40
 	python -m replication.check checkers results/exp3-main 1000
 figures:
 	python experiments/figures.py

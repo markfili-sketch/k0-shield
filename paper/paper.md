@@ -144,7 +144,7 @@ of this defence.
 
 ## 8. Reproduction
 
-`make exp1`, `make exp2` and `make exp3` repeat the experiments and compare the files. A second implementation, which shares only the network generator and the recipe of the starting positions, checked 800 networks for the algebra, 40 networks
+`make exp1`, `make exp2` and `make exp3` repeat the experiments and compare the files. A second implementation, which shares only the network generator and the recipe of the starting positions, checked all 6,600 networks for the algebra, 40 networks
 (61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiment 2 has no second implementation of its simulation. Its measures agree with a second version in JavaScript on 60 episodes. The numbers in this text are compared with the
 saved results by `tests/test_paper.py`.
 

@@ -17,7 +17,7 @@ jobs:
       - run: make test
       - run: k0-shield measure examples/emails.json
       - run: python -m replication.check algebra results/exp1-main 60
-      - run: python -m replication.check spread results/exp1-main 4
+      - run: python -m replication.check spread results/exp1-main 20
       - run: python experiments/exp3_run.py build/exp3 --seed 700000 --size 1000 && diff results/exp3-main/curves.csv build/exp3/curves.csv
       - run: npm install --no-save playwright && npx playwright install --with-deps chromium
       - run: make browser

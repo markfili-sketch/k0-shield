@@ -20,7 +20,7 @@
 | Spreading | Three implementations in Python and one in JavaScript, 4,096 small cases step by step | Done |
 | $K_0$ of networks | FLINT against two other methods | Done |
 | Six measures | Python against JavaScript, bounds on damaged chains | Done |
-| EXP-1 | Protocol, main runs, second implementation on a sample | Done, negative |
+| EXP-1 | Protocol, main runs, second implementation: algebra on all networks, spreading on 40 | Done, negative |
 | EXP-2 | Protocol, main runs. The simulation has no second implementation | Done |
 | EXP-3 | Protocol, main runs, second implementation on all runs | Done |
 | Demo | Real browser: values, keyboard, phone width, dark mode, no network request | Done in Chromium only |
