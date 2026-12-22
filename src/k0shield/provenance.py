@@ -92,7 +92,7 @@ class Stream:
                 raise ValueError(f"event {e.id}: group {e.group!r} was not declared")
             if self.events.setdefault(e.id, e) != e:
                 raise ValueError(f"event {e.id} appears twice with different content")
-        self.top = {}
+        self.top, self.estimated = {}, {}
         for e in self.events.values():
             self._resolve(e)
 
@@ -121,8 +121,11 @@ class Stream:
             if parent.time > current.time:
                 raise ValueError(f"event {current.id} is older than the event it repeats")
             current = parent
-        for e in path:
-            self.top[e.id] = top
+        # A chain is estimated from its first scored link downwards.
+        scored = self.estimated.get(current.id, False)
+        for e in reversed(path):
+            scored = scored or e.score is not None
+            self.top[e.id], self.estimated[e.id] = top, scored
 
     def window(self, start, end):
         if not start < end:
@@ -146,7 +149,7 @@ class Stream:
         known, still_open = self.origins(events)
         traced = sum(known.values())
         links = [e for e in events if e.parent not in (None, UNKNOWN)]
-        guessed = any(self._estimated(e) for e in events)
+        guessed = any(self.estimated[e.id] for e in events)
         # An unresolved chain hides one origin at most, and it may be one already counted.
         low, high = max(len(known), min(n, 1)), len(known) + len(still_open)
         out = {"N": Value(n, "observed")}
@@ -167,13 +170,6 @@ class Stream:
         out["C"] = self._confidence(links, calibration)
         return out
 
-    def _estimated(self, event):
-        while event is not None:
-            if event.score is not None:
-                return True
-            event = self.events.get(event.parent) if event.parent else None
-        return False
-
     def _velocity(self, events, known, now, previous):
         if previous is None:
             return missing("first window")
@@ -183,7 +179,7 @@ class Stream:
         before = self.window(*previous)
         old, hidden = self.origins(before)
         sure = not (hidden or self.origins(events)[1]
-                    or any(self._estimated(e) for e in before + events))
+                    or any(self.estimated[e.id] for e in before + events))
         groups = len({e.group for e in events}) - len({e.group for e in before})
         return Value(((len(known) - len(old)) / step, groups / step),
                      "derived" if sure else "estimated",

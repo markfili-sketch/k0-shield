@@ -13,7 +13,7 @@ dependencies = []
 
 [project.optional-dependencies]
 lab = ["numpy", "scipy", "scikit-learn", "python-flint", "matplotlib"]
-test = ["pytest"]
+test = ["pytest", "networkx"]
 
 [project.scripts]
 k0-shield = "k0shield.cli:main"
