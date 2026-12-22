@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><b>An open lab for telling independent confirmation from repetition in networks.</b><br>
-<i>A project of K₀ Lab.</i></p>
+<i>A project of K₀ Lab: <a href="https://k0lab.com">k0lab.com</a></i></p>
 
 A hundred people report a suspicious email. Did a hundred people receive it, or did one warning travel around? Counting the
 reports cannot tell you. Asking **where each report comes from** can help.

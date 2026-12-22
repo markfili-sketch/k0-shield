@@ -1,6 +1,6 @@
 # Repetition or Confirmation? Origins, Networks and a Negative Result for K-Theory
 
-**Markiyan Filipchuk**, K₀ Lab. Draft of version 2, 22 December 2026. Not peer reviewed. Most data are synthetic, and three experiments use data of other people.
+**Markiyan Filipchuk**, K₀ Lab ([k0lab.com](https://k0lab.com)). Draft of version 2, 22 December 2026. Not peer reviewed. Most data are synthetic, and three experiments use data of other people.
 
 ## Abstract
 

@@ -50,4 +50,4 @@ The four commands are four separate stages, see [contracts](contracts.md). Defin
 | `paper/`, `literature/` | Draft paper and sources |
 
 It joins two projects: [SOCIAL MATTER](https://github.com/markfili-sketch/social-matter), on how messages spread, and
-[K₀ Lab](https://github.com/markfili-sketch/k-theory-research-lab), on K-theory.
+[K₀ Lab](https://github.com/markfili-sketch/k-theory-research-lab), on K-theory. Website of the lab: [k0lab.com](https://k0lab.com).
