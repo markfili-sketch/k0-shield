@@ -1,0 +1,5 @@
+{
+  "learner": "boosting",
+  "train": 3000,
+  "analysis_seed": 20261222
+}

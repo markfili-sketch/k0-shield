@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "k0-shield"
+version = "0.1.0"
+description = "K0 Shield: an open lab for telling independent confirmation from repetition in networks."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Markiyan Filipchuk" }]
+dependencies = []
+
+[project.optional-dependencies]
+lab = ["numpy", "scipy", "scikit-learn", "python-flint", "matplotlib"]
+test = ["pytest"]
+
+[project.scripts]
+k0-shield = "k0shield.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
