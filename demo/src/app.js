@@ -196,11 +196,10 @@ function drawNetwork(net, on, checkers) {
 
 function promptText(text) {
   const show = v => v.value === null ? "missing" : `${(Array.isArray(v.value) ? v.value : [v.value]).map(x => +x.toPrecision(3)).join(", ")} [${v.state}]`;
-  let mark = 1;
-  while (new RegExp(`K0-DATA-${mark}(?!\\d)`).test(text)) mark++;
+  const [shown, mark] = fence(text);
   const signals = DATA.names.map(([key, label]) => `${label}: ${show(right[key])}`).join("\n");
-  const parts = { domain: $("example").value, signals, mark: `K0-DATA-${mark}`, text: text.trim() || "(none)" };
-  return DATA.template.replace(/\{(domain|signals|mark|text)\}/g, (_, name) => parts[name]);
+  const parts = { domain: $("example").value, signals, mark, text: shown, action: DATA.actions[Math.min(right.U.value, 2)] };
+  return DATA.template.replace(/\{(domain|signals|action|mark|text)\}/g, (_, name) => parts[name]);
 }
 function updatePrompt() { $("prompt").value = promptText($("paste").value); $("copy").textContent = TEXT[lang].copy; }
 

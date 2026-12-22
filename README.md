@@ -28,13 +28,16 @@ We tested the idea on invented data, with the rules of each test written down be
 | **Can people stop an echo by checking sources?** | Yes, in our simulated networks, when 40 to 50% of people chosen at random ask for two different sources. |
 | **What if someone invents a second source?** | That check fails. If the invention is done with care, no measure of the records can reveal it. A careless one leaves a trace, but the trace misleads three times in ten. |
 | **So what helps?** | Contact two of the claimed sources yourself, through a channel nobody else controls. If only one is real, you will find an invention. |
+| **Does counting sources raise the alarm earlier?** | Yes, but not safely. It rang about 27 minutes earlier on emails and 33 hours earlier on news. When disguised copies become more common, false alarms jump from 4% to about 25%. So the tool sets no alarm. |
+| **Can a program recognise who confirms and who denies?** | Ours cannot. It recognised only about one confirmation in nine, in English and in Italian. It stays switched off. |
 | **Does advanced mathematics (K-theory) predict how messages spread?** | Not here. It improved the prediction by 0.02 points, and we had asked for at least 1. |
 
 **In short:** count sources, not reports. Write "unknown" when you do not know. Contact two sources before you trust the count.
 
 ## What this does not show
 
-- **Nobody has tested it with real people or real data.** We claim no protection.
+- **Nobody has tested it with real people or real data.** We claim no protection. A [ten-minute test](docs/protocol-usertest.md) is ready, and nobody has taken it yet.
+- The example sentences were invented and labelled by AI, not by people.
 - **Independent does not mean true.** Many people can honestly report a harmless newsletter.
 - **Ten accounts can be one person.** The tool cannot see that.
 - The result on K-theory covers one size of network and one rule of spreading, not every use.
@@ -46,6 +49,7 @@ The tool gives no scores to people, does not judge truth and takes no action by 
 
 - [Paper](paper/paper.md) ([PDF](paper/paper.pdf)): methods, numbers and figures
 - [Technical guide](docs/technical.md): use it on your own file, repeat the experiments
+- [The language filter](docs/language.md) and why it failed
 - [The six measures](docs/measures.md), [the model](docs/model.md), [K-theory](docs/ktheory.md), [decisions and state](docs/state.md)
 
 It joins two projects: [SOCIAL MATTER](https://github.com/markfili-sketch/social-matter), on how messages spread, and

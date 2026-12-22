@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 
 from k0shield.networks import grouped
-from k0shield.prompt import NAMES, TEMPLATE
+from k0shield.prompt import ACTIONS, NAMES, TEMPLATE
 
 HERE = Path(__file__).parent
 SEED = 3
@@ -37,7 +37,7 @@ def logo():
 
 def page():
     data = {"nets": {str(round(100 * s)): network(s) for s in (0.10, 0.20, 0.50)},
-            "names": list(NAMES.items()), "template": TEMPLATE}
+            "names": list(NAMES.items()), "template": TEMPLATE, "actions": ACTIONS}
     code = "\n".join([(HERE / "src/core.js").read_text(),
                       "const DATA = " + json.dumps(data, separators=(",", ":")) + ";",
                       (HERE / "src/app.js").read_text()])

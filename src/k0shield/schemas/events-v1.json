@@ -1,0 +1,189 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 1 output, stage 2 input: events",
+ "type": "object",
+ "properties": {
+  "version": {
+   "const": 1
+  },
+  "domain": {
+   "enum": [
+    "cyber",
+    "information"
+   ]
+  },
+  "note": {
+   "type": "string"
+  },
+  "groups": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   },
+   "minItems": 2,
+   "uniqueItems": true,
+   "description": "Departments or communities fixed in advance. Never names of people."
+  },
+  "windows": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   },
+   "description": "[start, end), in order of end"
+  },
+  "events": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "time": {
+      "type": "number"
+     },
+     "group": {
+      "type": "string",
+      "minLength": 1
+     },
+     "parent": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "minLength": 1,
+      "description": "id of the event it repeats; null for a documented origin; \"unknown\" when nobody recorded it. When in doubt: \"unknown\"."
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name shared by documented origins that are the same source. Only with parent null."
+     },
+     "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Raw score of a guessed link. Its presence makes the chain estimated."
+     }
+    },
+    "required": [
+     "id",
+     "time",
+     "group",
+     "parent"
+    ],
+    "additionalProperties": false,
+    "allOf": [
+     {
+      "if": {
+       "required": [
+        "origin"
+       ]
+      },
+      "then": {
+       "properties": {
+        "parent": {
+         "type": "null"
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "required": [
+        "score"
+       ]
+      },
+      "then": {
+       "properties": {
+        "parent": {
+         "type": "string",
+         "not": {
+          "const": "unknown"
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "filter": {
+   "type": "string",
+   "minLength": 1,
+   "description": "Name and version of the language filter. Its presence makes every measure estimated."
+  },
+  "reactions": {
+   "type": "array",
+   "description": "Messages that talk about the claim without confirming it. Not events, not copies.",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "time": {
+      "type": "number"
+     },
+     "group": {
+      "type": "string",
+      "minLength": 1
+     },
+     "function": {
+      "enum": [
+       "endorsement",
+       "denial",
+       "quotation",
+       "question",
+       "ambiguity"
+      ]
+     },
+     "stance": {
+      "enum": [
+       "supports",
+       "rejects",
+       "neutral",
+       "unclear"
+      ]
+     },
+     "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     }
+    },
+    "required": [
+     "id",
+     "time",
+     "group",
+     "function",
+     "stance",
+     "score"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "version",
+  "domain",
+  "groups",
+  "windows",
+  "events"
+ ],
+ "additionalProperties": false,
+ "dependentRequired": {
+  "reactions": [
+   "filter"
+  ]
+ }
+}

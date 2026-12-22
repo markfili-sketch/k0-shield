@@ -1,0 +1,61 @@
+claim_id,language,claim
+en-t01,en,The email about expiring passwords is a scam
+en-t02,en,All staff must change their passwords by Friday
+en-t03,en,A virus has infected the reception computer
+en-t04,en,The company was hit by ransomware over the weekend
+en-t05,en,The QR code posters in the car park are fraudulent
+en-t06,en,The VPN does not work from abroad
+en-t07,en,Someone stole a laptop from the accounting office
+en-t08,en,The parcel delivery text message contains a dangerous link
+en-t09,en,The IT department never asks for passwords by phone
+en-t10,en,Visitors need a badge to enter the warehouse
+en-t11,en,The video call from the director was a deepfake
+en-t12,en,The customer database has been leaked online
+en-t13,en,The night bus no longer stops at the hospital
+en-t14,en,A bakery is moving into the old post office
+en-t15,en,The mayor has resigned
+en-t16,en,The weekly market will move to the station square
+en-t17,en,Dogs are banned from the main park
+en-t18,en,The council approved the new cycle lane
+en-t19,en,The primary school does not have enough places for new pupils
+en-t20,en,The factory fire was started on purpose
+en-t21,en,Parking in the centre will cost more from January
+en-t22,en,The old cinema has been sold to a supermarket chain
+en-t23,en,Wolves have been seen near the village
+en-t24,en,The football club did not pay its players
+en-t25,en,The river flooded the cellars in the lower town
+en-t26,en,The clinic offers free flu jabs to people over sixty
+en-t27,en,The missing hiker was found alive
+en-t28,en,Volunteers are rebuilding the playground
+en-t29,en,The train line to the coast has been suspended
+en-t30,en,The chestnut trees on the avenue are going to be cut down
+it-t01,it,La nuova password aziendale deve avere almeno quattordici caratteri.
+it-t02,it,L'ufficio informatico ha inviato un'email di prova per vedere chi clicca sui link.
+it-t03,it,Un virus ha bloccato i computer della contabilità.
+it-t04,it,I portatili rubati non erano cifrati.
+it-t05,it,Da lunedì per entrare in ufficio serve il nuovo badge.
+it-t06,it,Il messaggio sul pacco in giacenza è una truffa.
+it-t07,it,Le chiavette USB personali sono vietate sui computer aziendali.
+it-t08,it,Il backup di venerdì non è andato a buon fine.
+it-t09,it,Qualcuno ha telefonato fingendosi un tecnico dell'assistenza.
+it-t10,it,L'accesso alla VPN richiede un codice sul telefono.
+it-t11,it,I dati dei clienti sono finiti online.
+it-t12,it,L'invito alla videoriunione non proveniva dalla direttrice.
+it-t13,it,Il mercato del giovedì si sposta in piazza della stazione.
+it-t14,it,La scuola elementare resterà chiusa domani per neve.
+it-t15,it,L'acqua del rubinetto è tornata potabile.
+it-t16,it,Il treno delle 7:12 non ferma più in paese.
+it-t17,it,Lo storico panificio del centro ha cambiato proprietario.
+it-t18,it,Hanno abbattuto i tigli del viale.
+it-t19,it,Il nuovo medico di base inizia a marzo.
+it-t20,it,Un cinghiale è entrato nel cortile dell'asilo.
+it-t21,it,La squadra di calcio del paese è stata promossa.
+it-t22,it,L'umido verrà ritirato due volte a settimana.
+it-t23,it,L'ufficio postale non apre il sabato.
+it-t24,it,Il comune ha multato il bar della piazza per il rumore.
+it-t25,it,Al posto del vecchio cinema costruiranno un supermercato.
+it-t26,it,Il parcheggio dell'ospedale diventerà a pagamento.
+it-t27,it,Un incendio ha distrutto il capannone della falegnameria.
+it-t28,it,La sindaca si è dimessa.
+it-t29,it,Il cane scomparso in collina è stato ritrovato vivo.
+it-t30,it,Il limite di velocità sulla provinciale è sceso a cinquanta.

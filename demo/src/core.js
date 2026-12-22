@@ -104,4 +104,16 @@ function twoStreams(n, origins, lost, groups, seed = 7) {
   return [build(e => e.id === "e0"), build(e => chosen.has(e.id))];
 }
 
-if (typeof module !== "undefined") module.exports = { entropy, measure, links, spread, twoStreams, UNKNOWN };
+/* The text with invisible characters shown, and a mark that nothing in it imitates. See prompt.py. */
+const HIDDEN = /(?![\n\t])[\p{Cc}\p{Cf}\p{Co}\p{Cs}\p{Zl}\p{Zp}\u{fe00}-\u{fe0e}\u{e0100}-\u{e01ef}\u{34f}\u{115f}\u{1160}\u{3164}\u{ffa0}]/gu;
+function fence(raw) {
+  const text = raw.replaceAll("\r\n", "\n").replace(/^[ \t\n]+|[ \t\n]+$/g, "");
+  const bare = text.normalize("NFKC").toLowerCase().replace(/[^a-z0-9]/g, ""), used = new Set();
+  for (const [, digits] of bare.matchAll(/k0data([0-9]{1,9})/g)) for (let i = 1; i <= digits.length; i++) used.add(digits.slice(0, i));
+  let number = 1;
+  while (used.has(String(number))) number++;
+  const shown = text.replace(HIDDEN, c => `[U+${c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0")}]`);
+  return [shown || "(none)", `K0-DATA-${number}`];
+}
+
+if (typeof module !== "undefined") module.exports = { entropy, measure, links, spread, twoStreams, fence, UNKNOWN };

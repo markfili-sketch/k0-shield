@@ -13,6 +13,8 @@ nobody knows. Following parents upward gives a chain. The chain ends at a docume
 | $V$ | Change of $U$ and of the number of active groups, divided by the time between windows | First window |
 | $C$ | Mean calibrated probability that the estimated links are right | No scores, or no independent calibration |
 
+With a language filter there is also a count of **reactions**: denials, quotations and questions. They are neither confirmations nor copies ([contracts](contracts.md)).
+
 Every value carries a state: `observed`, `derived`, `estimated`, `heuristic` or `missing`. Missing is never zero.
 
 ## An example

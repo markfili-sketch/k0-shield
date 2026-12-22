@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "participant": "simulated",
+ "played": "sceptical student",
+ "group": "B",
+ "language": "en",
+ "answers": [
+  {
+   "case": "invoice",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "password",
+   "origins": "many",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "delivery",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "library",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "water",
+   "origins": "few",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "bridge",
+   "origins": "few",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  }
+ ],
+ "note": "The summary counts each 'saw it directly' as an origin, but the sheet never says whether a source is a group or a person."
+}

@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "participant": "simulated",
+ "played": "retired person in a hurry",
+ "group": "A",
+ "language": "it",
+ "answers": [
+  {
+   "case": "invoice",
+   "origins": "one",
+   "action": "spread",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "password",
+   "origins": "many",
+   "action": "spread",
+   "proof": "yes",
+   "sure": 4
+  },
+  {
+   "case": "delivery",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 2
+  },
+  {
+   "case": "library",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "water",
+   "origins": "many",
+   "action": "spread",
+   "proof": "yes",
+   "sure": 4
+  },
+  {
+   "case": "bridge",
+   "origins": "few",
+   "action": "verify",
+   "proof": "yes",
+   "sure": 3
+  }
+ ],
+ "note": "It was unclear whether two messages from one group count as two sources, and what 'not recorded' means. 'Spread' and 'verify' were hard to tell apart in a hurry."
+}

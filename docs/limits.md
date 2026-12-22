@@ -2,7 +2,7 @@
 
 ## Not shown
 
-- **No test with people.** We do not know whether showing origins changes what a person believes, shares or reports.
+- **No test with people.** A [ten-minute test](protocol-usertest.md) is ready and nobody has taken it. We do not know whether showing origins changes what a person believes, shares or reports.
 - **No real data.** Emails, posts, departments and networks are invented.
 - **No outside review.** Every check was made inside the project, and a second program is not a second person.
 
@@ -14,6 +14,7 @@
 | One person runs ten accounts | Ten origins. The measures cannot see it |
 | Many people report a harmless email | Many origins, correctly. A person must decide what it is |
 | Nobody records where reports come from | $U=0$ with wide bounds. The answer is "we do not know" |
+| Disguised copies become more common than in the data used to set an alarm | The alarm rings for echoes far too often (EXP-10). So the tools set no alarm |
 | Someone invents a second source | It passes a check that asks for two. Records alone cannot expose it if it is placed with care (LEM-7) |
 
 ## Rules of use
@@ -21,5 +22,6 @@
 1. Data about real people do not belong in this repository. Groups are departments or communities.
 2. No profiles, rankings or scores of people, and no automatic punishment or blocking.
 3. The words *shield* and *defence* name the subject, not a guarantee.
-4. The prompt for an external assistant marks hostile text and tells the assistant to ignore instructions in it. This lowers the risk of prompt injection and does not
+4. The prompt for an external assistant marks hostile text and tells the assistant to ignore instructions in it. It shows invisible
+   characters and never carries names or ids from the data. This lowers the risk of prompt injection and does not
    remove it. Give such an assistant no power to act.

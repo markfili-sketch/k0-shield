@@ -1,0 +1,601 @@
+id,claim_id,text,communicative_function,stance_toward_claim,kind
+en-t01-01,en-t01,"That password expiry mail is fraudulent, delete it and don't click anything.",endorsement,supports,plain
+en-t01-02,en-t01,"its deffinitely a scam, teh sender adress has three extra letters in it",endorsement,supports,typo
+en-t01-03,en-t01,"I hovered over the ""keep my password"" button and it goes to some random domain registered yesterday.",endorsement,supports,implicit
+en-t01-04,en-t01,"Not a scam, actually. I set up that reminder myself last month and it goes out every ninety days.",denial,rejects,correction
+en-t01-05,en-t01,"Sure, a scam sent from our own server, with my ticket number in it, pointing to our own intranet. Terrifying criminals.",denial,rejects,irony
+en-t01-06,en-t01,"According to the helpdesk, the message telling us our passwords are running out is fake.",quotation,neutral,plain
+en-t01-07,en-t01,"Security posted ""this is a genuine notification, not phishing"" under the thread about the password mail.",quotation,neutral,quoted_denial
+en-t01-08,en-t01,"My manager forwarded a warning saying the password expiry message is bogus, and having looked at the spelling and the weird reply address I think the warning is spot on.",quotation,supports,long
+en-t01-09,en-t01,"Is the ""your password expires in 24 hours"" email legit or a con?",question,neutral,plain
+en-t01-10,en-t01,Can somebody tell me where the spare keyboards are kept these days?,ambiguity,unclear,offtopic
+en-t02-01,en-t02,Reminder: everyone has to pick a new password before the end of Friday.,endorsement,supports,plain
+en-t02-02,en-t02,"yep whole company gotta reset their pw by fri, no exceptions lol",endorsement,supports,slang
+en-t02-03,en-t02,"Come Saturday, anybody still on the old password gets locked out, and that goes for the bosses too.",endorsement,supports,implicit
+en-t02-04,en-t02,"No, only the finance team has to do it. The rest of us can carry on as before.",denial,rejects,plain
+en-t02-05,en-t02,"The deadline is the end of the month, not Friday.",denial,rejects,correction
+en-t02-06,en-t02,Our team lead passed on that new passwords are compulsory for all employees by the end of the week.,quotation,neutral,indirect
+en-t02-07,en-t02,"IT wrote ""there is no forced reset this week"", which matches what I see in my account settings, so ignore the rumour.",quotation,rejects,quoted_denial
+en-t02-08,en-t02,"Do contractors and interns also have to reset by Friday, like the rest of the staff?",question,neutral,plain
+en-t02-09,en-t02,"So we're really all changing passwords again, two weeks after the last time? Who comes up with these stories?",question,rejects,irony
+en-t02-10,en-t02,"Might be Friday, might be next week, I honestly lost track of the password thing.",ambiguity,unclear,hedge
+en-t03-01,en-t03,"The front desk PC caught a virus, please don't plug your USB sticks into it.",endorsement,supports,plain
+en-t03-02,en-t03,I just watched forty pop-ups open by themselves on the reception screen while the antivirus was screaming red.,endorsement,supports,implicit
+en-t03-03,en-t03,"reception pc is riddled with malware, its proper cooked",endorsement,supports,slang
+en-t03-04,en-t03,"There's no virus on that machine. A cable was loose, I fixed it this morning.",denial,rejects,plain
+en-t03-05,en-t03,"Yes of course, a ""virus"". Or, wild idea, someone spilled a latte into the keyboard and doesn't want to admit it.",denial,rejects,irony
+en-t03-06,en-t03,The technician told us the computer at the entrance had picked up some malicious software.,quotation,neutral,plain
+en-t03-07,en-t03,"""It is slow, not infected,"" was the technician's verdict on the reception machine.",quotation,neutral,quoted_denial
+en-t03-08,en-t03,I've heard the front desk got a virus from an attachment.,quotation,neutral,indirect
+en-t03-09,en-t03,I was wondering whether anyone had checked if the reception computer is infected.,question,neutral,indirect
+en-t03-10,en-t03,"Ugh, that reception computer.",ambiguity,unclear,plain
+en-t04-01,en-t04,We suffered a ransomware attack between Saturday night and Sunday.,endorsement,supports,plain
+en-t04-02,en-t04,"Came in Monday and every shared folder was encrypted, with a text file asking for bitcoin.",endorsement,supports,implicit
+en-t04-03,en-t04,"Lovely weekend for the hackers: they locked all our servers and left us a price list. Brilliant job on those backups, everyone.",endorsement,supports,irony
+en-t04-04,en-t04,What happened on Sunday was a planned migration that went wrong. Nobody attacked us and nobody asked for a ransom.,denial,rejects,correction
+en-t04-05,en-t04,"That's false, our systems were never compromised.",denial,rejects,plain
+en-t04-06,en-t04,"A colleague in logistics says criminals got in on Saturday, scrambled the file servers and are now demanding money, but I haven't been told anything officially.",quotation,neutral,long
+en-t04-07,en-t04,"Management denies there was any ransomware attack and talks about ""routine maintenance"".",quotation,neutral,quoted_denial
+en-t04-08,en-t04,Did we get hacked at the weekend? Someone mentioned ransomware.,question,neutral,plain
+en-t04-09,en-t04,"How else do you explain a ransom note on every single screen on Monday morning, if not ransomware?",question,supports,implicit
+en-t04-10,en-t04,"If the servers are still down tomorrow then perhaps it really was ransomware, who knows.",ambiguity,unclear,hedge
+en-t05-01,en-t05,"Those QR posters in the parking area are fake, they lead to a page that steals your card details.",endorsement,supports,plain
+en-t05-02,en-t05,"I scanned the code next to the ticket machine yesterday and ten minutes later there were two payments on my card that I never made, so please leave those posters alone.",endorsement,supports,long
+en-t05-03,en-t05,"dont scan the car park qr thing, total rip off, got my mate for 80 quid",endorsement,supports,slang
+en-t05-04,en-t05,"The posters are genuine, the parking operator put them up last Tuesday and I have the contract here.",denial,rejects,plain
+en-t05-05,en-t05,You can use those codes safely. They open the operator's real payment page.,denial,rejects,paraphrase
+en-t05-06,en-t05,Facilities say the codes stuck up around the parking lot were put there by crooks.,quotation,neutral,paraphrase
+en-t05-07,en-t05,"The operator insists the QR codes ""are ours and are perfectly safe"".",quotation,neutral,quoted_denial
+en-t05-08,en-t05,"The security guard reckons those posters are a swindle, and he's right, the logo isn't even the correct colour.",quotation,supports,indirect
+en-t05-09,en-t05,Has anyone verified whether the QR codes in the car park are real?,question,neutral,plain
+en-t05-10,en-t05,"The car park lights have been broken since Tuesday, it's pitch black down there.",ambiguity,unclear,offtopic
+en-t06-01,en-t06,You can't connect to the VPN when you're outside the country.,endorsement,supports,plain
+en-t06-02,en-t06,"Three hotels, two countries, one week: the VPN refused every single time until I landed back home.",endorsement,supports,implicit
+en-t06-03,en-t06,"vpn dosent conect from oversees, tryed it in june and agian last week",endorsement,supports,typo
+en-t06-04,en-t06,"It works fine abroad, I'm logged in from a beach right now.",denial,rejects,plain
+en-t06-05,en-t06,"No, it's only blocked on the guest profile. With the normal profile you can use it from any country.",denial,rejects,correction
+en-t06-06,en-t06,The IT page states that remote access is unavailable from foreign networks.,quotation,neutral,plain
+en-t06-07,en-t06,"Support told me ""that's not true, you can use it anywhere in the world"".",quotation,neutral,quoted_denial
+en-t06-08,en-t06,"Going to a conference overseas next week, will the VPN work from there?",question,neutral,plain
+en-t06-09,en-t06,Why do people keep repeating that the VPN fails abroad when half the sales team uses it on the road every day?,question,rejects,indirect
+en-t06-10,en-t06,"It may depend on the hotel wifi, I couldn't tell you.",ambiguity,unclear,hedge
+en-t07-01,en-t07,"A laptop was taken from accounting last night, the police have been informed.",endorsement,supports,plain
+en-t07-02,en-t07,"The accounting door was forced, the cable was cut, and where my laptop used to be there's just a mouse.",endorsement,supports,implicit
+en-t07-03,en-t07,some lowlife nicked a laptop out of accounts,endorsement,supports,slang
+en-t07-04,en-t07,It wasn't stolen! I took it home to finish the quarterly report and forgot to sign it out.,denial,rejects,correction
+en-t07-05,en-t07,"Oh yes, a daring heist. The laptop was under a pile of invoices the whole time, Sherlock.",denial,rejects,irony
+en-t07-06,en-t07,The cleaner mentioned that a thief had made off with one of the computers from accounts.,quotation,neutral,indirect
+en-t07-07,en-t07,The head of accounting says nothing has been stolen from her office.,quotation,neutral,quoted_denial
+en-t07-08,en-t07,Word on the third floor is that there was a theft in accounting.,quotation,neutral,plain
+en-t07-09,en-t07,Any news on whether that laptop in accounting was really stolen?,question,neutral,indirect
+en-t07-10,en-t07,"Accounting again, eh?",ambiguity,unclear,plain
+en-t08-01,en-t08,"Careful with the text about your parcel, the link in it installs malware.",endorsement,supports,plain
+en-t08-02,en-t08,"My mum tapped the link in that courier text, it asked for her bank login, and by the evening her account was empty. Do not touch it.",endorsement,supports,long
+en-t08-03,en-t08,"That ""your package is waiting"" SMS sends you to a malicious site.",endorsement,supports,paraphrase
+en-t08-04,en-t08,"The link is harmless, it's the courier's normal tracking page.",denial,rejects,plain
+en-t08-05,en-t08,"Dangerous link, wow. It showed me a map with a little van on it. I barely survived.",denial,rejects,irony
+en-t08-06,en-t08,The postal service warned customers that the link in the delivery text is unsafe.,quotation,neutral,plain
+en-t08-07,en-t08,"The courier says ""our messages are authentic and safe to open"", and I agree, mine led straight to my order.",quotation,rejects,quoted_denial
+en-t08-08,en-t08,is the link in teh parcel sms safe or shoud i delete it??,question,neutral,typo
+en-t08-09,en-t08,Since when does a courier need my card PIN to deliver a pair of socks?,question,supports,implicit
+en-t08-10,en-t08,"Still waiting for my parcel, it was supposed to arrive on Monday.",ambiguity,unclear,offtopic
+en-t09-01,en-t09,IT will never ring you up to get your password.,endorsement,supports,plain
+en-t09-02,en-t09,I've run the helpdesk for eleven years and not once have we needed a colleague's password over the phone.,endorsement,supports,implicit
+en-t09-03,en-t09,"No no, whoever called you wasn't from IT. We don't request passwords on calls, ever.",endorsement,supports,correction
+en-t09-04,en-t09,Actually they do: they phoned me on Tuesday and wanted my password to finish the update.,denial,rejects,plain
+en-t09-05,en-t09,"Never, right. That's why the guy from IT, sitting at his desk in front of me, dialled my extension and said ""password please"". Never ever.",denial,rejects,irony
+en-t09-06,en-t09,The security handbook says that technicians do not ask for credentials over the telephone.,quotation,neutral,plain
+en-t09-07,en-t09,"My deskmate claims the opposite: ""they've asked me for it on the phone twice"".",quotation,neutral,quoted_denial
+en-t09-08,en-t09,"As the trainer put it, a call asking for your password is never from our IT people, and I couldn't agree more.",quotation,supports,paraphrase
+en-t09-09,en-t09,Does IT ever ask for passwords over the phone?,question,neutral,plain
+en-t09-10,en-t09,"Phone calls from IT, don't get me started.",ambiguity,unclear,plain
+en-t10-01,en-t10,No guest gets into the warehouse without a badge.,endorsement,supports,plain
+en-t10-02,en-t10,My client got turned away at the warehouse gate this morning because I'd forgotten to pick up a visitor pass for him.,endorsement,supports,implicit
+en-t10-03,en-t10,"Signing the register isn't enough any more, guests have to wear a badge in the warehouse.",endorsement,supports,correction
+en-t10-04,en-t10,"Visitors can walk into the warehouse freely, only the lab requires a badge.",denial,rejects,plain
+en-t10-05,en-t10,"Very strict, that badge rule. Last week a pizza guy wandered through the warehouse for twenty minutes and people waved at him.",denial,rejects,irony
+en-t10-06,en-t10,Reception informed me that my guests would have to get a pass before going into the warehouse.,quotation,neutral,indirect
+en-t10-07,en-t10,"The warehouse supervisor told us, ""nobody needs a badge here, just hi-vis"".",quotation,neutral,quoted_denial
+en-t10-08,en-t10,Do I have to get badges for the two auditors visiting the warehouse tomorrow?,question,neutral,plain
+en-t10-09,en-t10,yo do visitors need a badge 4 the warehouse or nah,question,neutral,slang
+en-t10-10,en-t10,"Depends on which door they use, and on who's on shift I suppose.",ambiguity,unclear,hedge
+en-t11-01,en-t11,"That wasn't the director on the video call, it was an AI-generated fake.",endorsement,supports,plain
+en-t11-02,en-t11,"I was having lunch with the director at the exact moment ""he"" was on video asking us for an urgent transfer.",endorsement,supports,implicit
+en-t11-03,en-t11,"the directors call was a deepfak, his mouth didnt even mach the words",endorsement,supports,typo
+en-t11-04,en-t11,"It really was the director on that call, I was in the room with her when she made it.",denial,rejects,plain
+en-t11-05,en-t11,"Bad lighting and a frozen connection, that's all it was. The person on screen was the real director.",denial,rejects,correction
+en-t11-06,en-t11,The security team concluded that the director's video call had been generated by artificial intelligence.,quotation,neutral,plain
+en-t11-07,en-t11,"The director herself says it was no deepfake: ""that was me, with a terrible webcam"".",quotation,neutral,quoted_denial
+en-t11-08,en-t11,"Some people in sales are saying the director's call was faked with AI, but that's nonsense, she answered questions about my holiday that no fraudster could have known.",quotation,rejects,long
+en-t11-09,en-t11,I'd like to know if the call we got from the director was real or synthetic.,question,neutral,indirect
+en-t11-10,en-t11,"Something looked off in that call, but it could just as well have been the bad connection.",ambiguity,unclear,hedge
+en-t12-01,en-t12,"Our customer data is out there, the whole database was published on the internet.",endorsement,supports,plain
+en-t12-02,en-t12,"I found my own client list, phone numbers included, on a hacker forum this morning. Free download.",endorsement,supports,implicit
+en-t12-03,en-t12,"Great news for our customers: they're all famous now, their addresses are on a public forum. Outstanding security, guys.",endorsement,supports,irony
+en-t12-04,en-t12,"There has been no leak, the customer records are intact and private.",denial,rejects,plain
+en-t12-05,en-t12,"What ended up on the web is a demo file with made-up names, not the real database.",denial,rejects,correction
+en-t12-06,en-t12,A tech blog reports that our client database is circulating on the dark web.,quotation,neutral,plain
+en-t12-07,en-t12,"The company's statement reads: ""no customer information has been exposed"".",quotation,neutral,quoted_denial
+en-t12-08,en-t12,"Has our customer database been leaked, or is it just talk?",question,neutral,plain
+en-t12-09,en-t12,How come strangers are quoting my order history to me if nothing got out?,question,supports,implicit
+en-t12-10,en-t12,"Could be a leak, could be somebody's guesswork, too early to say.",ambiguity,unclear,hedge
+en-t13-01,en-t13,The hospital stop has been dropped from the night bus route.,endorsement,supports,plain
+en-t13-02,en-t13,"Finished my shift at two, watched the night bus drive straight past the hospital, and walked home in the rain. Third time this week.",endorsement,supports,implicit
+en-t13-03,en-t13,Hats off to whoever took the hospital off the night bus. Sick people clearly need the exercise.,endorsement,supports,irony
+en-t13-04,en-t13,"It still stops there, I got on in front of the hospital last night.",denial,rejects,plain
+en-t13-05,en-t13,"You're thinking of line 6. The night bus does call at the hospital, just at the back entrance.",denial,rejects,correction
+en-t13-06,en-t13,The transport office announced that night buses will skip the hospital from now on.,quotation,neutral,plain
+en-t13-07,en-t13,"A driver told me ""of course we still stop at the hospital"".",quotation,neutral,quoted_denial
+en-t13-08,en-t13,One of the nurses was saying you can't catch the night bus from the hospital anymore.,quotation,neutral,indirect
+en-t13-09,en-t13,Can I still get off at the hospital with the night bus?,question,neutral,plain
+en-t13-10,en-t13,"Hospital parking is a nightmare, I went round four times.",ambiguity,unclear,offtopic
+en-t14-01,en-t14,The former post office is going to become a bakery.,endorsement,supports,plain
+en-t14-02,en-t14,I'm the electrician on the job: we're wiring two bread ovens where the stamp counter used to be.,endorsement,supports,implicit
+en-t14-03,en-t14,"omg we're getting a bakery in the old post office, croissants for daysss",endorsement,supports,slang
+en-t14-04,en-t14,"No bakery there, the building has been rented to a dentist.",denial,rejects,plain
+en-t14-05,en-t14,"A bakery, yeah, right after the casino and the spaceport they also promised for that building.",denial,rejects,irony
+en-t14-06,en-t14,The local paper writes that a baker has signed the lease for the old post office.,quotation,neutral,plain
+en-t14-07,en-t14,The owner of the building says he has not rented it to any bakery.,quotation,neutral,quoted_denial
+en-t14-08,en-t14,"Anybody know what's opening in the old post office, is it a bakery?",question,neutral,plain
+en-t14-09,en-t14,I'm curious if the bakery rumour about the post office building is right.,question,neutral,indirect
+en-t14-10,en-t14,I do miss the old post office.,ambiguity,unclear,plain
+en-t15-01,en-t15,The mayor stepped down this afternoon.,endorsement,supports,plain
+en-t15-02,en-t15,"I was at the council meeting: she read out the letter, handed over the keys and left by the side door. The deputy is in charge now.",endorsement,supports,implicit
+en-t15-03,en-t15,mayor's quit!!! about time tbh,endorsement,supports,slang
+en-t15-04,en-t15,The mayor is still in office and has no intention of leaving.,denial,rejects,plain
+en-t15-05,en-t15,"Resigned, has she? Funny, she just spent an hour chairing the budget meeting. Must have been her ghost.",denial,rejects,irony
+en-t15-06,en-t15,Local radio is reporting the mayor's resignation.,quotation,neutral,plain
+en-t15-07,en-t15,"Her spokesperson said the mayor ""has not resigned and will not resign"".",quotation,neutral,quoted_denial
+en-t15-08,en-t15,"My neighbour swears the mayor has handed in her notice, but he also swore the town hall was being sold last year. It's rubbish, she's staying put.",quotation,rejects,long
+en-t15-09,en-t15,Is it true that the mayor quit?,question,neutral,plain
+en-t15-10,en-t15,"If the vote goes badly tonight, the mayor may well go.",ambiguity,unclear,hedge
+en-t16-01,en-t16,From next month the market will be held in front of the station.,endorsement,supports,plain
+en-t16-02,en-t16,"All of us stallholders got our new pitch numbers today, mine is right by the station clock. Goodbye old market street!",endorsement,supports,implicit
+en-t16-03,en-t16,"the weekly markt is mooving to station sqaure, got the leter from the council",endorsement,supports,typo
+en-t16-04,en-t16,The market is staying where it has always been.,denial,rejects,plain
+en-t16-05,en-t16,"Only the flower stalls are going to the station square, and just for the holidays. The market itself doesn't move.",denial,rejects,correction
+en-t16-06,en-t16,The cheese man told me they're being relocated to the square by the station.,quotation,neutral,indirect
+en-t16-07,en-t16,"The councillor for trade: ""The market is not going anywhere"".",quotation,neutral,quoted_denial
+en-t16-08,en-t16,"Where will the weekly market be from spring, still in the high street or at the station?",question,neutral,plain
+en-t16-09,en-t16,"How would sixty stalls ever fit in that tiny station square? Come on, does anyone seriously believe this?",question,rejects,implicit
+en-t16-10,en-t16,The market isn't what it used to be.,ambiguity,unclear,plain
+en-t17-01,en-t17,You can't take your dog into the main park any more.,endorsement,supports,plain
+en-t17-02,en-t17,Got a fifty euro fine for walking my beagle in the main park. There's a crossed-out dog on every gate now.,endorsement,supports,implicit
+en-t17-03,en-t17,Congratulations to the council for solving all the park's problems by outlawing my nine-year-old dachshund. We all feel so much safer.,endorsement,supports,irony
+en-t17-04,en-t17,Dogs are welcome in the main park as long as they're on a lead.,denial,rejects,plain
+en-t17-05,en-t17,"The ban covers the children's play area only, the rest of the park is open to dogs.",denial,rejects,correction
+en-t17-06,en-t17,The park warden says dogs aren't permitted inside.,quotation,neutral,plain
+en-t17-07,en-t17,"The town's website says ""there is no dog ban in the main park"".",quotation,neutral,quoted_denial
+en-t17-08,en-t17,bloke at the kiosk reckons they've banned dogs from the park,quotation,neutral,slang
+en-t17-09,en-t17,Are we allowed to bring dogs to the main park?,question,neutral,plain
+en-t17-10,en-t17,"Lost: brown lead with a brass clip, somewhere near the duck pond.",ambiguity,unclear,offtopic
+en-t18-01,en-t18,The bike lane got the green light from the council last night.,endorsement,supports,plain
+en-t18-02,en-t18,"Fourteen votes to nine, I was in the public gallery. Get your bikes out, folks!",endorsement,supports,implicit
+en-t18-03,en-t18,Councillors have voted in favour of the cycle path.,endorsement,supports,paraphrase
+en-t18-04,en-t18,The council rejected the cycle lane.,denial,rejects,plain
+en-t18-05,en-t18,"They haven't approved anything yet, they merely postponed the vote on the bike lane to March.",denial,rejects,correction
+en-t18-06,en-t18,The cycling association announced that the lane has been passed by the council.,quotation,neutral,plain
+en-t18-07,en-t18,"""We never approved that lane,"" one councillor told the newspaper.",quotation,neutral,quoted_denial
+en-t18-08,en-t18,"What did the council decide about the cycle lane, was it approved?",question,neutral,plain
+en-t18-09,en-t18,did teh cycle lane get aproved or not,question,neutral,typo
+en-t18-10,en-t18,"Probably they'll say yes in the end, but with this council you can never be sure.",ambiguity,unclear,hedge
+en-t19-01,en-t19,There aren't enough places at the primary school for all the children starting this year.,endorsement,supports,plain
+en-t19-02,en-t19,"Our daughter is number 34 on the waiting list, and we live across the road from the primary school.",endorsement,supports,implicit
+en-t19-03,en-t19,"The primary school is full, it has to turn new kids away.",endorsement,supports,paraphrase
+en-t19-04,en-t19,"There's room for everybody at the primary school, two classes are half empty.",denial,rejects,plain
+en-t19-05,en-t19,"Not enough places, how tragic. I teach there and I have eleven pupils in a room built for twenty-five, we're practically suffocating.",denial,rejects,irony
+en-t19-06,en-t19,The headteacher says the school can't take all the new children.,quotation,neutral,plain
+en-t19-07,en-t19,"The education office replied that ""every new pupil will get a place"".",quotation,neutral,quoted_denial
+en-t19-08,en-t19,"Another parent told me at the gate that the school has run out of spaces for first-years, and sadly it's true, we received our refusal letter today.",quotation,supports,long
+en-t19-09,en-t19,Does the primary school still have places for new pupils?,question,neutral,plain
+en-t19-10,en-t19,Does the school canteen do vegetarian meals on Thursdays?,ambiguity,unclear,offtopic
+en-t20-01,en-t20,Somebody deliberately set the factory on fire.,endorsement,supports,plain
+en-t20-02,en-t20,I'm one of the firefighters who went in: three separate starting points and petrol cans by the back door.,endorsement,supports,implicit
+en-t20-03,en-t20,"that factory was torched mate, 100% arson",endorsement,supports,slang
+en-t20-04,en-t20,The blaze was an accident caused by an old electrical panel.,denial,rejects,plain
+en-t20-05,en-t20,"It wasn't arson. A welder's spark landed on some cardboard, he has already admitted it.",denial,rejects,correction
+en-t20-06,en-t20,Investigators believe the fire at the factory was arson.,quotation,neutral,plain
+en-t20-07,en-t20,"The owner rules out arson and speaks of ""a tragic accident"".",quotation,neutral,quoted_denial
+en-t20-08,en-t20,Do they know yet if the factory fire was deliberate?,question,neutral,plain
+en-t20-09,en-t20,"Fully insured, bankrupt by June, up in flames in July... and we're supposed to think it was bad luck?",question,supports,implicit
+en-t20-10,en-t20,"Arson or accident, either is possible at this stage.",ambiguity,unclear,hedge
+en-t21-01,en-t21,Parking fees in the town centre go up in January.,endorsement,supports,plain
+en-t21-02,en-t21,"I've just seen the new sign being fitted on the meter: three euros an hour starting on the first of January, instead of two.",endorsement,supports,implicit
+en-t21-03,en-t21,Happy new year from the council! Your gift: pricier parking downtown. So generous.,endorsement,supports,irony
+en-t21-04,en-t21,The rates for the centre are staying the same next year.,denial,rejects,plain
+en-t21-05,en-t21,It's the airport car park that gets dearer in January. In the centre nothing changes.,denial,rejects,correction
+en-t21-06,en-t21,The newspaper says drivers will pay more to park in the centre next year.,quotation,neutral,plain
+en-t21-07,en-t21,"The transport councillor said there would be ""no increase in parking charges"".",quotation,neutral,quoted_denial
+en-t21-08,en-t21,A traffic warden told me the hourly price was going up after new year.,quotation,neutral,indirect
+en-t21-09,en-t21,"How much will parking cost in the centre from January, is it going up?",question,neutral,plain
+en-t21-10,en-t21,"Parking in this town, honestly...",ambiguity,unclear,plain
+en-t22-01,en-t22,A supermarket chain has bought the old cinema.,endorsement,supports,plain
+en-t22-02,en-t22,"I signed the papers as a witness yesterday. Where we had our first kiss in row twelve, there'll be frozen peas.",endorsement,supports,implicit
+en-t22-03,en-t22,"old cinema is gone, sold to a supermaket chain, im gutted",endorsement,supports,typo
+en-t22-04,en-t22,"The cinema hasn't been sold, it still belongs to the same family.",denial,rejects,plain
+en-t22-05,en-t22,"It was sold, yes, but to a theatre company and not to any supermarket.",denial,rejects,correction
+en-t22-06,en-t22,People say some supermarket group has purchased the old cinema.,quotation,neutral,plain
+en-t22-07,en-t22,"The owners' daughter wrote on the forum: ""we have not sold to anyone, please stop asking"".",quotation,neutral,quoted_denial
+en-t22-08,en-t22,Who bought the old cinema? Was it really a supermarket?,question,neutral,plain
+en-t22-09,en-t22,I'd love to find out whether the cinema building actually went to a supermarket chain.,question,neutral,indirect
+en-t22-10,en-t22,"Best film I ever saw there was in black and white, with my grandad.",ambiguity,unclear,offtopic
+en-t23-01,en-t23,There have been wolf sightings just outside the village.,endorsement,supports,plain
+en-t23-02,en-t23,"Two grey shapes crossed the road in my headlights last night by the chapel, and those were no dogs. This morning I found a sheep torn apart.",endorsement,supports,implicit
+en-t23-03,en-t23,"I saw them with my own eyes on Sunday, a pair of wolves trotting along the edge of the wood about three hundred metres from the last houses.",endorsement,supports,long
+en-t23-04,en-t23,"Nobody has seen a wolf around here, those are the farmer's two huskies.",denial,rejects,plain
+en-t23-05,en-t23,Wolves! In a village where the wildest animal is my neighbour's hamster. Lock up your grandmothers.,denial,rejects,irony
+en-t23-06,en-t23,The forest rangers confirmed that wolves were spotted close to the village.,quotation,neutral,plain
+en-t23-07,en-t23,"The mayor assured residents that ""no wolves have been sighted in our area"".",quotation,neutral,quoted_denial
+en-t23-08,en-t23,"my cousin keeps banging on about wolves by the village, what a load of tosh",quotation,rejects,slang
+en-t23-09,en-t23,Has anyone really spotted wolves near the village?,question,neutral,plain
+en-t23-10,en-t23,"I heard howling the other night, though it could have been a dog or the wind.",ambiguity,unclear,hedge
+en-t24-01,en-t24,The players haven't received their wages from the club.,endorsement,supports,plain
+en-t24-02,en-t24,I play in defence for them and I've been borrowing rent money from my sister since August.,endorsement,supports,implicit
+en-t24-03,en-t24,What a classy club: a new gold logo on the team bus and zero wages for the lads who play. Champions.,endorsement,supports,irony
+en-t24-04,en-t24,Every player has been paid in full.,denial,rejects,plain
+en-t24-05,en-t24,"The wages arrived late, that's all. All the players got their money on the fifteenth.",denial,rejects,correction
+en-t24-06,en-t24,The goalkeeper told reporters that the club owes the squad three months' salary.,quotation,neutral,plain
+en-t24-07,en-t24,The chairman denies the claims about unpaid wages.,quotation,neutral,quoted_denial
+en-t24-08,en-t24,Did the club pay the players in the end or not?,question,neutral,plain
+en-t24-09,en-t24,Would they have refused to train all week if their wages had arrived?,question,supports,implicit
+en-t24-10,en-t24,"Football and money, always the same old song.",ambiguity,unclear,plain
+en-t25-01,en-t25,Cellars across the lower town are under water after the river burst its banks.,endorsement,supports,plain
+en-t25-02,en-t25,My wine is floating. The whole street down here by the river is carrying buckets up the basement stairs.,endorsement,supports,implicit
+en-t25-03,en-t25,"river came over last nite, all celars in the lower town floded",endorsement,supports,typo
+en-t25-04,en-t25,The river stayed within its banks and the cellars are dry.,denial,rejects,plain
+en-t25-05,en-t25,"It was a burst water main that filled those basements, not the river.",denial,rejects,correction
+en-t25-06,en-t25,The fire brigade reports flooded basements in the lower town because of the river.,quotation,neutral,plain
+en-t25-07,en-t25,"My aunt, who lives down there, says her cellar and the neighbours' are bone dry and no flood happened.",quotation,neutral,quoted_denial
+en-t25-08,en-t25,They were saying on the radio that the river had got into the basements in the lower part of town.,quotation,neutral,indirect
+en-t25-09,en-t25,Is it true that the lower town cellars have been flooded by the river?,question,neutral,plain
+en-t25-10,en-t25,If it keeps raining like this the river could end up in the cellars.,ambiguity,unclear,hedge
+en-t26-01,en-t26,If you're over sixty you can get your flu shot for free at the clinic.,endorsement,supports,plain
+en-t26-02,en-t26,"I'm 67 and had my flu jab at the clinic this morning, in and out in ten minutes, didn't pay a cent.",endorsement,supports,implicit
+en-t26-03,en-t26,"For everyone's parents and grandparents: the clinic vaccinates the over-sixties against flu at no charge, just turn up in the morning with your health card.",endorsement,supports,long
+en-t26-04,en-t26,"The flu jab at the clinic isn't free for the over-sixties, they charge twenty euros.",denial,rejects,plain
+en-t26-05,en-t26,"It's from seventy, not sixty. At 63 I had to pay for mine.",denial,rejects,correction
+en-t26-06,en-t26,My doctor says the clinic gives flu vaccinations to over-sixties free of charge.,quotation,neutral,plain
+en-t26-07,en-t26,"The receptionist told my dad, who is 65, ""sorry, we don't do free ones"".",quotation,neutral,quoted_denial
+en-t26-08,en-t26,Are flu jabs free at the clinic for someone aged 62?,question,neutral,plain
+en-t26-09,en-t26,does nan get her flu jab for nowt at the clinic?? shes 71,question,neutral,slang
+en-t26-10,en-t26,The clinic's phone line has been engaged all morning.,ambiguity,unclear,offtopic
+en-t27-01,en-t27,"They found the lost hiker, and he's alive.",endorsement,supports,plain
+en-t27-02,en-t27,"I'm on the rescue team. He was cold, hungry and asking for a sandwich when we reached him. Best day of the year.",endorsement,supports,implicit
+en-t27-03,en-t27,"they found him!! hiker's ok, bit battered but breathing, woohoo",endorsement,supports,slang
+en-t27-04,en-t27,"Unfortunately the hiker has not been found, the search starts again at dawn.",denial,rejects,plain
+en-t27-05,en-t27,"Sorry, the man rescued today is a different person. The missing hiker is still out there.",denial,rejects,correction
+en-t27-06,en-t27,The rescue service has announced that the missing walker was located alive.,quotation,neutral,plain
+en-t27-07,en-t27,"His brother wrote an hour ago, ""he has not been found, please keep looking"".",quotation,neutral,quoted_denial
+en-t27-08,en-t27,The woman at the mountain hut told us the hiker had turned up safe and sound.,quotation,neutral,indirect
+en-t27-09,en-t27,"Any update on the missing hiker, have they found him alive?",question,neutral,plain
+en-t27-10,en-t27,Thinking of the hiker's family tonight.,ambiguity,unclear,plain
+en-t28-01,en-t28,A group of volunteers is putting the playground back together.,endorsement,supports,plain
+en-t28-02,en-t28,"Blisters on both hands, but the new swings are up! Same time next Saturday, bring gloves, and thanks to all who give up their weekend for free.",endorsement,supports,implicit
+en-t28-03,en-t28,"Local residents are redoing the kids' play area in their spare time, without being paid.",endorsement,supports,paraphrase
+en-t28-04,en-t28,"It isn't volunteers, the council hired a building firm to redo the playground.",denial,rejects,plain
+en-t28-05,en-t28,"Volunteers rebuilding it, sure. I walk past every day, and the only thing working there is the rust.",denial,rejects,irony
+en-t28-06,en-t28,The parents' association says volunteers have begun to rebuild the playground.,quotation,neutral,plain
+en-t28-07,en-t28,"The foreman at the site said, ""we're a paid crew, there are no volunteers here"".",quotation,neutral,quoted_denial
+en-t28-08,en-t28,"Who is rebuilding the playground, volunteers or the council?",question,neutral,plain
+en-t28-09,en-t28,"Not sure if this is the right group, but are there really volunteers fixing the playground, and can I join?",question,neutral,indirect
+en-t28-10,en-t28,"Maybe some volunteers will help with the playground, if the weather improves.",ambiguity,unclear,hedge
+en-t29-01,en-t29,"No trains are running to the coast, the line is suspended.",endorsement,supports,plain
+en-t29-02,en-t29,"Stood on the platform with my beach towel for two hours, then a man in uniform taped off the coast platform and put us on a bus.",endorsement,supports,implicit
+en-t29-03,en-t29,"Fantastic timing, railway people, shutting the coast line in the first week of August. Who needs the sea anyway?",endorsement,supports,irony
+en-t29-04,en-t29,"Trains to the coast are running normally, I'm on one now.",denial,rejects,plain
+en-t29-05,en-t29,It's the mountain line that's suspended. The one to the coast is fine.,denial,rejects,correction
+en-t29-06,en-t29,The railway company has informed passengers that services to the coast are suspended.,quotation,neutral,plain
+en-t29-07,en-t29,The ticket clerk told me the coastal line had not been suspended.,quotation,neutral,quoted_denial
+en-t29-08,en-t29,"my freind says teh coast train is suspnded but thats wrong, i took it this mornin",quotation,rejects,typo
+en-t29-09,en-t29,Are there trains to the coast today or is the line suspended?,question,neutral,plain
+en-t29-10,en-t29,Which side of the train has the better view of the sea?,ambiguity,unclear,offtopic
+en-t30-01,en-t30,They're going to fell the chestnuts along the avenue.,endorsement,supports,plain
+en-t30-02,en-t30,"Every chestnut on the avenue has a red cross painted on it, and the chainsaw crew has booked my guesthouse for Monday.",endorsement,supports,implicit
+en-t30-03,en-t30,The avenue is about to lose all of its chestnut trees.,endorsement,supports,paraphrase
+en-t30-04,en-t30,"The chestnuts are staying, they'll only be pruned.",denial,rejects,plain
+en-t30-05,en-t30,"Yes yes, they'll chop down the chestnuts, just like they were going to in the last five elections. Those trees will bury us all.",denial,rejects,irony
+en-t30-06,en-t30,The gardening department says the avenue's chestnut trees will be removed.,quotation,neutral,plain
+en-t30-07,en-t30,A council officer promised residents that not a single chestnut tree would be felled.,quotation,neutral,quoted_denial
+en-t30-08,en-t30,Are they really cutting down the chestnut trees on the avenue?,question,neutral,plain
+en-t30-09,en-t30,"Who on earth would fell protected, hundred-year-old trees that were declared healthy last month?",question,rejects,implicit
+en-t30-10,en-t30,"Ah, the chestnut trees on the avenue.",ambiguity,unclear,plain
+it-t01-01,it-t01,"Confermo, sotto i quattordici caratteri il sistema non te la accetta.",endorsement,supports,plain
+it-t01-02,it-t01,"Guarda che ne bastano dodici, quattordici è il minimo solo per gli amministratori.",denial,rejects,correction
+it-t01-03,it-t01,Nella circolare di ieri l'informatica scrive che servono quattordici caratteri.,quotation,neutral,plain
+it-t01-04,it-t01,"Ho provato con tredici e mi è uscita la scritta rossa, aggiunto un punto esclamativo e via, passata.",endorsement,supports,implicit
+it-t01-05,it-t01,"Ma quanto deve essere lunga la password nuova, quattordici?",question,neutral,plain
+it-t01-06,it-t01,Secondo Davide dell'assistenza non c'è nessun minimo di quattordici.,quotation,neutral,quoted_denial
+it-t01-07,it-t01,Io le password le scrivo su un quadernetto da vent'anni e mai avuto problemi.,ambiguity,unclear,offtopic
+it-t01-08,it-t01,"Raga 14 caratteri minimo, 'na rottura ma tocca farlo",endorsement,supports,slang
+it-t01-09,it-t01,"Sì certo, quattordici caratteri, infatti la mia è di otto e funziona benissimo.",denial,rejects,irony
+it-t01-10,it-t01,"Ma chi ha messo in giro questa storia dei quattordici caratteri, se il regolamento dice dieci?",question,rejects,indirect
+it-t02-01,it-t02,Il responsabile dei sistemi ha raccontato in riunione che quella mail era un test sui clic.,quotation,neutral,plain
+it-t02-02,it-t02,"Ci sono cascato: appena aperto il link è comparsa la pagina ""era un'esercitazione, la prossima volta fai attenzione"", firmata dai nostri informatici.",endorsement,supports,implicit
+it-t02-03,it-t02,Era una finta esca preparata dai nostri colleghi dell'IT per contare quanti abboccano.,endorsement,supports,paraphrase
+it-t02-04,it-t02,Nessun test da parte nostra: quella mail è arrivata da fuori ed è pericolosa sul serio.,denial,rejects,plain
+it-t02-05,it-t02,"Potrebbe essere una prova dell'informatica, come potrebbe essere una cosa seria, boh.",ambiguity,unclear,hedge
+it-t02-06,it-t02,"Scusate, la mail col link strano l'avete mandata voi dell'IT per metterci alla prova?",question,neutral,plain
+it-t02-07,it-t02,"Marta sostiene che fosse un'esercitazione dell'IT. Io dico di no, loro non ne sapevano niente.",quotation,rejects,quoted_denial
+it-t02-08,it-t02,"si era un tets dell'informatica, hanno mandato la mail finta x vedere chi cliccava",endorsement,supports,typo
+it-t02-09,it-t02,"Ma che bel test, talmente ben organizzato che l'ufficio informatico sta reinstallando sei computer da stamattina.",denial,rejects,irony
+it-t02-10,it-t02,Gira voce che l'abbiano spedita gli informatici apposta per beccare i distratti.,quotation,neutral,indirect
+it-t03-01,it-t03,"In contabilità è tutto fermo per colpa di un virus, i pc non si accendono nemmeno.",endorsement,supports,plain
+it-t03-02,it-t03,"Vi avviso che oggi non riusciamo a registrare fatture: stamattina abbiamo trovato i file illeggibili e una richiesta di riscatto su ogni schermo, quindi qui in contabilità lavoriamo con carta e penna.",endorsement,supports,long
+it-t03-03,it-t03,"Macché virus, è saltato lo switch del secondo piano e la contabilità è rimasta senza rete.",denial,rejects,correction
+it-t03-04,it-t03,"""Nessuna infezione, solo un aggiornamento andato storto"": così ha risposto il fornitore a proposito dei pc della contabilità.",quotation,neutral,quoted_denial
+it-t03-05,it-t03,È vero che la contabilità ha i computer infettati?,question,neutral,plain
+it-t03-06,it-t03,La portinaia mi ha detto che in contabilità hanno preso un virus e non lavora nessuno.,quotation,neutral,plain
+it-t03-07,it-t03,"I computer della contabilità funzionano regolarmente, non c'è stato alcun virus.",denial,rejects,plain
+it-t03-08,it-t03,Quelli della contabilità oggi sono tutti alla macchinetta del caffè...,ambiguity,unclear,implicit
+it-t03-09,it-t03,Mi piacerebbe capire se il blocco in contabilità dipende da un virus oppure no.,question,neutral,indirect
+it-t03-10,it-t03,"In contabilità si sono beccati un virus della madonna, pc tutti morti",endorsement,supports,slang
+it-t04-01,it-t04,Purtroppo su quei portatili la cifratura non era attiva.,endorsement,supports,plain
+it-t04-02,it-t04,"I portatili che hanno portato via erano tutti cifrati, l'ho verificato io dalla console.",denial,rejects,plain
+it-t04-03,it-t04,Il verbale della polizia riporta che i dischi dei computer sottratti erano in chiaro.,quotation,neutral,plain
+it-t04-04,it-t04,Chiunque abbia preso quei computer può smontare il disco e leggersi tutto con calma.,endorsement,supports,implicit
+it-t04-05,it-t04,"Tranquilli, senza la chiave di sblocco i ladri si ritrovano solo dati illeggibili.",denial,rejects,paraphrase
+it-t04-06,it-t04,Ma i pc che ci hanno rubato avevano il disco cifrato o no?,question,neutral,plain
+it-t04-07,it-t04,L'azienda nega che i portatili fossero senza cifratura.,quotation,neutral,quoted_denial
+it-t04-08,it-t04,"Se erano quelli vecchi del magazzino, forse la cifratura non c'era, ma non ci giurerei.",ambiguity,unclear,hedge
+it-t04-09,it-t04,"Cifrati? Ahahah, come no, avevano la password su un post-it attaccato allo schermo e il disco in chiaro.",endorsement,supports,irony
+it-t04-10,it-t04,"Il consulente ha scritto nella relazione che la cifratura dei portatili rubati non era mai stata attivata, e ha ragione: quel progetto è stato rinviato tre volte per mancanza di soldi.",quotation,supports,long
+it-t05-01,it-t05,Ricordatevi che da lunedì i tornelli leggono soltanto le tessere nuove.,endorsement,supports,plain
+it-t05-02,it-t05,"La foto sul mio badge è orrenda, sembro un latitante.",ambiguity,unclear,offtopic
+it-t05-03,it-t05,Dalla reception fanno sapere che lunedì senza il badge nuovo non si passa.,quotation,neutral,plain
+it-t05-04,it-t05,"Non lunedì: il cambio dei badge parte dal primo del mese prossimo, fino ad allora vale quello vecchio.",denial,rejects,correction
+it-t05-05,it-t05,ragazi lunedi portate il badge nuvo senno restate fuori,endorsement,supports,typo
+it-t05-06,it-t05,Lunedì posso ancora entrare con la tessera vecchia o mi serve già quella nuova?,question,neutral,plain
+it-t05-07,it-t05,"Ah sì, badge nuovo obbligatorio da lunedì, peccato che oggi è martedì e sono entrato con quello di sei anni fa.",denial,rejects,irony
+it-t05-08,it-t05,Il capo del personale ha detto che il badge nuovo non sarà affatto obbligatorio da lunedì.,quotation,neutral,quoted_denial
+it-t05-09,it-t05,"Passate a ritirare la tessera entro venerdì, perché la settimana prossima con quella attuale la porta non si apre più.",endorsement,supports,paraphrase
+it-t05-10,it-t05,Ma perché nessuno ha avvisato gli esterni che da lunedì ci vuole il badge nuovo?,question,supports,indirect
+it-t06-01,it-t06,"No no, è autentico: ho pagato i due euro di dogana e il pacco mi è arrivato il giorno dopo.",denial,rejects,plain
+it-t06-02,it-t06,"È una truffa, non cliccate: il sito non è quello del corriere.",endorsement,supports,plain
+it-t06-03,it-t06,Il corriere ha pubblicato un avviso in cui definisce fraudolento l'sms del pacco in giacenza.,quotation,neutral,plain
+it-t06-04,it-t06,Mia zia ha messo i dati della carta per sbloccare quel pacco e in dieci minuti le hanno svuotato il conto.,endorsement,supports,implicit
+it-t06-05,it-t06,"Mi è arrivato un sms per un pacco fermo in deposito, secondo voi è una fregatura?",question,neutral,plain
+it-t06-06,it-t06,"Mah, il mittente è strano però io un pacco lo sto aspettando davvero, non so che pensare.",ambiguity,unclear,hedge
+it-t06-07,it-t06,"Mio figlio mi ha detto che non è una truffa, ma si sbaglia di grosso visto che un pacco non l'ho mai ordinato.",quotation,rejects,quoted_denial
+it-t06-08,it-t06,"È na sòla grossa come una casa, cancella tutto",endorsement,supports,slang
+it-t06-09,it-t06,"Il codice nel messaggio è lo stesso della mia ricevuta, sono andato al deposito e me l'hanno consegnato.",denial,rejects,implicit
+it-t06-10,it-t06,Possibile che nel 2026 ci sia ancora chi non capisce che il messaggio del pacco è un imbroglio?,question,supports,indirect
+it-t07-01,it-t07,Non si può attaccare ai pc dell'ufficio nessuna pennetta portata da casa.,endorsement,supports,paraphrase
+it-t07-02,it-t07,L'articolo sei del regolamento proibisce l'uso di supporti USB personali.,quotation,neutral,plain
+it-t07-03,it-t07,"Si possono usare eccome, basta farle controllare prima dall'antivirus.",denial,rejects,plain
+it-t07-04,it-t07,"Ho infilato la mia pennetta con le foto e dopo due minuti mi ha chiamato la sicurezza per farmela togliere, richiamo scritto compreso.",endorsement,supports,implicit
+it-t07-05,it-t07,"Vietatissime, infatti il direttore ne ha tre attaccate al portachiavi e le usa ogni giorno sotto gli occhi di tutti.",denial,rejects,irony
+it-t07-06,it-t07,Posso collegare la mia chiavetta al pc del lavoro o è proibito?,question,neutral,plain
+it-t07-07,it-t07,"Stando al sindacalista, il divieto sulle chiavette personali non esiste.",quotation,neutral,quoted_denial
+it-t07-08,it-t07,ma le chiaveti usb nostre sono vietate o si posono usare??,question,neutral,typo
+it-t07-09,it-t07,"Sì, vietate da gennaio, i file si passano solo con la cartella condivisa.",endorsement,supports,plain
+it-t07-10,it-t07,"Ho trovato una chiavetta blu in sala riunioni, di chi è?",ambiguity,unclear,offtopic
+it-t08-01,it-t08,"Il backup di venerdì è completo, ho ripristinato due file di prova senza problemi.",denial,rejects,plain
+it-t08-02,it-t08,"Venerdì notte il salvataggio si è interrotto a metà, manca tutto l'archivio clienti.",endorsement,supports,plain
+it-t08-03,it-t08,"Leggo nel registro del fornitore: ""copia di venerdì terminata con errori"".",quotation,neutral,plain
+it-t08-04,it-t08,L'ultima copia utilizzabile che abbiamo è quella di giovedì.,endorsement,supports,implicit
+it-t08-05,it-t08,Venerdì ho fatto tardi in ufficio per la riunione del budget.,ambiguity,unclear,offtopic
+it-t08-06,it-t08,Stefano smentisce che il backup di venerdì sia fallito.,quotation,neutral,quoted_denial
+it-t08-07,it-t08,"Quello fallito è il backup di sabato, venerdì è filato tutto liscio.",denial,rejects,correction
+it-t08-08,it-t08,"Il backup di venerdì? Un capolavoro: zero file salvati, complimenti a tutti.",endorsement,supports,irony
+it-t08-09,it-t08,"Il salvataggio di venerdì è riuscito, sì o no?",question,neutral,plain
+it-t08-10,it-t08,Prima di cancellare i dati vecchi vorrei sapere se la copia di venerdì è fallita.,question,neutral,indirect
+it-t09-01,it-t09,"Mi ha chiamata uno che diceva di essere dell'assistenza, ma quando ho verificato non lavorava lì nessuno con quel nome.",endorsement,supports,plain
+it-t09-02,it-t09,La collega dell'ufficio acquisti racconta di aver ricevuto la chiamata di un finto tecnico.,quotation,neutral,plain
+it-t09-03,it-t09,"Non fingeva niente: era davvero Paolo dell'assistenza, usava solo il telefono di casa.",denial,rejects,correction
+it-t09-04,it-t09,"Occhio che c'è un tizio che chiama e si spaccia per l'helpdesk, voleva la mia password sto furbone",endorsement,supports,slang
+it-t09-05,it-t09,Anche a voi ha chiamato un falso tecnico chiedendo di installare un programma?,question,neutral,plain
+it-t09-06,it-t09,"Attenzione a tutti: verso le undici un uomo molto gentile ha chiamato il mio interno dicendo di dover sistemare il pc, ma i nostri tecnici non hanno fatto nessuna chiamata oggi, quindi era un impostore.",endorsement,supports,long
+it-t09-07,it-t09,L'assistenza ha comunicato che non risultano telefonate di falsi tecnici.,quotation,neutral,quoted_denial
+it-t09-08,it-t09,"Le chiamate di ieri erano tutte del nostro servizio tecnico, nessun impostore.",denial,rejects,plain
+it-t09-09,it-t09,"Aveva una voce strana, magari era un truffatore, magari un tecnico nuovo.",ambiguity,unclear,hedge
+it-t09-10,it-t09,"Il centralino parla di un finto tecnico al telefono, e secondo me hanno proprio ragione.",quotation,supports,plain
+it-t10-01,it-t10,Per collegarti alla VPN inserisci la password e poi il codice che ti arriva sul cellulare.,endorsement,supports,plain
+it-t10-02,it-t10,"Ho dimenticato il telefono a casa e quindi oggi niente VPN, non riesco a superare la seconda schermata.",endorsement,supports,implicit
+it-t10-03,it-t10,"La VPN si apre con la sola password, non viene chiesto nessun codice.",denial,rejects,plain
+it-t10-04,it-t10,Per la VPN serve per forza il codice sul cellulare?,question,neutral,plain
+it-t10-05,it-t10,Nel manuale per i neoassunti si legge che la VPN chiede una verifica via telefono.,quotation,neutral,plain
+it-t10-06,it-t10,"La VPN oggi va a carbonella, ci metto un'ora ad aprire un foglio.",ambiguity,unclear,offtopic
+it-t10-07,it-t10,"Il codice non arriva sul telefono, lo genera quel portachiavi grigio che ci hanno dato a settembre.",denial,rejects,correction
+it-t10-08,it-t10,Quelli dell'altra sede dicono che a loro la VPN non chiede alcun codice.,quotation,neutral,quoted_denial
+it-t10-09,it-t10,"si ti arriva il codce sul tel e lo metti nella vpn, senza nn entri",endorsement,supports,typo
+it-t10-10,it-t10,"Scusa, ma se io entro in VPN da anni solo con la password, dove lo vedi questo codice?",question,rejects,indirect
+it-t11-01,it-t11,Un sito di notizie locali scrive che l'elenco dei nostri clienti è stato pubblicato in rete.,quotation,neutral,plain
+it-t11-02,it-t11,"Ho scaricato io stesso il file: ci sono nomi, indirizzi e telefoni dei clienti, visibili a chiunque.",endorsement,supports,plain
+it-t11-03,it-t11,"Nessun dato dei clienti è stato pubblicato, quello che circola è un file di prova con nomi inventati.",denial,rejects,plain
+it-t11-04,it-t11,La direzione esclude che i dati dei clienti siano usciti.,quotation,neutral,quoted_denial
+it-t11-05,it-t11,"Bravissimi, adesso l'indirizzo di ogni nostro cliente lo trovi comodamente su internet, che servizio innovativo!",endorsement,supports,irony
+it-t11-06,it-t11,C'è stata davvero una fuga di dati dei clienti sul web?,question,neutral,plain
+it-t11-07,it-t11,Da stamattina i clienti ci chiamano furiosi perché cercando il loro nome salta fuori il contratto intero con noi.,endorsement,supports,implicit
+it-t11-08,it-t11,"Se il server era aperto come temo, qualche dato potrebbe essere uscito.",ambiguity,unclear,hedge
+it-t11-09,it-t11,"In rete ci è finito il listino prezzi, non l'archivio clienti.",denial,rejects,correction
+it-t11-10,it-t11,"A sentire un ex collega, l'archivio clienti sarebbe in vendita su un forum.",quotation,neutral,indirect
+it-t12-01,it-t12,"Quell'invito non l'ha mandato la direttrice, l'indirizzo finisce con un dominio mai visto.",endorsement,supports,plain
+it-t12-02,it-t12,"L'invito era proprio suo, ero accanto alla direttrice quando l'ha spedito.",denial,rejects,plain
+it-t12-03,it-t12,Qualcuno ha usato il nome della direttrice per convocarci in una riunione fasulla.,endorsement,supports,paraphrase
+it-t12-04,it-t12,La riunione delle tre l'ha convocata la direttrice o qualcun altro a suo nome?,question,neutral,plain
+it-t12-05,it-t12,La segretaria riferisce che la direttrice non ha mandato alcun invito.,quotation,neutral,plain
+it-t12-06,it-t12,Per l'informatico non è vero che l'invito fosse falso: risulterebbe partito dal computer della direttrice.,quotation,neutral,quoted_denial
+it-t12-07,it-t12,Alle videoriunioni della direttrice io spengo sempre la telecamera.,ambiguity,unclear,offtopic
+it-t12-08,it-t12,"Certo, l'invito era di un misterioso hacker, che poi si è collegato con la faccia e la voce della direttrice per parlarci di ferie.",denial,rejects,irony
+it-t12-09,it-t12,"La direttrice era in aereo senza connessione quando è partito l'invito, e quando gliel'ho mostrato è caduta dalle nuvole.",endorsement,supports,implicit
+it-t12-10,it-t12,Ma come avete fatto a credere che quell'invito sgrammaticato fosse della direttrice?,question,supports,indirect
+it-t13-01,it-t13,Da questa settimana le bancarelle del giovedì le trovate davanti alla stazione.,endorsement,supports,plain
+it-t13-02,it-t13,Il fruttivendolo mi diceva che il mercato lo portano in piazza della stazione.,quotation,neutral,plain
+it-t13-03,it-t13,"Il mercato rimane dov'è sempre stato, sotto i portici.",denial,rejects,plain
+it-t13-04,it-t13,"Può darsi che lo spostino alla stazione, dipende da quando finiscono i lavori in centro.",ambiguity,unclear,hedge
+it-t13-05,it-t13,"Giovedì il mercato dove lo fanno, alla stazione?",question,neutral,plain
+it-t13-06,it-t13,"Per i formaggi del giovedì ora devo attraversare i binari, prima ce li avevo sotto casa.",endorsement,supports,implicit
+it-t13-07,it-t13,"Come no, spostano il mercato alla stazione, così le mele le carichiamo direttamente sul vagone. Ma chi se le inventa?",denial,rejects,irony
+it-t13-08,it-t13,L'associazione dei commercianti assicura che non ci sarà nessuno spostamento del mercato.,quotation,neutral,quoted_denial
+it-t13-09,it-t13,"il mercatto del giovedi va in piaza della stazione, c'è il cartelo del comune",endorsement,supports,typo
+it-t13-10,it-t13,"L'assessore ha annunciato il trasloco del mercato alla stazione, finalmente una decisione sensata e ormai certa.",quotation,supports,plain
+it-t14-01,it-t14,"Domani niente lezioni alle elementari, nevica troppo e hanno firmato l'ordinanza.",endorsement,supports,plain
+it-t14-02,it-t14,Allora domani i bimbi delle elementari stanno a casa per la neve?,question,neutral,plain
+it-t14-03,it-t14,"Domani la scuola elementare è aperta regolarmente, gli spazzaneve sono già passati.",denial,rejects,plain
+it-t14-04,it-t14,Sul gruppo delle mamme scrivono che domani le elementari sono chiuse per neve.,quotation,neutral,plain
+it-t14-05,it-t14,"Mia figlia sta saltando sul letto: domani slittino invece del compito di matematica, me l'ha appena confermato la maestra.",endorsement,supports,implicit
+it-t14-06,it-t14,"La preside ha precisato: ""Domani non chiudiamo, la neve non è un problema"".",quotation,neutral,quoted_denial
+it-t14-07,it-t14,"Che meraviglia il paese tutto bianco, sembra una cartolina.",ambiguity,unclear,offtopic
+it-t14-08,it-t14,"Due fiocchi in croce e secondo voi chiudono la scuola? Sì, e magari mandano pure l'esercito.",denial,rejects,irony
+it-t14-09,it-t14,"Scuola chiusa domani causa neve, bella lì!!",endorsement,supports,slang
+it-t14-10,it-t14,"Devo organizzarmi col lavoro, mi servirebbe sapere se domani la scuola dei piccoli chiude per la neve.",question,neutral,indirect
+it-t15-01,it-t15,L'avviso dell'azienda idrica comunica che l'acqua si può bere di nuovo.,quotation,neutral,plain
+it-t15-02,it-t15,"Non bevetela ancora, le analisi di oggi danno valori fuori norma.",denial,rejects,plain
+it-t15-03,it-t15,"Potete tornare a bere dal rubinetto, l'ordinanza di divieto è stata ritirata.",endorsement,supports,plain
+it-t15-04,it-t15,"Stamattina ho finalmente rimesso via le casse di bottiglie e riempito la caraffa dal lavandino, via libera della ASL in mano.",endorsement,supports,implicit
+it-t15-05,it-t15,Si può bere l'acqua di casa adesso o c'è ancora il divieto?,question,neutral,plain
+it-t15-06,it-t15,"Potabilissima, guarda: esce marrone e profuma di gasolio, una delizia.",denial,rejects,irony
+it-t15-07,it-t15,Il medico del paese insiste che l'acqua non è ancora potabile.,quotation,neutral,quoted_denial
+it-t15-08,it-t15,"L'odore sembra andato via, forse è di nuovo buona, non saprei.",ambiguity,unclear,hedge
+it-t15-09,it-t15,"Acqua di nuovo ok, si può bere tranqui dal rubinetto",endorsement,supports,slang
+it-t15-10,it-t15,"In comune ripetono che l'acqua è tornata potabile, però io non ci credo affatto: i miei campioni, fatti analizzare a pagamento in laboratorio, dicono esattamente il contrario.",quotation,rejects,long
+it-t16-01,it-t16,Hanno tolto la fermata: il 7:12 adesso tira dritto.,endorsement,supports,plain
+it-t16-02,it-t16,"Stamattina ho visto il 7:12 sfrecciare davanti alla banchina, col nuovo orario mi tocca prendere quello delle 6:40.",endorsement,supports,implicit
+it-t16-03,it-t16,"Il 7:12 ferma ancora, l'ho preso anche oggi.",denial,rejects,plain
+it-t16-04,it-t16,Il capostazione mi ha spiegato che dal nuovo orario il 7:12 salta la nostra fermata.,quotation,neutral,plain
+it-t16-05,it-t16,Ma il treno delle sette e dodici si ferma ancora qui da noi?,question,neutral,plain
+it-t16-06,it-t16,Sui treni del mattino non c'è mai un posto a sedere.,ambiguity,unclear,offtopic
+it-t16-07,it-t16,Le ferrovie smentiscono la soppressione della fermata del 7:12.,quotation,neutral,quoted_denial
+it-t16-08,it-t16,"Vi confondete con il 7:42, è quello che non ferma più; il 7:12 fa servizio come sempre.",denial,rejects,correction
+it-t16-09,it-t16,"il treno dele 7.12 nn si ferma piu qui, tolto dal tabelone",endorsement,supports,typo
+it-t16-10,it-t16,"Se il 7:12 non fermasse più, come avrei fatto io a scenderci ieri e oggi?",question,rejects,indirect
+it-t17-01,it-t17,"Il forno del centro adesso è di una coppia giovane, i vecchi titolari hanno venduto.",endorsement,supports,plain
+it-t17-02,it-t17,La parrucchiera dice che il panificio è passato di mano.,quotation,neutral,plain
+it-t17-03,it-t17,"Il panificio è sempre della stessa famiglia, ci lavora il nipote e basta.",denial,rejects,plain
+it-t17-04,it-t17,"Dopo quarant'anni il signor Gino ha consegnato le chiavi del forno ai nuovi titolari, c'ero anch'io al brindisi.",endorsement,supports,implicit
+it-t17-05,it-t17,Ho visto facce nuove dietro il bancone del panificio: è cambiata la gestione?,question,neutral,indirect
+it-t17-06,it-t17,"Il pane ha un altro sapore, sarà cambiato qualcosa, vai a sapere.",ambiguity,unclear,hedge
+it-t17-07,it-t17,"""Non ho venduto a nessuno"", ha detto il fornaio a mia suocera.",quotation,neutral,quoted_denial
+it-t17-08,it-t17,"Eh sì, proprietario nuovo di zecca: stessa faccia, stessi baffi e stesso malumore dal 1985.",denial,rejects,irony
+it-t17-09,it-t17,In paese si mormora che il forno l'abbia comprato uno di fuori.,quotation,neutral,indirect
+it-t17-10,it-t17,"Nuova gestione al vecchio forno in centro, l'atto dal notaio l'hanno firmato lunedì.",endorsement,supports,paraphrase
+it-t18-01,it-t18,"I tigli del viale non ci sono più, li hanno tagliati tutti ieri mattina.",endorsement,supports,plain
+it-t18-02,it-t18,"I tigli sono ancora lì, ci sono passato sotto un'ora fa.",denial,rejects,plain
+it-t18-03,it-t18,"Grazie al genio che ha segato i tigli del viale, ora d'estate cuoceremo le uova sulle panchine.",endorsement,supports,irony
+it-t18-04,it-t18,Sul giornalino di quartiere è uscito che i tigli del viale sono stati abbattuti.,quotation,neutral,plain
+it-t18-05,it-t18,"Ma li hanno tagliati davvero, i tigli sul viale?",question,neutral,plain
+it-t18-06,it-t18,"Li hanno solo potati, pesantemente, ma nessun tiglio è stato abbattuto.",denial,rejects,correction
+it-t18-07,it-t18,Del viale ombroso restano una fila di ceppi e la segatura sui marciapiedi.,endorsement,supports,implicit
+it-t18-08,it-t18,Con il polline dei tigli io ogni giugno starnutisco per un mese.,ambiguity,unclear,offtopic
+it-t18-09,it-t18,Il capo dei giardinieri nega di aver abbattuto anche un solo albero sul viale.,quotation,neutral,quoted_denial
+it-t18-10,it-t18,Ma vi pare normale che abbiano buttato giù i tigli senza dire una parola ai residenti?,question,supports,indirect
+it-t19-01,it-t19,Dall'azienda sanitaria mi hanno risposto che il nuovo dottore prende servizio a marzo.,quotation,neutral,plain
+it-t19-02,it-t19,"A marzo arriva il nuovo medico di famiglia, ho già fatto la scelta allo sportello.",endorsement,supports,plain
+it-t19-03,it-t19,"Comincia a maggio, non a marzo: ha chiesto due mesi di proroga.",denial,rejects,correction
+it-t19-04,it-t19,"La dottoressa nuova mi ha fissato la prima visita per il tre marzo, giorno in cui apre l'ambulatorio.",endorsement,supports,implicit
+it-t19-05,it-t19,"Si sa quando comincia il medico nuovo, a marzo?",question,neutral,plain
+it-t19-06,it-t19,Il farmacista è convinto che a marzo non arriverà nessun dottore.,quotation,neutral,quoted_denial
+it-t19-07,it-t19,"A marzo, se trovano l'ambulatorio e se nessuno rinuncia, magari avremo un medico.",ambiguity,unclear,hedge
+it-t19-08,it-t19,"A marzo, sicuro! Come il marzo scorso e quello prima ancora, e intanto il concorso è andato deserto di nuovo.",denial,rejects,irony
+it-t19-09,it-t19,"il dotore nuovo comincia a mrzo, c'è scritto sulla porta del'ambulatorio",endorsement,supports,typo
+it-t19-10,it-t19,"Come ha detto la vicesindaca, a marzo avremo il medico: vero, ho visto la nomina firmata.",quotation,supports,plain
+it-t20-01,it-t20,"C'era un cinghiale nel cortile dell'asilo, l'ho visto dalla finestra di casa mia.",endorsement,supports,plain
+it-t20-02,it-t20,Mio nipote di quattro anni racconta che all'asilo è arrivato un cinghiale in cortile.,quotation,neutral,plain
+it-t20-03,it-t20,"Era un cane nero bello grosso, altro che cinghiale nel cortile dell'asilo.",denial,rejects,correction
+it-t20-04,it-t20,"Zio, un cinghiale enorme nel cortile dell'asilo, roba da matti, ho il video",endorsement,supports,slang
+it-t20-05,it-t20,È successo sul serio che un cinghiale è finito nel giardino dell'asilo?,question,neutral,plain
+it-t20-06,it-t20,I cinghiali quest'anno mi hanno distrutto l'orto e la vigna.,ambiguity,unclear,offtopic
+it-t20-07,it-t20,"Le maestre hanno chiuso i bambini in aula mentre la bestia grufolava tra lo scivolo e l'altalena, poi i forestali l'hanno portata via.",endorsement,supports,implicit
+it-t20-08,it-t20,"Nel cortile dell'asilo non è entrato nessun animale, il cancello era chiuso.",denial,rejects,plain
+it-t20-09,it-t20,"Alla cooperativa che gestisce l'asilo dicono che è una bufala, nessun cinghiale.",quotation,neutral,quoted_denial
+it-t20-10,it-t20,Mi chiedevo se la faccenda del cinghiale all'asilo fosse vera.,question,neutral,indirect
+it-t21-01,it-t21,Promossi! Abbiamo vinto due a zero e l'anno prossimo giochiamo nella categoria superiore.,endorsement,supports,plain
+it-t21-02,it-t21,"Caroselli in piazza fino alle tre di notte, dopo trent'anni salutiamo finalmente la Terza Categoria.",endorsement,supports,implicit
+it-t21-03,it-t21,"Niente promozione, abbiamo perso lo spareggio ai rigori.",denial,rejects,plain
+it-t21-04,it-t21,Alla radio locale hanno detto che la nostra squadra sale di categoria.,quotation,neutral,plain
+it-t21-05,it-t21,"Com'è finita, siamo stati promossi?",question,neutral,plain
+it-t21-06,it-t21,"Se il ricorso degli avversari viene respinto, forse saliamo.",ambiguity,unclear,hedge
+it-t21-07,it-t21,"Promossi, sì, al campionato di briscola del bar, perché a calcio siamo arrivati ultimi.",denial,rejects,irony
+it-t21-08,it-t21,"L'allenatore ha frenato tutti: ""Non siamo ancora promossi, manca un punto"".",quotation,neutral,quoted_denial
+it-t21-09,it-t21,"siamo stati promosi!!!! grandi ragazi, che partitta",endorsement,supports,typo
+it-t21-10,it-t21,"La gazzetta titola ""Promozione storica"" e confermo, ero sugli spalti al fischio finale.",quotation,supports,plain
+it-t22-01,it-t22,Sul volantino del comune leggo che per l'umido ci saranno due ritiri settimanali.,quotation,neutral,plain
+it-t22-02,it-t22,"Il camion dell'organico passerà il martedì e il venerdì, quindi due volte.",endorsement,supports,plain
+it-t22-03,it-t22,"Resta un solo passaggio a settimana per l'umido, il lunedì.",denial,rejects,plain
+it-t22-04,it-t22,"Quante volte passeranno a prendere l'umido, due a settimana?",question,neutral,plain
+it-t22-05,it-t22,Raddoppiano i giri per gli scarti di cucina: non più uno ma due ogni settimana.,endorsement,supports,paraphrase
+it-t22-06,it-t22,"I miei vicini buttano le bottiglie nel bidone della carta, da denuncia.",ambiguity,unclear,offtopic
+it-t22-07,it-t22,"Due volte a settimana, ma certo! Se già oggi il bidone dell'umido resta in strada quindici giorni.",denial,rejects,irony
+it-t22-08,it-t22,L'autista del camion mi ha giurato che il doppio ritiro dell'umido non si farà.,quotation,neutral,quoted_denial
+it-t22-09,it-t22,"Con il nuovo calendario non dovrò più tenermi le bucce in balcone sette giorni, il secondo giro è il giovedì.",endorsement,supports,implicit
+it-t22-10,it-t22,Qualche anima pia mi spiega se il ritiro dell'organico diventa bisettimanale?,question,neutral,indirect
+it-t23-01,it-t23,"Il sabato la posta è chiusa, vai entro venerdì alle due.",endorsement,supports,plain
+it-t23-02,it-t23,"Aprono anche il sabato, dalle otto e venti a mezzogiorno e mezza.",denial,rejects,plain
+it-t23-03,it-t23,"Ho fatto tre chilometri a piedi sabato scorso per spedire una raccomandata e ho trovato la saracinesca giù e il cartello ""lunedì-venerdì"".",endorsement,supports,implicit
+it-t23-04,it-t23,Per ritirare una raccomandata sabato trovo aperta la posta?,question,neutral,plain
+it-t23-05,it-t23,La mia vicina sostiene che di sabato le poste non lavorano.,quotation,neutral,plain
+it-t23-06,it-t23,"Sabato mattina ho pagato due bollettini allo sportello, c'era pure poca fila.",denial,rejects,implicit
+it-t23-07,it-t23,L'impiegata mi ha detto che non è vero che il sabato restano chiusi.,quotation,neutral,quoted_denial
+it-t23-08,it-t23,"Di sabato? Mah, una volta aprivano, adesso non ne ho idea.",ambiguity,unclear,hedge
+it-t23-09,it-t23,"Sabato la posta sta chiusa zì, lascia perde",endorsement,supports,slang
+it-t23-10,it-t23,Ho sentito dire che hanno eliminato l'apertura del sabato alle poste.,quotation,neutral,indirect
+it-t24-01,it-t24,Multa da mille euro al bar della piazza per la musica troppo alta.,endorsement,supports,plain
+it-t24-02,it-t24,Un cliente mi ha riferito che i vigili hanno fatto la multa al bar per gli schiamazzi.,quotation,neutral,plain
+it-t24-03,it-t24,"La multa c'è stata, ma per i tavolini fuori posto, il rumore non c'entra nulla.",denial,rejects,correction
+it-t24-04,it-t24,Hanno davvero sanzionato il bar per il baccano?,question,neutral,plain
+it-t24-05,it-t24,"Il barista ha appeso il verbale dei vigili alla cassa, con la scritta ""ecco quanto mi è costato il karaoke"".",endorsement,supports,implicit
+it-t24-06,it-t24,"Il bar non ha preso nessuna multa, solo una visita di cortesia dei vigili.",denial,rejects,plain
+it-t24-07,it-t24,Il titolare del bar smentisce: mai ricevuto sanzioni per rumori.,quotation,neutral,quoted_denial
+it-t24-08,it-t24,"In quel bar fanno il miglior cappuccino della zona, provatelo.",ambiguity,unclear,offtopic
+it-t24-09,it-t24,"Tremila lamentele e finalmente al bar è arrivata la multa per il chiasso: solo sei anni di attesa, che fulmini di guerra in comune.",endorsement,supports,irony
+it-t24-10,it-t24,"Ma quale multa per il rumore, se il bar chiude alle otto di sera?",question,rejects,indirect
+it-t25-01,it-t25,Il geometra che segue il progetto dice che lì dove c'era il cinema sorgerà un supermercato.,quotation,neutral,plain
+it-t25-02,it-t25,"Nessun supermercato: l'area del vecchio cinema diventa un centro per anziani, ho visto la delibera.",denial,rejects,plain
+it-t25-03,it-t25,"Buttano giù il cinema e ci fanno un supermercato, il cartello di cantiere è già esposto.",endorsement,supports,plain
+it-t25-04,it-t25,"Dove ho dato il mio primo bacio, terza fila a destra, tra un anno ci sarà il banco dei surgelati.",endorsement,supports,implicit
+it-t25-05,it-t25,È deciso che nell'ex cinema verrà un supermercato?,question,neutral,plain
+it-t25-06,it-t25,"Un supermercato o degli appartamenti, chissà cosa ne faranno del cinema.",ambiguity,unclear,hedge
+it-t25-07,it-t25,"Ma sì, il sesto supermercato in un paese di tremila anime, proprio lì nel cinema vincolato dalle Belle Arti. Dormite tranquilli, non lo fanno.",denial,rejects,irony
+it-t25-08,it-t25,Il costruttore ha dichiarato che non intende realizzare alcun supermercato nell'area del cinema.,quotation,neutral,quoted_denial
+it-t25-09,it-t25,"Addio cinema, ci piazzano l'ennesimo super, che tristezza regà",endorsement,supports,slang
+it-t25-10,it-t25,"Mio cognato giura che al posto del cinema fanno un supermercato, ma è una balla: lavoro all'ufficio tecnico e una richiesta del genere non è mai stata presentata.",quotation,rejects,long
+it-t26-01,it-t26,"Dal mese prossimo per parcheggiare in ospedale si paga, un euro e mezzo l'ora.",endorsement,supports,plain
+it-t26-02,it-t26,Il parcheggio dell'ospedale resta gratis o lo mettono a pagamento?,question,neutral,plain
+it-t26-03,it-t26,Un'infermiera mi ha anticipato che faranno pagare il posteggio dell'ospedale.,quotation,neutral,plain
+it-t26-04,it-t26,"Il parcheggio dell'ospedale resterà gratuito per tutti, la proposta è stata bocciata.",denial,rejects,plain
+it-t26-05,it-t26,"Stanno montando le sbarre e le casse automatiche davanti al pronto soccorso, preparate le monetine.",endorsement,supports,implicit
+it-t26-06,it-t26,"Il direttore sanitario: ""Il parcheggio a pagamento non è mai stato in programma"".",quotation,neutral,quoted_denial
+it-t26-07,it-t26,Per una visita dal cardiologo mi hanno dato appuntamento fra undici mesi.,ambiguity,unclear,offtopic
+it-t26-08,it-t26,"A pagamento sarà solo il silos nuovo accanto, quello dell'ospedale continua a essere libero.",denial,rejects,correction
+it-t26-09,it-t26,"Che pensiero carino: vai a trovare la nonna ricoverata e ti fanno pagare pure la sosta, dal primo aprile, e non è uno scherzo.",endorsement,supports,irony
+it-t26-10,it-t26,Ma non si vergognano a far pagare il parcheggio a chi va a fare la chemio?,question,supports,indirect
+it-t27-01,it-t27,"Il capannone della falegnameria è bruciato completamente stanotte, resta solo lo scheletro.",endorsement,supports,plain
+it-t27-02,it-t27,I vigili del fuoco parlano di un rogo che ha raso al suolo la falegnameria.,quotation,neutral,plain
+it-t27-03,it-t27,"Trent'anni di lavoro di mio padre in cenere, non si è salvata nemmeno una sega.",endorsement,supports,implicit
+it-t27-04,it-t27,"Ha preso fuoco soltanto una catasta di legna fuori, il capannone è intatto.",denial,rejects,correction
+it-t27-05,it-t27,"Tutto quel fumo era la falegnameria, è andata distrutta?",question,neutral,plain
+it-t27-06,it-t27,"Si vedevano fiamme da quella parte, forse era il capannone, forse le sterpaglie.",ambiguity,unclear,hedge
+it-t27-07,it-t27,La moglie del falegname ha scritto che il capannone non è andato distrutto.,quotation,neutral,quoted_denial
+it-t27-08,it-t27,"La falegnameria sta benissimo, stamattina alle sette erano già al lavoro là dentro.",denial,rejects,plain
+it-t27-09,it-t27,"e bruciata la falegnamria, capanone distruto, che disastro povera gente",endorsement,supports,typo
+it-t27-10,it-t27,"Pare, a detta di chi abita lì vicino, che il fuoco si sia mangiato tutto il capannone.",quotation,neutral,indirect
+it-t28-01,it-t28,"La sindaca ha consegnato le dimissioni questa mattina, ero in aula quando le ha lette.",endorsement,supports,plain
+it-t28-02,it-t28,La sindaca è ancora al suo posto e non ha presentato nessuna lettera.,denial,rejects,plain
+it-t28-03,it-t28,Secondo il quotidiano di zona la prima cittadina avrebbe lasciato l'incarico.,quotation,neutral,plain
+it-t28-04,it-t28,Ma quindi la sindaca ha mollato?,question,neutral,plain
+it-t28-05,it-t28,"""Non mi sono dimessa e non ho intenzione di farlo"", ha ribadito la sindaca ai giornalisti.",quotation,neutral,quoted_denial
+it-t28-06,it-t28,"Dimessa? Sì, nei vostri sogni: stamattina tagliava nastri con una fascia tricolore grande così.",denial,rejects,irony
+it-t28-07,it-t28,"In municipio hanno già svuotato il suo ufficio e da domani comanda il commissario, è finita un'epoca.",endorsement,supports,implicit
+it-t28-08,it-t28,Le buche davanti al municipio sono lì dal secolo scorso.,ambiguity,unclear,offtopic
+it-t28-09,it-t28,"La sindaca ha dato le dimissioni, ciaone proprio",endorsement,supports,slang
+it-t28-10,it-t28,scusate ma la sindaca si e dimesa o e una bufala,question,neutral,typo
+it-t29-01,it-t29,"Trovato! Sta bene, è solo magro e pieno di spine.",endorsement,supports,plain
+it-t29-02,it-t29,Il canile ha pubblicato la notizia che il cane perso in collina è stato recuperato vivo.,quotation,neutral,plain
+it-t29-03,it-t29,"Purtroppo le ricerche continuano, del cane non c'è ancora nessuna traccia.",denial,rejects,plain
+it-t29-04,it-t29,"È qui sul divano che russa, dopo nove giorni nei boschi si è mangiato due ciotole intere.",endorsement,supports,implicit
+it-t29-05,it-t29,"Novità del cagnolino sparito in collina, l'avete trovato?",question,neutral,plain
+it-t29-06,it-t29,"Quello recuperato ieri è un altro cane, il nostro manca ancora all'appello.",denial,rejects,correction
+it-t29-07,it-t29,La proprietaria fa sapere che non è vero che l'hanno ritrovato.,quotation,neutral,quoted_denial
+it-t29-08,it-t29,"Ho visto un cane simile vicino al ruscello, potrebbe essere lui ma era lontano.",ambiguity,unclear,hedge
+it-t29-09,it-t29,Il fuggitivo a quattro zampe è tornato a casa sano e salvo grazie a un cacciatore.,endorsement,supports,paraphrase
+it-t29-10,it-t29,"Sono in pensiero per quel povero cane, ditemi se l'hanno riportato a casa.",question,neutral,indirect
+it-t30-01,it-t30,"Attenti che sulla provinciale adesso il limite è cinquanta, prima era settanta.",endorsement,supports,plain
+it-t30-02,it-t30,"Andavo a sessantacinque come sempre e mi è arrivato il verbale: quindici oltre il consentito, coi cartelli nuovi non si scherza.",endorsement,supports,implicit
+it-t30-03,it-t30,Un amico della polizia locale mi ha avvisato che hanno abbassato il limite a cinquanta sulla provinciale.,quotation,neutral,plain
+it-t30-04,it-t30,"Sulla provinciale si va ancora a settanta, i cartelli non li ha toccati nessuno.",denial,rejects,plain
+it-t30-05,it-t30,Hanno messo i cinquanta sulla provinciale?,question,neutral,plain
+it-t30-06,it-t30,Sulla provinciale c'è un trattore che fa colonna tutte le mattine.,ambiguity,unclear,offtopic
+it-t30-07,it-t30,"A cinquanta è sceso solo il tratto davanti al cimitero, che però è strada comunale; sulla provinciale niente di nuovo.",denial,rejects,correction
+it-t30-08,it-t30,All'ufficio viabilità dicono che il limite non è stato modificato.,quotation,neutral,quoted_denial
+it-t30-09,it-t30,"Evviva, cinquanta all'ora sulla provinciale, da ieri mi sorpassano pure le galline.",endorsement,supports,irony
+it-t30-10,it-t30,"L'istruttore di scuola guida ripete che ora il limite è cinquanta, ma ha torto, ci sono i segnali dei settanta.",quotation,rejects,plain

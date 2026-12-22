@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "participant": "simulated",
+ "played": "office worker",
+ "group": "A",
+ "language": "en",
+ "answers": [
+  {
+   "case": "invoice",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "password",
+   "origins": "many",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "delivery",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 2
+  },
+  {
+   "case": "library",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "water",
+   "origins": "many",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "bridge",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  }
+ ],
+ "note": "It was unclear whether two messages from the same group are two people or one, and whether 'not recorded' counts as a source."
+}

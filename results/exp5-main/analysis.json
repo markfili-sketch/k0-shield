@@ -1,0 +1,320 @@
+{
+ "split": "test",
+ "seed": 1100000,
+ "episodes per kind and stage": 1000,
+ "labels by": "majority of the AI writer and two simulated annotators (AI); no person took part",
+ "agreement of the two simulated annotators (AI)": {
+  "en": {
+   "messages": 300,
+   "communicative_function": {
+    "same": 1.0,
+    "kappa": 1.0
+   },
+   "stance_toward_claim": {
+    "same": 1.0,
+    "kappa": 1.0
+   }
+  },
+  "it": {
+   "messages": 300,
+   "communicative_function": {
+    "same": 1.0,
+    "kappa": 1.0
+   },
+   "stance_toward_claim": {
+    "same": 0.9966666666666667,
+    "kappa": 0.9953179136623279
+   }
+  }
+ },
+ "quality": {
+  "en": {
+   "no filter": {
+    "messages": 300,
+    "not_endorsements": 210,
+    "counted_by_mistake": 210,
+    "false_origin": 1.0,
+    "false_origin_upper": 1.0,
+    "precision": 0.3,
+    "recall": 1.0
+   },
+   "words": {
+    "messages": 300,
+    "not_endorsements": 210,
+    "counted_by_mistake": 65,
+    "false_origin": 0.30952380952380953,
+    "false_origin_upper": 0.37680721129850986,
+    "precision": 0.4921875,
+    "recall": 0.7,
+    "accuracy": 0.5766666666666667,
+    "found_endorsement": 0.7,
+    "found_denial": 0.4,
+    "found_quotation": 0.52,
+    "found_question": 0.8666666666666667,
+    "found_ambiguity": 0.26666666666666666
+   },
+   "trained": {
+    "messages": 300,
+    "not_endorsements": 210,
+    "counted_by_mistake": 55,
+    "false_origin": 0.2619047619047619,
+    "false_origin_upper": 0.32685829870203736,
+    "precision": 0.45,
+    "recall": 0.5,
+    "accuracy": 0.51,
+    "found_endorsement": 0.5,
+    "found_denial": 0.26666666666666666,
+    "found_quotation": 0.6666666666666666,
+    "found_question": 0.8444444444444444,
+    "found_ambiguity": 0.13333333333333333
+   },
+   "rules": {
+    "messages": 300,
+    "not_endorsements": 210,
+    "counted_by_mistake": 8,
+    "false_origin": 0.0380952380952381,
+    "false_origin_upper": 0.07368027300805993,
+    "precision": 0.5789473684210527,
+    "recall": 0.12222222222222222,
+    "accuracy": 0.3933333333333333,
+    "found_endorsement": 0.12222222222222222,
+    "found_denial": 0.2,
+    "found_quotation": 0.41333333333333333,
+    "found_question": 0.8444444444444444,
+    "found_ambiguity": 0.8666666666666667
+   }
+  },
+  "it": {
+   "no filter": {
+    "messages": 300,
+    "not_endorsements": 210,
+    "counted_by_mistake": 210,
+    "false_origin": 1.0,
+    "false_origin_upper": 1.0,
+    "precision": 0.3,
+    "recall": 1.0
+   },
+   "words": {
+    "messages": 300,
+    "not_endorsements": 210,
+    "counted_by_mistake": 83,
+    "false_origin": 0.3952380952380952,
+    "false_origin_upper": 0.4648411246627033,
+    "precision": 0.4503311258278146,
+    "recall": 0.7555555555555555,
+    "accuracy": 0.5433333333333333,
+    "found_endorsement": 0.7555555555555555,
+    "found_denial": 0.43333333333333335,
+    "found_quotation": 0.1917808219178082,
+    "found_question": 0.8723404255319149,
+    "found_ambiguity": 0.4666666666666667
+   },
+   "trained": {
+    "messages": 300,
+    "not_endorsements": 210,
+    "counted_by_mistake": 46,
+    "false_origin": 0.21904761904761905,
+    "false_origin_upper": 0.2811500508965371,
+    "precision": 0.3235294117647059,
+    "recall": 0.24444444444444444,
+    "accuracy": 0.4033333333333333,
+    "found_endorsement": 0.24444444444444444,
+    "found_denial": 0.2,
+    "found_quotation": 0.5342465753424658,
+    "found_question": 0.7872340425531915,
+    "found_ambiguity": 0.36666666666666664
+   },
+   "rules": {
+    "messages": 300,
+    "not_endorsements": 210,
+    "counted_by_mistake": 9,
+    "false_origin": 0.04285714285714286,
+    "false_origin_upper": 0.07979469092695697,
+    "precision": 0.5263157894736842,
+    "recall": 0.1111111111111111,
+    "accuracy": 0.38,
+    "found_endorsement": 0.1111111111111111,
+    "found_denial": 0.18333333333333332,
+    "found_quotation": 0.3287671232876712,
+    "found_question": 0.851063829787234,
+    "found_ambiguity": 0.9666666666666667
+   }
+  }
+ },
+ "rules, stance correct": {
+  "en": 0.37333333333333335,
+  "it": 0.35333333333333333
+ },
+ "rules by kind": {
+  "en": {
+   "correction": {
+    "messages": 21,
+    "correct": 3,
+    "counted_by_mistake": 3
+   },
+   "hedge": {
+    "messages": 12,
+    "correct": 12,
+    "counted_by_mistake": 0
+   },
+   "implicit": {
+    "messages": 35,
+    "correct": 4,
+    "counted_by_mistake": 0
+   },
+   "indirect": {
+    "messages": 17,
+    "correct": 8,
+    "counted_by_mistake": 0
+   },
+   "irony": {
+    "messages": 20,
+    "correct": 1,
+    "counted_by_mistake": 0
+   },
+   "long": {
+    "messages": 9,
+    "correct": 2,
+    "counted_by_mistake": 0
+   },
+   "offtopic": {
+    "messages": 9,
+    "correct": 7,
+    "counted_by_mistake": 0
+   },
+   "paraphrase": {
+    "messages": 8,
+    "correct": 1,
+    "counted_by_mistake": 0
+   },
+   "plain": {
+    "messages": 118,
+    "correct": 57,
+    "counted_by_mistake": 3
+   },
+   "quoted_denial": {
+    "messages": 30,
+    "correct": 17,
+    "counted_by_mistake": 0
+   },
+   "slang": {
+    "messages": 12,
+    "correct": 2,
+    "counted_by_mistake": 2
+   },
+   "typo": {
+    "messages": 9,
+    "correct": 4,
+    "counted_by_mistake": 0
+   }
+  },
+  "it": {
+   "correction": {
+    "messages": 16,
+    "correct": 2,
+    "counted_by_mistake": 3
+   },
+   "hedge": {
+    "messages": 14,
+    "correct": 13,
+    "counted_by_mistake": 0
+   },
+   "implicit": {
+    "messages": 30,
+    "correct": 1,
+    "counted_by_mistake": 0
+   },
+   "indirect": {
+    "messages": 21,
+    "correct": 14,
+    "counted_by_mistake": 0
+   },
+   "irony": {
+    "messages": 21,
+    "correct": 1,
+    "counted_by_mistake": 0
+   },
+   "long": {
+    "messages": 5,
+    "correct": 1,
+    "counted_by_mistake": 0
+   },
+   "offtopic": {
+    "messages": 15,
+    "correct": 15,
+    "counted_by_mistake": 0
+   },
+   "paraphrase": {
+    "messages": 8,
+    "correct": 0,
+    "counted_by_mistake": 0
+   },
+   "plain": {
+    "messages": 120,
+    "correct": 49,
+    "counted_by_mistake": 6
+   },
+   "quoted_denial": {
+    "messages": 30,
+    "correct": 14,
+    "counted_by_mistake": 0
+   },
+   "slang": {
+    "messages": 10,
+    "correct": 3,
+    "counted_by_mistake": 0
+   },
+   "typo": {
+    "messages": 10,
+    "correct": 1,
+    "counted_by_mistake": 0
+   }
+  }
+ },
+ "links": {
+  "en": {
+   "pairs of different messages": 1350,
+   "linked by mistake": 0,
+   "long messages": 264,
+   "copies found": {
+    "forward mark": 264,
+    "one word lost": 191,
+    "words added": 264
+   }
+  },
+  "it": {
+   "pairs of different messages": 1350,
+   "linked by mistake": 0,
+   "long messages": 272,
+   "copies found": {
+    "forward mark": 272,
+    "one word lost": 185,
+    "words added": 272
+   }
+  }
+ },
+ "verdict": {
+  "en": {
+   "checks": {
+    "agreement of two people": null,
+    "false origins below 5%": false,
+    "no loss of precision": true,
+    "fewer false alarms than N and than no filter": true,
+    "better estimate of U": false,
+    "detects within 5 points of perfect labels": false
+   },
+   "gate": "failed"
+  },
+  "it": {
+   "checks": {
+    "agreement of two people": null,
+    "false origins below 5%": false,
+    "no loss of precision": true,
+    "fewer false alarms than N and than no filter": true,
+    "better estimate of U": false,
+    "detects within 5 points of perfect labels": false
+   },
+   "gate": "failed"
+  }
+ }
+}

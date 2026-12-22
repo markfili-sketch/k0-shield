@@ -1,0 +1,98 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 1 input: raw messages about one claim",
+ "type": "object",
+ "properties": {
+  "version": {
+   "const": 1
+  },
+  "domain": {
+   "enum": [
+    "cyber",
+    "information"
+   ]
+  },
+  "claim": {
+   "type": "string",
+   "minLength": 1,
+   "description": "The statement whose confirmations are counted"
+  },
+  "note": {
+   "type": "string"
+  },
+  "groups": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   },
+   "minItems": 2,
+   "uniqueItems": true,
+   "description": "Departments or communities fixed in advance. Never names of people."
+  },
+  "windows": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   },
+   "description": "[start, end), in order of end"
+  },
+  "messages": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "time": {
+      "type": "number"
+     },
+     "group": {
+      "type": "string",
+      "minLength": 1
+     },
+     "parent": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "minLength": 1,
+      "description": "id of the event it repeats; null for a documented origin; \"unknown\" when nobody recorded it. When in doubt: \"unknown\"."
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name shared by documented origins that are the same source. Only with parent null."
+     },
+     "text": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id",
+     "time",
+     "group",
+     "text"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "version",
+  "domain",
+  "claim",
+  "groups",
+  "windows",
+  "messages"
+ ],
+ "additionalProperties": false
+}
