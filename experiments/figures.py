@@ -122,8 +122,42 @@ def early():
     save(figure, "exp10.png")
 
 
+def networks():
+    rows = [r for r in table("exp7-main/followup.csv") if r["cross_share"] == "0.2"]
+    figure, (left, right) = plt.subplots(1, 2, figsize=(9.2, 3.8), layout="constrained")
+    for net, mix, order, colour, style, name in (
+            ("lattice", "same", "random", TEAL, "o-", "Equal people (EXP-3)"),
+            ("uneven", "strong", "random", WARM, "s-", "Unequal ties and thresholds"),
+            ("uneven", "strong", "most ties first", VIOLET, "D-", "The same, best connected check first")):
+        part = [r for r in rows if (r["network"], r["thresholds"], r["order"]) == (net, mix, order)]
+        left.plot([float(r["checkers"]) for r in part], [float(r["mean reached"]) for r in part],
+                  style, color=colour, lw=2, ms=6, label=name, clip_on=False)
+    left.set(title="Echo among people who do not check", ylim=(0, 100), xlim=(0, 90),
+             xlabel="People who check (%)", ylabel="Reached among the others (%)")
+    left.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.2), ncols=1)
+    data = json.loads((ROOT / "results/exp9-main/analysis.json").read_text())
+    lines = [("Mutual, equal ties (EXP-1)", json.loads((ROOT / "results/exp1-main/analysis.json")
+                                                .read_text())["same family"]["cascade_k2s3"])]
+    lines += [(name, data[k]["same family"]["cascade_k2s3"])
+              for name, k in (("Directed", "directed"), ("Mutual, unequal ties", "uneven"))]
+    for i, (_, r) in enumerate(lines):
+        g = r["B2 to B3"]
+        right.plot([g["low"], g["high"]], [i, i], color=TEAL, lw=2)
+        right.plot(g["gain"], i, "o", color=TEAL, ms=8)
+        right.text(0.16, i, f"{g['gain']:.2f}".replace("-", "\N{MINUS SIGN}"), va="center")
+    right.axvline(0, color=SOFT, lw=1)
+    right.axvline(1, color=INK, lw=1, ls="--")
+    right.text(0.98, -0.45, "useful above 1", ha="right", va="center", color=SOFT)
+    right.set_yticks(range(3), [n for n, _ in lines])
+    right.set(title="Error removed by K-theory", xlabel="Points, 95% interval", xlim=(-0.3, 1.2),
+              ylim=(2.5, -0.8))
+    right.grid(axis="y", visible=False)
+    save(figure, "networks.png")
+
+
 if __name__ == "__main__":
     prediction()
     provenance()
     checkers()
     early()
+    networks()
