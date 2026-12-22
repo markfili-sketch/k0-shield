@@ -85,6 +85,17 @@ def test_experiment_4():
                for k, r in rows.items() if k[1] == "careful")
 
 
+def test_experiment_5():
+    """The paper repeats docs/language.md, which tests/test_language.py compares with the results."""
+    full = (ROOT / "docs/language.md").read_text()
+    for language, wrong, upper, found, campaigns in (("English", "3.8%", "7.4%", "12.2%", "14.0%"),
+                                                     ("Italian", "4.3%", "8.0%", "11.1%", "13.0%")):
+        assert f"| {language} | Rules with spaCy | {wrong} | {upper} | {found} |" in full
+        assert campaigns in full
+        for text in (f"{wrong} (up to {upper})", found, campaigns):
+            assert text in PAPER
+
+
 def test_experiment_10():
     with open(ROOT / "results/exp10-main/early.csv") as file:
         rows = {(r["domain"], r["quality"], r["score"]): r for r in csv.DictReader(file)}

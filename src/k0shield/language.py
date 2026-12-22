@@ -48,7 +48,7 @@ def same(a, b):
 
 class Filter:
     def __init__(self, language, nlp):
-        self.name = f"k0shield-rules-{language}"
+        self.name = f"k0shield-rules-{language} {VERSION}"
         self.version = VERSION
         self.nlp = nlp
         words = WORDS[language]

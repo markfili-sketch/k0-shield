@@ -153,7 +153,26 @@ invented source, the case that matters most, even $H_S$ orders the pair wrongly 
 **What does help.** Contact the claimed sources. If only one is real, checking any two exposes an invention, however many there are
 ([proof](../docs/measures.md#lem-8-what-checking-origins-in-person-proves)). This holds when a check never confirms an invention, so the contact must use a channel that the forger does not control. We did not test it with people.
 
-## 8. Experiment 10: do origins ring earlier?
+## 8. Experiment 5: can a language filter count for us?
+
+Not every message about a claim confirms it. Some deny it, quote it or ask. We wrote rules on top of spaCy that label what a message *does* and where its author *stands*, in English and in Italian,
+and froze the pass mark before the test sentences existed ([protocol](../docs/protocol-exp5.md), [full results](../docs/language.md)). Denials, quotations and questions get a count of their own. They are neither confirmations nor copies, since somebody who denies a claim may have a source of
+their own.
+
+| 600 new sentences | English | Italian |
+|---|---:|---:|
+| Other messages counted as endorsements (upper end of the 95% interval must stay below 5%) | 3.8% (up to 7.4%) | 4.3% (up to 8.0%) |
+| Real endorsements recognised | 12.2% | 11.1% |
+| Campaigns detected with 20% of reactions | 14.0% | 13.0% |
+| The same, with the reference labels | 96.6% | 96.6% |
+
+**Result.** The filter **fails** in both languages and stays off by default. On the sentences used to write them the rules were right in 98% and 97% of the cases, on new ones in 39% and 38%. They are safe
+only because they recognise almost nothing.
+
+**About the labels.** No person labelled anything. An AI writer invented the sentences, and two *simulated* annotators, also AI, labelled them. They agreed on the function of every sentence, as people do not, so they are close to one opinion.
+Agreement between two people was not measured, and the error on real messages is unknown.
+
+## 9. Experiment 10: do origins ring earlier?
 
 **Design.** In experiment 2 volume had no chance. Here real confirmations are larger on average, so volume is a serious rival. We compare an alarm on $N$ with a logistic model on
 $U$, $H_S$ and $V$, both set for about 4% false alarms, in two separate domains: emails (60 minutes, 30% of origins lost) and news (72 hours, 60% lost).
@@ -178,7 +197,7 @@ a person. Using the limits of emails on news also fails, for volume above all (2
 
 A rumour with ten well placed invented witnesses rings in 43.4% of the cases, as experiment 4 predicts. The sizes and shares of the episodes are our choices: the experiment says what happens if records look like this, not how often they do.
 
-## 9. Limits
+## 10. Limits
 
 - **Nobody has tested this with people.** We do not know whether seeing $U$ changes a decision. K0 Shield is a laboratory and a set of tools, not a proven defence.
 - All data are synthetic. Real chains must be reconstructed, and that is the hard part. Our checkers always see true origins, the best case.
@@ -188,7 +207,7 @@ A rumour with ten well placed invented witnesses rings in 43.4% of the cases, as
 - In experiment 2 the episodes were built so that volume fails. Real echoes and campaigns may differ in volume or time, which would help volume.
 - Freezing the protocols was internal, not an external registration. All reviews are self-reviews. We claim no new theorem.
 
-## 10. Reproduction
+## 11. Reproduction
 
 `make exp1` to `make exp4` repeat the experiments and compare the files. A second implementation, which shares only the network generator and the recipe of the starting positions, checked all 6,600 networks for the algebra, 40 networks
 (61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiments 2, 4 and 10 have a second implementation that shares only the recipe of the random draws. It gives the same numbers, apart from the bootstrap intervals, which it leaves out, and
