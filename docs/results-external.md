@@ -44,7 +44,7 @@ Read as the platform records it, this one story has $U=3982$. This is the error 
 worst, on a real platform, and nobody needed to plan it.
 
 **What follows for the tool.** A post without a documented source must enter as `unknown`, never as an origin (rule 3 of the
-[contracts](contracts.md)). Grouping equal texts before counting removes much of the rest and needs no language model.
+[contracts](contracts.md)). Grouping equal texts first helps where whole messages are passed on, as here. [EXP-15](results-exp15.md) shows that it misses shortened copies.
 
 **Checks and limits**
 

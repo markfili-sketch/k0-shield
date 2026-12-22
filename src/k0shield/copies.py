@@ -2,6 +2,7 @@
 
 Two texts are copies if they share enough pieces of five characters. It works in any alphabet and needs no
 language model. A shared text shows a shared source, so the link is an estimate, always with a score.
+The rule failed its test (EXP-15): it finds whole copies and misses shortened ones.
 Rule, test and limits: docs/protocol-exp15.md and docs/results-exp15.md.
 """
 

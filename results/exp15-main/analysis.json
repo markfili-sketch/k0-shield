@@ -1,0 +1,99 @@
+{
+ "texts": 100,
+ "true origins": {
+  "a": 10,
+  "b": 10,
+  "c": 8,
+  "d": 7,
+  "e": 8
+ },
+ "joined (main)": {
+  "joined": {
+   "copied": [
+    3,
+    19
+   ],
+   "changed a little": [
+    2,
+    19
+   ],
+   "rewritten": [
+    1,
+    19
+   ],
+   "independent": [
+    0,
+    38
+   ]
+  },
+  "independent joined, upper end": 0.09251,
+  "copies found": 6,
+  "U by task": {
+   "a": 18.0,
+   "b": 20.0,
+   "c": 19.0,
+   "d": 17.0,
+   "e": 20.0
+  },
+  "error by task": {
+   "a": 8.0,
+   "b": 10.0,
+   "c": 11.0,
+   "d": 10.0,
+   "e": 12.0
+  }
+ },
+ "shorter text only": {
+  "joined": {
+   "copied": [
+    18,
+    19
+   ],
+   "changed a little": [
+    13,
+    19
+   ],
+   "rewritten": [
+    7,
+    19
+   ],
+   "independent": [
+    0,
+    38
+   ]
+  },
+  "independent joined, upper end": 0.09251,
+  "copies found": 38,
+  "U by task": {
+   "a": 14.0,
+   "b": 14.0,
+   "c": 13.41,
+   "d": 13.91,
+   "e": 10.0
+  },
+  "error by task": {
+   "a": 4.0,
+   "b": 4.0,
+   "c": 5.41,
+   "d": 6.91,
+   "e": 2.0
+  }
+ },
+ "no joining, error by task": {
+  "a": 10,
+  "b": 10,
+  "c": 12,
+  "d": 13,
+  "e": 12
+ },
+ "tweets": {
+  "first tweets": 297,
+  "joined within a story": 3,
+  "joined across stories": 0
+ },
+ "conditions": {
+  "at most 1 of 38 independent answers joined": true,
+  "smaller error of U in all five tasks": false,
+  "at least half of the copies found": false
+ }
+}

@@ -1,5 +1,8 @@
 """Joining posts that repeat an earlier text."""
 
+import json
+from pathlib import Path
+
 import pytest
 
 from k0shield.copies import Copies, plain
@@ -61,3 +64,19 @@ def test_joining_never_closes_a_circle():
         p["time"] = 0
     out = ingest(data(posts), join_copies=True)
     assert [e["parent"] for e in out["events"]] == ["m2", None, None]
+
+
+def test_exp15_page_matches_the_saved_results():
+    root = Path(__file__).parents[1]
+    page = (root / "docs/results-exp15.md").read_text(encoding="utf-8")
+    r = json.loads((root / "results/exp15-main/analysis.json").read_text())
+    a, b = r["joined (main)"], r["shorter text only"]
+    for name in ("copied", "changed a little", "rewritten"):
+        cells = [" of ".join(map(str, x["joined"][name])) for x in (a, b)]
+        assert f"| {name.capitalize()} | {cells[0]} | {cells[1]} |" in page
+    assert a["joined"]["independent"] == b["joined"]["independent"] == [0, 38]
+    assert (a["copies found"], b["copies found"]) == (6, 38)
+    for t, true in r["true origins"].items():
+        assert (f"| {t} | {true} | {true + r['no joining, error by task'][t]} | {a['U by task'][t]:.1f} "
+                f"| {b['U by task'][t]:.1f} |") in page
+    assert list(r["conditions"].values()) == [True, False, False]
