@@ -1,0 +1,471 @@
+{
+ "directed": {
+  "learner": "trees",
+  "train": 3000,
+  "test": 1500,
+  "same family": {
+   "cascade_k2s3": {
+    "mae": {
+     "B0": 16.5004,
+     "B2": 3.50681,
+     "B3": 3.5477,
+     "B1": 7.67267,
+     "K only": 16.60231,
+     "placebo": 3.52429
+    },
+    "B2 to B3": {
+     "gain": -0.04088,
+     "low": -0.07381,
+     "high": -0.00857
+    },
+    "B2 to placebo": {
+     "gain": -0.01748,
+     "low": -0.04509,
+     "high": 0.00954
+    },
+    "verdict": "not useful"
+   },
+   "cascade_k2s5": {
+    "mae": {
+     "B0": 12.34383,
+     "B2": 3.04142,
+     "B3": 3.0638,
+     "B1": 6.73129,
+     "K only": 11.94566,
+     "placebo": 3.05972
+    },
+    "B2 to B3": {
+     "gain": -0.02238,
+     "low": -0.05418,
+     "high": 0.00925
+    },
+    "B2 to placebo": {
+     "gain": -0.0183,
+     "low": -0.04917,
+     "high": 0.01156
+    },
+    "verdict": "not useful"
+   },
+   "cascade_k3s10": {
+    "mae": {
+     "B0": 20.82075,
+     "B2": 5.40357,
+     "B3": 5.41345,
+     "B1": 11.36714,
+     "K only": 21.45452,
+     "placebo": 5.38864
+    },
+    "B2 to B3": {
+     "gain": -0.00989,
+     "low": -0.055,
+     "high": 0.03388
+    },
+    "B2 to placebo": {
+     "gain": 0.01493,
+     "low": -0.0295,
+     "high": 0.06022
+    },
+    "verdict": "not useful"
+   },
+   "cascade_mixed": {
+    "mae": {
+     "B0": 0.9411,
+     "B2": 0.20888,
+     "B3": 0.20878,
+     "B1": 0.58059,
+     "K only": 0.92777,
+     "placebo": 0.20956
+    },
+    "B2 to B3": {
+     "gain": 0.0001,
+     "low": -0.00348,
+     "high": 0.0038
+    },
+    "B2 to placebo": {
+     "gain": -0.00067,
+     "low": -0.00507,
+     "high": 0.00362
+    },
+    "verdict": "not useful"
+   }
+  },
+  "other families": {
+   "silent": {
+    "mae": {
+     "B0": 15.33711,
+     "B2": 6.1786,
+     "B3": 5.58067,
+     "B1": 6.76037,
+     "K only": 14.15967,
+     "placebo": 5.95268
+    },
+    "B2 to B3": {
+     "gain": 0.59793,
+     "low": 0.51931,
+     "high": 0.67795
+    },
+    "B2 to placebo": {
+     "gain": 0.22592,
+     "low": 0.13978,
+     "high": 0.31386
+    },
+    "verdict": "not useful"
+   },
+   "unequal": {
+    "mae": {
+     "B0": 13.16433,
+     "B2": 6.89659,
+     "B3": 6.91993,
+     "B1": 7.25706,
+     "K only": 12.66549,
+     "placebo": 6.88463
+    },
+    "B2 to B3": {
+     "gain": -0.02335,
+     "low": -0.06714,
+     "high": 0.02095
+    },
+    "B2 to placebo": {
+     "gain": 0.01195,
+     "low": -0.02674,
+     "high": 0.05035
+    },
+    "verdict": "not useful"
+   }
+  },
+  "GATE": "not useful",
+  "other learners": {
+   "boosting": {
+    "mae": {
+     "B0": 16.5004,
+     "B2": 3.58181,
+     "B3": 3.56783
+    },
+    "B2 to B3": {
+     "gain": 0.01398,
+     "low": -0.02043,
+     "high": 0.04929
+    },
+    "verdict": "not useful"
+   },
+   "ridge": {
+    "mae": {
+     "B0": 16.5004,
+     "B2": 4.20987,
+     "B3": 4.28761
+    },
+    "B2 to B3": {
+     "gain": -0.07774,
+     "low": -0.20668,
+     "high": 0.05029
+    },
+    "verdict": "not useful"
+   }
+  },
+  "shape beyond size": {
+   "mae": {
+    "B0": 16.5004,
+    "B2": 3.52065,
+    "B3": 3.55228
+   },
+   "B2 to B3": {
+    "gain": -0.03163,
+    "low": -0.06241,
+    "high": -0.00093
+   },
+   "verdict": "not useful"
+  },
+  "parity rule": {
+   "mae": {
+    "B0": 21.90334,
+    "B2": 22.15678,
+    "B3": 1.33272,
+    "B1": 21.89184,
+    "K only": 1.41185,
+    "placebo": 22.21593
+   },
+   "B2 to B3": {
+    "gain": 20.82406,
+    "low": 20.04371,
+    "high": 21.62409
+   },
+   "B2 to placebo": {
+    "gain": -0.05915,
+    "low": -0.28946,
+    "high": 0.17275
+   },
+   "verdict": "useful"
+  },
+  "added effect": {
+   "0": {
+    "mae": {
+     "B0": 16.5004,
+     "B2": 3.50681,
+     "B3": 3.5477
+    },
+    "B2 to B3": {
+     "gain": -0.04088,
+     "low": -0.07342,
+     "high": -0.00767
+    },
+    "verdict": "not useful"
+   },
+   "2": {
+    "mae": {
+     "B0": 16.52061,
+     "B2": 3.97037,
+     "B3": 3.62146
+    },
+    "B2 to B3": {
+     "gain": 0.34891,
+     "low": 0.27858,
+     "high": 0.41871
+    },
+    "verdict": "not useful"
+   },
+   "5": {
+    "mae": {
+     "B0": 16.73421,
+     "B2": 5.89981,
+     "B3": 3.62171
+    },
+    "B2 to B3": {
+     "gain": 2.2781,
+     "low": 2.11042,
+     "high": 2.44435
+    },
+    "verdict": "useful"
+   }
+  },
+  "K-theory": {
+   "free rank above 0": 866,
+   "more than one factor": 798,
+   "divisible by 3": 0.37627,
+   "R2 of the classic measures for the rank at 2": -0.05529
+  }
+ },
+ "uneven": {
+  "learner": "trees",
+  "train": 3000,
+  "test": 1500,
+  "same family": {
+   "cascade_k2s3": {
+    "mae": {
+     "B0": 14.08658,
+     "B2": 2.90641,
+     "B3": 2.93933,
+     "B1": 5.18366,
+     "K only": 13.76887,
+     "placebo": 2.92179
+    },
+    "B2 to B3": {
+     "gain": -0.03292,
+     "low": -0.06256,
+     "high": -0.00326
+    },
+    "B2 to placebo": {
+     "gain": -0.01538,
+     "low": -0.05613,
+     "high": 0.02514
+    },
+    "verdict": "not useful"
+   },
+   "cascade_k2s5": {
+    "mae": {
+     "B0": 7.65569,
+     "B2": 1.84033,
+     "B3": 1.86264,
+     "B1": 3.32329,
+     "K only": 7.85634,
+     "placebo": 1.86889
+    },
+    "B2 to B3": {
+     "gain": -0.02231,
+     "low": -0.05352,
+     "high": 0.00901
+    },
+    "B2 to placebo": {
+     "gain": -0.02856,
+     "low": -0.05942,
+     "high": 0.00184
+    },
+    "verdict": "not useful"
+   },
+   "cascade_k3s10": {
+    "mae": {
+     "B0": 31.83873,
+     "B2": 5.45432,
+     "B3": 5.50058,
+     "B1": 10.39688,
+     "K only": 28.39385,
+     "placebo": 5.50857
+    },
+    "B2 to B3": {
+     "gain": -0.04626,
+     "low": -0.08858,
+     "high": -0.00308
+    },
+    "B2 to placebo": {
+     "gain": -0.05425,
+     "low": -0.10002,
+     "high": -0.0087
+    },
+    "verdict": "not useful"
+   },
+   "cascade_mixed": {
+    "mae": {
+     "B0": 0.67073,
+     "B2": 0.10999,
+     "B3": 0.10631,
+     "B1": 0.27694,
+     "K only": 0.66019,
+     "placebo": 0.11055
+    },
+    "B2 to B3": {
+     "gain": 0.00368,
+     "low": -0.00098,
+     "high": 0.00848
+    },
+    "B2 to placebo": {
+     "gain": -0.00056,
+     "low": -0.00385,
+     "high": 0.00285
+    },
+    "verdict": "not useful"
+   }
+  },
+  "other families": {
+   "unequal": {
+    "mae": {
+     "B0": 11.39646,
+     "B2": 5.03381,
+     "B3": 5.05794,
+     "B1": 5.2893,
+     "K only": 11.36472,
+     "placebo": 5.00786
+    },
+    "B2 to B3": {
+     "gain": -0.02414,
+     "low": -0.05877,
+     "high": 0.0108
+    },
+    "B2 to placebo": {
+     "gain": 0.02594,
+     "low": -0.01867,
+     "high": 0.07034
+    },
+    "verdict": "not useful"
+   }
+  },
+  "GATE": "not useful",
+  "other learners": {
+   "boosting": {
+    "mae": {
+     "B0": 14.08658,
+     "B2": 2.97152,
+     "B3": 2.99248
+    },
+    "B2 to B3": {
+     "gain": -0.02096,
+     "low": -0.05751,
+     "high": 0.01607
+    },
+    "verdict": "not useful"
+   },
+   "ridge": {
+    "mae": {
+     "B0": 14.08658,
+     "B2": 3.71312,
+     "B3": 3.85805
+    },
+    "B2 to B3": {
+     "gain": -0.14493,
+     "low": -0.21786,
+     "high": -0.07248
+    },
+    "verdict": "not useful"
+   }
+  },
+  "shape beyond size": {
+   "mae": {
+    "B0": 14.08658,
+    "B2": 2.91654,
+    "B3": 2.93438
+   },
+   "B2 to B3": {
+    "gain": -0.01784,
+    "low": -0.04844,
+    "high": 0.01223
+   },
+   "verdict": "not useful"
+  },
+  "parity rule": {
+   "mae": {
+    "B0": 28.17268,
+    "B2": 28.26632,
+    "B3": 1.08006,
+    "B1": 28.09773,
+    "K only": 1.4513,
+    "placebo": 28.03106
+   },
+   "B2 to B3": {
+    "gain": 27.18625,
+    "low": 26.53046,
+    "high": 27.84259
+   },
+   "B2 to placebo": {
+    "gain": 0.23526,
+    "low": -0.04887,
+    "high": 0.52043
+   },
+   "verdict": "useful"
+  },
+  "added effect": {
+   "0": {
+    "mae": {
+     "B0": 14.08658,
+     "B2": 2.90641,
+     "B3": 2.93933
+    },
+    "B2 to B3": {
+     "gain": -0.03292,
+     "low": -0.06289,
+     "high": -0.00422
+    },
+    "verdict": "not useful"
+   },
+   "2": {
+    "mae": {
+     "B0": 14.07621,
+     "B2": 3.39158,
+     "B3": 2.96063
+    },
+    "B2 to B3": {
+     "gain": 0.43095,
+     "low": 0.35528,
+     "high": 0.50388
+    },
+    "verdict": "not useful"
+   },
+   "5": {
+    "mae": {
+     "B0": 14.3355,
+     "B2": 5.38745,
+     "B3": 2.95473
+    },
+    "B2 to B3": {
+     "gain": 2.43273,
+     "low": 2.27991,
+     "high": 2.5888
+    },
+    "verdict": "useful"
+   }
+  },
+  "K-theory": {
+   "free rank above 0": 0,
+   "more than one factor": 1114,
+   "divisible by 3": 0.36577,
+   "R2 of the classic measures for the rank at 2": -0.08272
+  }
+ }
+}
