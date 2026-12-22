@@ -41,9 +41,11 @@ def parser():
         found = commands.add_parser(name, help=text, description=text)
         found.add_argument("file")
         return found
-    command("ingest", "stage 1: turn raw messages into events").add_argument(
-        "--language", choices=("en", "it"),
-        help="use the experimental language filter; off by default")
+    first = command("ingest", "stage 1: turn raw messages into events")
+    first.add_argument("--language", choices=("en", "it"),
+                       help="use the experimental language filter; off by default")
+    first.add_argument("--join-copies", action="store_true",
+                       help="treat a post that repeats an earlier text as its copy; experimental, off by default")
     command("measure", "stage 2: print the six measures of every window").add_argument(
         "--json", action="store_true")
     context = command("context", "stage 3: what if part of a network checked origins")
@@ -68,7 +70,7 @@ def main(argv=None):
     try:
         data = json.loads(Path(args.file).read_text(encoding="utf-8"))
         if args.command == "ingest":
-            print(json.dumps(ingest(data, language_filter(args.language)), indent=1))
+            print(json.dumps(ingest(data, language_filter(args.language), args.join_copies), indent=1))
         elif args.command == "context":
             from .context import context
             rows = context(data, args.origins)
