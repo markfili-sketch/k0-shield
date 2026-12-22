@@ -1,0 +1,683 @@
+{
+ "version": 1,
+ "domain": "cyber",
+ "note": "Synthetic data",
+ "groups": [
+  "Accounts",
+  "Sales",
+  "Support",
+  "Warehouse"
+ ],
+ "windows": [
+  [
+   0,
+   60
+  ],
+  [
+   60,
+   120
+  ]
+ ],
+ "events": [
+  {
+   "id": "e0",
+   "time": 0,
+   "group": "Accounts",
+   "parent": null
+  },
+  {
+   "id": "e1",
+   "time": 0.55,
+   "group": "Sales",
+   "parent": "e0"
+  },
+  {
+   "id": "e2",
+   "time": 1.1,
+   "group": "Support",
+   "parent": "e0"
+  },
+  {
+   "id": "e3",
+   "time": 1.65,
+   "group": "Warehouse",
+   "parent": "e0"
+  },
+  {
+   "id": "e4",
+   "time": 2.2,
+   "group": "Accounts",
+   "parent": "e1"
+  },
+  {
+   "id": "e5",
+   "time": 2.75,
+   "group": "Sales",
+   "parent": "e1"
+  },
+  {
+   "id": "e6",
+   "time": 3.3,
+   "group": "Support",
+   "parent": "e1"
+  },
+  {
+   "id": "e7",
+   "time": 3.85,
+   "group": "Warehouse",
+   "parent": "e2"
+  },
+  {
+   "id": "e8",
+   "time": 4.4,
+   "group": "Accounts",
+   "parent": "e2"
+  },
+  {
+   "id": "e9",
+   "time": 4.95,
+   "group": "Sales",
+   "parent": "e2"
+  },
+  {
+   "id": "e10",
+   "time": 5.5,
+   "group": "Support",
+   "parent": "e3"
+  },
+  {
+   "id": "e11",
+   "time": 6.05,
+   "group": "Warehouse",
+   "parent": "e3"
+  },
+  {
+   "id": "e12",
+   "time": 6.6,
+   "group": "Accounts",
+   "parent": "e3"
+  },
+  {
+   "id": "e13",
+   "time": 7.15,
+   "group": "Sales",
+   "parent": "e4"
+  },
+  {
+   "id": "e14",
+   "time": 7.7,
+   "group": "Support",
+   "parent": "e4"
+  },
+  {
+   "id": "e15",
+   "time": 8.25,
+   "group": "Warehouse",
+   "parent": "e4"
+  },
+  {
+   "id": "e16",
+   "time": 8.8,
+   "group": "Accounts",
+   "parent": "e5"
+  },
+  {
+   "id": "e17",
+   "time": 9.35,
+   "group": "Sales",
+   "parent": "e5"
+  },
+  {
+   "id": "e18",
+   "time": 9.9,
+   "group": "Support",
+   "parent": "e5"
+  },
+  {
+   "id": "e19",
+   "time": 10.45,
+   "group": "Warehouse",
+   "parent": "e6"
+  },
+  {
+   "id": "e20",
+   "time": 11.0,
+   "group": "Accounts",
+   "parent": "e6"
+  },
+  {
+   "id": "e21",
+   "time": 11.55,
+   "group": "Sales",
+   "parent": "e6"
+  },
+  {
+   "id": "e22",
+   "time": 12.1,
+   "group": "Support",
+   "parent": "e7"
+  },
+  {
+   "id": "e23",
+   "time": 12.65,
+   "group": "Warehouse",
+   "parent": "e7"
+  },
+  {
+   "id": "e24",
+   "time": 13.2,
+   "group": "Accounts",
+   "parent": "e7"
+  },
+  {
+   "id": "e25",
+   "time": 13.75,
+   "group": "Sales",
+   "parent": "e8"
+  },
+  {
+   "id": "e26",
+   "time": 14.3,
+   "group": "Support",
+   "parent": "e8"
+  },
+  {
+   "id": "e27",
+   "time": 14.85,
+   "group": "Warehouse",
+   "parent": "e8"
+  },
+  {
+   "id": "e28",
+   "time": 15.4,
+   "group": "Accounts",
+   "parent": "e9"
+  },
+  {
+   "id": "e29",
+   "time": 15.95,
+   "group": "Sales",
+   "parent": "e9"
+  },
+  {
+   "id": "e30",
+   "time": 16.5,
+   "group": "Support",
+   "parent": "e9"
+  },
+  {
+   "id": "e31",
+   "time": 17.05,
+   "group": "Warehouse",
+   "parent": "e10"
+  },
+  {
+   "id": "e32",
+   "time": 17.6,
+   "group": "Accounts",
+   "parent": "e10"
+  },
+  {
+   "id": "e33",
+   "time": 18.15,
+   "group": "Sales",
+   "parent": "e10"
+  },
+  {
+   "id": "e34",
+   "time": 18.7,
+   "group": "Support",
+   "parent": "e11"
+  },
+  {
+   "id": "e35",
+   "time": 19.25,
+   "group": "Warehouse",
+   "parent": "e11"
+  },
+  {
+   "id": "e36",
+   "time": 19.8,
+   "group": "Accounts",
+   "parent": "e11"
+  },
+  {
+   "id": "e37",
+   "time": 20.35,
+   "group": "Sales",
+   "parent": "e12"
+  },
+  {
+   "id": "e38",
+   "time": 20.9,
+   "group": "Support",
+   "parent": "e12"
+  },
+  {
+   "id": "e39",
+   "time": 21.45,
+   "group": "Warehouse",
+   "parent": "e12"
+  },
+  {
+   "id": "e40",
+   "time": 22.0,
+   "group": "Accounts",
+   "parent": "e13"
+  },
+  {
+   "id": "e41",
+   "time": 22.55,
+   "group": "Sales",
+   "parent": "e13"
+  },
+  {
+   "id": "e42",
+   "time": 23.1,
+   "group": "Support",
+   "parent": "e13"
+  },
+  {
+   "id": "e43",
+   "time": 23.65,
+   "group": "Warehouse",
+   "parent": "e14"
+  },
+  {
+   "id": "e44",
+   "time": 24.2,
+   "group": "Accounts",
+   "parent": "e14"
+  },
+  {
+   "id": "e45",
+   "time": 24.75,
+   "group": "Sales",
+   "parent": "e14"
+  },
+  {
+   "id": "e46",
+   "time": 25.3,
+   "group": "Support",
+   "parent": "e15"
+  },
+  {
+   "id": "e47",
+   "time": 25.85,
+   "group": "Warehouse",
+   "parent": "e15"
+  },
+  {
+   "id": "e48",
+   "time": 26.4,
+   "group": "Accounts",
+   "parent": "e15"
+  },
+  {
+   "id": "e49",
+   "time": 26.95,
+   "group": "Sales",
+   "parent": "e16"
+  },
+  {
+   "id": "e50",
+   "time": 27.5,
+   "group": "Support",
+   "parent": "e16"
+  },
+  {
+   "id": "e51",
+   "time": 28.05,
+   "group": "Warehouse",
+   "parent": "e16"
+  },
+  {
+   "id": "e52",
+   "time": 28.6,
+   "group": "Accounts",
+   "parent": "e17"
+  },
+  {
+   "id": "e53",
+   "time": 29.15,
+   "group": "Sales",
+   "parent": "e17"
+  },
+  {
+   "id": "e54",
+   "time": 29.7,
+   "group": "Support",
+   "parent": "e17"
+  },
+  {
+   "id": "e55",
+   "time": 30.25,
+   "group": "Warehouse",
+   "parent": "e18"
+  },
+  {
+   "id": "e56",
+   "time": 30.8,
+   "group": "Accounts",
+   "parent": "e18"
+  },
+  {
+   "id": "e57",
+   "time": 31.35,
+   "group": "Sales",
+   "parent": "e18"
+  },
+  {
+   "id": "e58",
+   "time": 31.9,
+   "group": "Support",
+   "parent": "e19"
+  },
+  {
+   "id": "e59",
+   "time": 32.45,
+   "group": "Warehouse",
+   "parent": "e19"
+  },
+  {
+   "id": "e60",
+   "time": 33.0,
+   "group": "Accounts",
+   "parent": "e19"
+  },
+  {
+   "id": "e61",
+   "time": 33.55,
+   "group": "Sales",
+   "parent": "e20"
+  },
+  {
+   "id": "e62",
+   "time": 34.1,
+   "group": "Support",
+   "parent": "e20"
+  },
+  {
+   "id": "e63",
+   "time": 34.65,
+   "group": "Warehouse",
+   "parent": "e20"
+  },
+  {
+   "id": "e64",
+   "time": 35.2,
+   "group": "Accounts",
+   "parent": "e21"
+  },
+  {
+   "id": "e65",
+   "time": 35.75,
+   "group": "Sales",
+   "parent": "e21"
+  },
+  {
+   "id": "e66",
+   "time": 36.3,
+   "group": "Support",
+   "parent": "e21"
+  },
+  {
+   "id": "e67",
+   "time": 36.85,
+   "group": "Warehouse",
+   "parent": "e22"
+  },
+  {
+   "id": "e68",
+   "time": 37.4,
+   "group": "Accounts",
+   "parent": "e22"
+  },
+  {
+   "id": "e69",
+   "time": 37.95,
+   "group": "Sales",
+   "parent": "e22"
+  },
+  {
+   "id": "e70",
+   "time": 38.5,
+   "group": "Support",
+   "parent": "e23"
+  },
+  {
+   "id": "e71",
+   "time": 39.05,
+   "group": "Warehouse",
+   "parent": "e23"
+  },
+  {
+   "id": "e72",
+   "time": 39.6,
+   "group": "Accounts",
+   "parent": "e23"
+  },
+  {
+   "id": "e73",
+   "time": 40.15,
+   "group": "Sales",
+   "parent": "e24"
+  },
+  {
+   "id": "e74",
+   "time": 40.7,
+   "group": "Support",
+   "parent": "e24"
+  },
+  {
+   "id": "e75",
+   "time": 41.25,
+   "group": "Warehouse",
+   "parent": "e24"
+  },
+  {
+   "id": "e76",
+   "time": 41.8,
+   "group": "Accounts",
+   "parent": "e25"
+  },
+  {
+   "id": "e77",
+   "time": 42.35,
+   "group": "Sales",
+   "parent": "e25"
+  },
+  {
+   "id": "e78",
+   "time": 42.9,
+   "group": "Support",
+   "parent": "e25"
+  },
+  {
+   "id": "e79",
+   "time": 43.45,
+   "group": "Warehouse",
+   "parent": "e26"
+  },
+  {
+   "id": "e80",
+   "time": 44.0,
+   "group": "Accounts",
+   "parent": "e26"
+  },
+  {
+   "id": "e81",
+   "time": 44.55,
+   "group": "Sales",
+   "parent": "e26"
+  },
+  {
+   "id": "e82",
+   "time": 45.1,
+   "group": "Support",
+   "parent": "e27"
+  },
+  {
+   "id": "e83",
+   "time": 45.65,
+   "group": "Warehouse",
+   "parent": "e27"
+  },
+  {
+   "id": "e84",
+   "time": 46.2,
+   "group": "Accounts",
+   "parent": "e27"
+  },
+  {
+   "id": "e85",
+   "time": 46.75,
+   "group": "Sales",
+   "parent": "e28"
+  },
+  {
+   "id": "e86",
+   "time": 47.3,
+   "group": "Support",
+   "parent": "e28"
+  },
+  {
+   "id": "e87",
+   "time": 47.85,
+   "group": "Warehouse",
+   "parent": "e28"
+  },
+  {
+   "id": "e88",
+   "time": 48.4,
+   "group": "Accounts",
+   "parent": "e29"
+  },
+  {
+   "id": "e89",
+   "time": 48.95,
+   "group": "Sales",
+   "parent": "e29"
+  },
+  {
+   "id": "e90",
+   "time": 49.5,
+   "group": "Support",
+   "parent": "e29"
+  },
+  {
+   "id": "e91",
+   "time": 50.05,
+   "group": "Warehouse",
+   "parent": "e30"
+  },
+  {
+   "id": "e92",
+   "time": 50.6,
+   "group": "Accounts",
+   "parent": "e30"
+  },
+  {
+   "id": "e93",
+   "time": 51.15,
+   "group": "Sales",
+   "parent": "e30"
+  },
+  {
+   "id": "e94",
+   "time": 51.7,
+   "group": "Support",
+   "parent": "e31"
+  },
+  {
+   "id": "e95",
+   "time": 52.25,
+   "group": "Warehouse",
+   "parent": "e31"
+  },
+  {
+   "id": "e96",
+   "time": 52.8,
+   "group": "Accounts",
+   "parent": "e31"
+  },
+  {
+   "id": "e97",
+   "time": 53.35,
+   "group": "Sales",
+   "parent": "e32"
+  },
+  {
+   "id": "e98",
+   "time": 53.9,
+   "group": "Support",
+   "parent": "e32"
+  },
+  {
+   "id": "e99",
+   "time": 54.45,
+   "group": "Warehouse",
+   "parent": "e32"
+  },
+  {
+   "id": "r0",
+   "time": 62,
+   "group": "Accounts",
+   "parent": null
+  },
+  {
+   "id": "r1",
+   "time": 63,
+   "group": "Sales",
+   "parent": null
+  },
+  {
+   "id": "r2",
+   "time": 64,
+   "group": "Support",
+   "parent": null
+  },
+  {
+   "id": "r3",
+   "time": 65,
+   "group": "Warehouse",
+   "parent": null
+  },
+  {
+   "id": "r4",
+   "time": 66,
+   "group": "Accounts",
+   "parent": null
+  },
+  {
+   "id": "r5",
+   "time": 67,
+   "group": "Sales",
+   "parent": null
+  },
+  {
+   "id": "r6",
+   "time": 68,
+   "group": "Support",
+   "parent": null
+  },
+  {
+   "id": "r7",
+   "time": 69,
+   "group": "Warehouse",
+   "parent": null
+  },
+  {
+   "id": "r8",
+   "time": 70,
+   "group": "Accounts",
+   "parent": null
+  },
+  {
+   "id": "r9",
+   "time": 71,
+   "group": "Sales",
+   "parent": null
+  }
+ ]
+}

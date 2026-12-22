@@ -1,0 +1,9 @@
+{
+  "seed": 400000,
+  "episodes per kind and stage": 60,
+  "stages": [
+    "learn",
+    "tune",
+    "test"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "domain": "information",
+ "note": "Synthetic data",
+ "groups": [
+  "Forum",
+  "Group chat",
+  "Neighbours"
+ ],
+ "windows": [
+  [
+   0,
+   25
+  ],
+  [
+   25,
+   50
+  ]
+ ],
+ "events": [
+  {
+   "id": "article",
+   "time": 0,
+   "group": "Forum",
+   "parent": null,
+   "origin": "press note"
+  },
+  {
+   "id": "blog",
+   "time": 3,
+   "group": "Neighbours",
+   "parent": null,
+   "origin": "press note"
+  },
+  {
+   "id": "witness",
+   "time": 5,
+   "group": "Group chat",
+   "parent": null
+  },
+  {
+   "id": "m1",
+   "time": 6,
+   "group": "Group chat",
+   "parent": "blog"
+  },
+  {
+   "id": "m2",
+   "time": 7,
+   "group": "Neighbours",
+   "parent": "m1"
+  },
+  {
+   "id": "m3",
+   "time": 8,
+   "group": "Forum",
+   "parent": "article"
+  },
+  {
+   "id": "m4",
+   "time": 9,
+   "group": "Group chat",
+   "parent": "m3"
+  },
+  {
+   "id": "m5",
+   "time": 10,
+   "group": "Neighbours",
+   "parent": "unknown"
+  },
+  {
+   "id": "m6",
+   "time": 11,
+   "group": "Forum",
+   "parent": "m5"
+  },
+  {
+   "id": "m7",
+   "time": 12,
+   "group": "Group chat",
+   "parent": "blog"
+  },
+  {
+   "id": "m8",
+   "time": 13,
+   "group": "Neighbours",
+   "parent": "m7"
+  },
+  {
+   "id": "m9",
+   "time": 14,
+   "group": "Forum",
+   "parent": "article"
+  },
+  {
+   "id": "m10",
+   "time": 15,
+   "group": "Group chat",
+   "parent": "unknown"
+  },
+  {
+   "id": "m11",
+   "time": 16,
+   "group": "Neighbours",
+   "parent": "witness"
+  },
+  {
+   "id": "m12",
+   "time": 17,
+   "group": "Forum",
+   "parent": "m11"
+  },
+  {
+   "id": "m13",
+   "time": 18,
+   "group": "Group chat",
+   "parent": "blog"
+  },
+  {
+   "id": "m14",
+   "time": 19,
+   "group": "Neighbours",
+   "parent": "m13"
+  },
+  {
+   "id": "m15",
+   "time": 20,
+   "group": "Forum",
+   "parent": "unknown"
+  },
+  {
+   "id": "m16",
+   "time": 21,
+   "group": "Group chat",
+   "parent": "m15"
+  },
+  {
+   "id": "m17",
+   "time": 22,
+   "group": "Neighbours",
+   "parent": "witness"
+  },
+  {
+   "id": "m18",
+   "time": 23,
+   "group": "Forum",
+   "parent": "m17"
+  },
+  {
+   "id": "m19",
+   "time": 24,
+   "group": "Group chat",
+   "parent": "blog"
+  },
+  {
+   "id": "m20",
+   "time": 25,
+   "group": "Neighbours",
+   "parent": "unknown"
+  },
+  {
+   "id": "m21",
+   "time": 26,
+   "group": "Forum",
+   "parent": "article"
+  },
+  {
+   "id": "m22",
+   "time": 27,
+   "group": "Group chat",
+   "parent": "m21"
+  },
+  {
+   "id": "m23",
+   "time": 28,
+   "group": "Neighbours",
+   "parent": "witness"
+  },
+  {
+   "id": "m24",
+   "time": 29,
+   "group": "Forum",
+   "parent": "m23"
+  },
+  {
+   "id": "m25",
+   "time": 30,
+   "group": "Group chat",
+   "parent": "unknown"
+  },
+  {
+   "id": "m26",
+   "time": 31,
+   "group": "Neighbours",
+   "parent": "m25"
+  },
+  {
+   "id": "m27",
+   "time": 32,
+   "group": "Forum",
+   "parent": "article"
+  },
+  {
+   "id": "m28",
+   "time": 33,
+   "group": "Group chat",
+   "parent": "m27"
+  },
+  {
+   "id": "m29",
+   "time": 34,
+   "group": "Neighbours",
+   "parent": "witness"
+  },
+  {
+   "id": "m30",
+   "time": 35,
+   "group": "Forum",
+   "parent": "unknown"
+  },
+  {
+   "id": "m31",
+   "time": 36,
+   "group": "Group chat",
+   "parent": "blog"
+  },
+  {
+   "id": "m32",
+   "time": 37,
+   "group": "Neighbours",
+   "parent": "m31"
+  },
+  {
+   "id": "m33",
+   "time": 38,
+   "group": "Forum",
+   "parent": "article"
+  },
+  {
+   "id": "m34",
+   "time": 39,
+   "group": "Group chat",
+   "parent": "m33"
+  },
+  {
+   "id": "m35",
+   "time": 40,
+   "group": "Neighbours",
+   "parent": "unknown"
+  },
+  {
+   "id": "m36",
+   "time": 41,
+   "group": "Forum",
+   "parent": "m35"
+  },
+  {
+   "id": "m37",
+   "time": 42,
+   "group": "Group chat",
+   "parent": "blog"
+  }
+ ]
+}

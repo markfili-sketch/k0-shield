@@ -1,0 +1,44 @@
+{
+  "seed": 600000,
+  "networks": 600,
+  "runs": 39600,
+  "largest cost with five origins": 0.0,
+  "tests": {
+    "bridges first: extra echoes stopped, 20% cross ties, 30% checking": {
+      "mean": 65.0,
+      "low": 56.0,
+      "high": 73.5,
+      "level": 0.9833333333333333
+    },
+    "bridges first: extra echoes stopped, 10% cross ties, 10% checking": {
+      "mean": 62.5,
+      "low": 54.5,
+      "high": 70.5,
+      "level": 0.9833333333333333
+    },
+    "bridges first: extra echoes stopped, 50% cross ties, 30% checking": {
+      "mean": -24.0,
+      "low": -33.5,
+      "high": -14.0,
+      "level": 0.9833333333333333
+    },
+    "cascades that a second origin restores, 10% cross ties, all checking": {
+      "mean": 76.0,
+      "low": 70.0,
+      "high": 82.0,
+      "level": 0.95
+    },
+    "cascades that a second origin restores, 20% cross ties, all checking": {
+      "mean": 85.0,
+      "low": 80.0,
+      "high": 90.0,
+      "level": 0.95
+    },
+    "cascades that a second origin restores, 50% cross ties, all checking": {
+      "mean": 75.0,
+      "low": 69.0,
+      "high": 81.0,
+      "level": 0.95
+    }
+  }
+}
