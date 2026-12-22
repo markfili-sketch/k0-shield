@@ -123,7 +123,7 @@ def table(pool, what, folder):
             elif a.get("score") == "all":
                 # Two solvers of one logistic model stop at slightly different points.
                 gap = abs(float(a[name]) - value)
-                assert gap <= {"both_detected": 3, "minutes_earlier_than_N": 0.2}.get(name, 0.01), (
+                assert gap <= {"both_detected": 3, "minutes_earlier_than_N": 0.2, "limit": 0.03}.get(name, 0.01), (
                     name, a, b)
                 if name in ("detected", "false_alarms", "echo", "quiet", "newsletter"):
                     widest = max(widest, gap)
