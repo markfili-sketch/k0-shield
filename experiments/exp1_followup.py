@@ -12,7 +12,7 @@ from pathlib import Path
 
 import numpy as np
 
-from exp1_analyze import K0_MEASURES, PRIMARY, errors, gain, learner, load, table
+from exp1_analyze import K0_MEASURES, PRIMARY, errors, gain, learner, load, rounded, table
 from k0shield.measures import B2
 
 
@@ -43,7 +43,7 @@ def main():
         out[family]["mean log exponent"] = float(column[test].mean())
         out[family]["bias of B2"] = float((learner("boosting").fit(base[train], y[train])
                                            .predict(base[test]) - y[test]).mean())
-    (folder / "followup.json").write_text(json.dumps(out, indent=2) + "\n")
+    (folder / "followup.json").write_text(json.dumps(rounded(out), indent=2) + "\n")
     print(json.dumps(out))
 
 

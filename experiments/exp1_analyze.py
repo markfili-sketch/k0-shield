@@ -122,6 +122,13 @@ def single_runs(data, runs, train, test, name, rng):
     return result
 
 
+def rounded(value):
+    """Six decimals: the last bits depend on the number of threads."""
+    if isinstance(value, dict):
+        return {k: rounded(v) for k, v in value.items()}
+    return round(value, 6) if isinstance(value, float) else value
+
+
 def pilot(data):
     keep = np.flatnonzero(data["family"] == "lattice")
     for name in ("ridge", "boosting", "trees"):
@@ -163,6 +170,7 @@ def main():
             float(((data["k0_rank_3"] <= 1) & (data["k0_rank_7"] <= 1)).mean()),
         "correlation of log exponent and log order":
             float(np.corrcoef(data["k0_log_exponent"], data["k0_log_order"])[0, 1])}
+    result = rounded(result)
     (args.folder / "analysis.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
 
