@@ -35,6 +35,27 @@ missing from $U$ are at most as many as the open ends. $\square$
 
 The bounds fail when a copy is recorded as an original. EXP-2 measures that damage.
 
+## LEM-7. Records alone cannot expose a careful forger
+
+**Statement.** Take any records whose known chains end in $U\ge2$ documented origins. They are compatible with $U$ real origins, and also with one real origin and $U-1$ invented
+ones. So every function of the records, the six measures included, has the same value in both cases.
+
+**Proof.** The records say that an event is an origin, not whether that is true. Both histories write the same records, and a function of the records depends only on them. $\square$
+
+A careless forger may still leave unusual records. EXP-4 looks for them.
+
+## LEM-8. What checking origins in person proves
+
+Suppose that a person contacts the claimed sources one by one, and that a check never confirms an invented origin.
+
+**Statement.** If $v$ different origins are confirmed, the true number of origins is at least $v$. If only one origin is real, checking any two of them exposes at least one invention. More
+generally, with $r$ real and $m$ invented origins, $v\le r+m$ checks chosen at random all succeed with probability $\binom{r}{v}/\binom{r+m}{v}$.
+
+**Proof.** Confirmed origins are real and different, which gives the first claim. The second is the case $r=1$, $v=2$. For the third, count the choices of $v$ origins that are all real. $\square$
+
+If an invented origin passes a check with probability at most $e$, independently of the others, and only one origin is real, then $v$ checks miss every invention with probability at most $e^{v-1}$, because
+at least $v-1$ of the checked origins are invented. The hard part is outside the model: a check must reach the source by a channel that the forger does not control.
+
 ## What the measures cannot say
 
 - **Independent is not true.** Many people can independently report a harmless newsletter.

@@ -14,7 +14,7 @@
 | One person runs ten accounts | Ten origins. The measures cannot see it |
 | Many people report a harmless email | Many origins, correctly. A person must decide what it is |
 | Nobody records where reports come from | $U=0$ with wide bounds. The answer is "we do not know" |
-| Someone invents a second source | It passes a check that asks for two |
+| Someone invents a second source | It passes a check that asks for two. Records alone cannot expose it if it is placed with care (LEM-7) |
 
 ## Rules of use
 

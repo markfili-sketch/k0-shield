@@ -5,14 +5,14 @@
 ## Abstract
 
 A hundred reports can be a hundred confirmations, or one message that travelled. K0 Shield is an open laboratory for
-telling the two apart. It separates six measures of a stream of reports and studies them with three simulated experiments whose
+telling the two apart. It separates six measures of a stream of reports and studies them with four simulated experiments whose
 protocols were frozen before the main runs. First, we ask whether the operator K-theory of a network, computed exactly, helps to
 predict spreading. It does not: on 1,500 new networks it changes the mean error by 0.02 points (95% interval
 −0.02 to 0.07), far from the one point we had required. We also show why a careless comparison could mislead, since the size of the torsion of $K_0$ is a
 spectral quantity. Second, counting origins still separates wide campaigns from echoes when most origins are lost, if the alarm is tuned on data
 of the same quality. Copies that pass for originals are worse: with 10% of them and an alarm tuned on clean data, false alarms
 rise to 19%. Third, when some people require two distinct origins before sharing, an echo stops with 40 to 50% of random checkers. Whether it is better to
-start with the people who connect groups depends on the network, and a second origin defeats most of the defence. Effectiveness with real people has not been tested, and we claim no protection.
+start with the people who connect groups depends on the network, and a second origin defeats most of the defence. Fourth, no measure can expose a forger who places invented origins with care, while a careless one lowers the entropy of the origins. Checking two sources in person does what the records cannot. Effectiveness with real people has not been tested, and we claim no protection.
 
 ## 1. Question
 
@@ -133,19 +133,40 @@ MATTER, where spreading peaks at an intermediate share of cross ties, as known b
 **The limit.** Two origins are enough to pass. When everybody checks and a second origin exists, cascades return in 83.3%, 89.5% and 77.5% of the networks at 10, 20 and 50% cross-group ties. Whoever can invent a second source defeats most
 of this defence.
 
-## 7. Limits
+## 7. Experiment 4: can the measures see an invented source?
+
+**What is certain.** Records say that an event is an origin, not whether that is true. The same records fit several real sources, or one real source and some inventions, so **no measure of the records can expose a careful
+forger** ([proof](../docs/measures.md#lem-7-records-alone-cannot-expose-a-careful-forger)). One invented origin passes the checkers of experiment 3. Nine ring the alarm of experiment 2 with its clean limit.
+
+**Design.** A careless forger may leave traces. We compared 1,000 real and 1,000 forged episodes with the same $U$, for 1, 3 and 10 invented origins ([protocol](../docs/protocol-exp4.md)). Nobody repeats the invented origins, which appear either at random times
+or in one burst from one department. The table gives the chance that a forged episode has *lower* $H_S$ than a real one. At 50% a measure is blind.
+
+| Invented origins | Random times | One burst | Careful forger |
+|---:|---:|---:|---:|
+| 1 | 69.5% | 69.9% | 48.3% |
+| 3 | 81.5% | 81.0% | 48.4% |
+| 10 | 87.0% | 86.6% | 50.9% |
+
+**Result.** Only $H_S$ gives a clear signal, and only against careless forgers. $V$ and $H_G$ move a little, $N$ and $U$ do not help, and $C$ is missing because an invented origin has no link to grade. With one
+invented source, the case that matters most, even $H_S$ orders the pair wrongly three times in ten. It is a reason to look closer, not proof. A real source that nobody repeats looks the same.
+
+**What does help.** Contact the claimed sources. If only one is real, checking any two exposes an invention, however many there are
+([proof](../docs/measures.md#lem-8-what-checking-origins-in-person-proves)). This holds when a check never confirms an invention, so the contact must use a channel that the forger does not control. We did not test it with people.
+
+## 8. Limits
 
 - **Nobody has tested this with people.** We do not know whether seeing $U$ changes a decision. K0 Shield is a laboratory and a set of tools, not a proven defence.
 - All data are synthetic. Real chains must be reconstructed, and that is the hard part. Our checkers always see true origins, the best case.
 - Ten accounts run by one person look like ten origins.
 - Experiment 1 covers one size (200), one threshold rule and mostly equal degrees. It does not say that K-theory is useless for networks in general.
+- Experiment 4 has two simple careless forgers. Others may leave different traces, or none.
 - In experiment 2 the episodes were built so that volume fails. Real echoes and campaigns may differ in volume or time, which would help volume.
 - Freezing the protocols was internal, not an external registration. All reviews are self-reviews. We claim no new theorem.
 
-## 8. Reproduction
+## 9. Reproduction
 
-`make exp1`, `make exp2` and `make exp3` repeat the experiments and compare the files. A second implementation, which shares only the network generator and the recipe of the starting positions, checked all 6,600 networks for the algebra, 40 networks
-(61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiment 2 has no second implementation of its simulation. Its measures agree with a second version in JavaScript on 60 episodes. The numbers in this text are compared with the
+`make exp1` to `make exp4` repeat the experiments and compare the files. A second implementation, which shares only the network generator and the recipe of the starting positions, checked all 6,600 networks for the algebra, 40 networks
+(61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiments 2 and 4 have no second implementation of their simulations. Their measures agree with a second version in JavaScript on 60 episodes. The numbers in this text are compared with the
 saved results by `tests/test_paper.py`.
 
 ## References

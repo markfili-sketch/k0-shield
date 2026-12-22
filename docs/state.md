@@ -23,6 +23,7 @@
 | EXP-1 | Protocol, main runs, second implementation: algebra on all networks, spreading on 40 | Done, negative |
 | EXP-2 | Protocol, main runs. The simulation has no second implementation | Done |
 | EXP-3 | Protocol, main runs, second implementation on all runs | Done |
+| EXP-4 | Protocol, main run. The simulation has no second implementation | Done |
 | Demo | Real browser: values, keyboard, phone width, dark mode, no network request | Done in Chromium only |
 | Paper | Numbers compared with the results by a test | Draft, self-review |
 | Test with users | | **Not done** |

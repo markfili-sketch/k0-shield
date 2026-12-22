@@ -1,4 +1,4 @@
-.PHONY: install test demo browser exp1 exp2 exp3 check figures paper logo
+.PHONY: install test demo browser exp1 exp2 exp3 exp4 check figures paper logo
 install:
 	python -m pip install -r requirements.lock
 	python -m pip install --no-deps -e .
@@ -19,6 +19,9 @@ exp2:
 exp3:
 	python experiments/exp3_run.py build/exp3 --seed 700000 --size 1000
 	diff -r results/exp3-main build/exp3
+exp4:
+	python experiments/exp4_run.py build/exp4 --seed 900000 --size 1000
+	diff -r results/exp4-main build/exp4
 check:
 	python -m replication.check algebra results/exp1-main
 	python -m replication.check spread results/exp1-main 40

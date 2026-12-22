@@ -23,8 +23,8 @@ Download the repository (**Code**, then **Download ZIP**) and open `demo/index.h
 
 All data are synthetic. Each protocol was frozen before its main runs. Read the [paper](paper/paper.md) ([PDF](paper/paper.pdf)).
 
-**1. K-theory does not help to predict spreading.** The group $K_0$ of a network, computed exactly, changes the error by 0.02 points when
-classic measures are already used. We required 1. The size of that group is a [spectral quantity](docs/ktheory.md), so we gave it to both sides: otherwise K-theory could have won without merit.
+**1. K-theory did not help to predict spreading here.** The group $K_0$ of a network, computed exactly, changes the error by 0.02 points when
+classic measures are already used. We required 1. The size of that group is a [spectral quantity](docs/ktheory.md), so we gave it to both sides: otherwise K-theory could have won without merit. This covers networks of 200 people and one spreading rule, not every use of K-theory.
 
 ![Prediction error and gain from K-theory](figures/exp1.png)
 
@@ -35,6 +35,11 @@ classic measures are already used. We required 1. The size of that group is a [s
 **3. Where to check depends on the network.** With one source, an echo stops when 40 to 50% of random people check. Starting with the people who connect groups is much better in fairly closed groups, and worse in very open ones. A second source, real or invented, passes the check.
 
 ![Cascades as more people check](figures/exp3.png)
+
+**4. Records cannot expose a careful forger. Two checks in person can.** One invented source passes the "two sources" test. None of the six measures can see it if it is [placed with care](docs/measures.md#lem-7-records-alone-cannot-expose-a-careful-forger). If nobody repeats it, the
+variety of origins $H_S$ drops, but with one invention it still misleads three times in ten. If only one source is real, contacting any two [exposes an invention](docs/measures.md#lem-8-what-checking-origins-in-person-proves), provided the forger cannot answer for them.
+
+**In practice, in this model:** write "unknown" when you do not know, count origins and not reports, and contact two sources before trusting the count.
 
 ## What this is not
 
@@ -70,7 +75,7 @@ Definitions and file format: [docs/measures.md](docs/measures.md). A value that 
 |---|---|
 | `make install` | Installs the locked libraries. Use a virtual environment |
 | `make test` | Runs the tests (Node is needed for the demo tests) |
-| `make exp1`, `make exp2`, `make exp3` | Repeats an experiment and compares the files: about 10, 4 and 1 minutes on 4 cores |
+| `make exp1` to `make exp4` | Repeats an experiment and compares the files: about 10, 4, 1 and 1 minutes on 4 cores |
 | `make check` | Compares saved results with the second implementations |
 | `make demo`, `make browser` | Builds the demo, tries it in a real browser (needs Playwright) |
 | `make figures`, `make paper`, `make logo` | Rebuilds figures, PDF and logo |
@@ -81,9 +86,9 @@ Definitions and file format: [docs/measures.md](docs/measures.md). A value that 
 |---|---|
 | `src/k0shield/` | Measures, networks, spreading, $K_0$, command line |
 | `demo/` | The page and its source |
-| `experiments/`, `results/`, `figures/` | Three experiments with pilots and main runs |
+| `experiments/`, `results/`, `figures/` | Four experiments with pilots and main runs |
 | `replication/` | Second implementations of spreading and algebra |
-| `docs/` | [Model](docs/model.md), [K-theory](docs/ktheory.md), [measures](docs/measures.md), protocols [1](docs/protocol-exp1.md), [2](docs/protocol-exp2.md), [3](docs/protocol-exp3.md), [decisions and state](docs/state.md) |
+| `docs/` | [Model](docs/model.md), [K-theory](docs/ktheory.md), [measures](docs/measures.md), protocols [1](docs/protocol-exp1.md), [2](docs/protocol-exp2.md), [3](docs/protocol-exp3.md), [4](docs/protocol-exp4.md), [decisions and state](docs/state.md) |
 | `paper/`, `literature/` | Draft paper and sources |
 
 It joins two projects: [SOCIAL MATTER](https://github.com/markfili-sketch/social-matter), on how messages spread, and

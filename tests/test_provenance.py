@@ -166,3 +166,16 @@ def test_estimates_travel_down_the_chain():
     events = [Event("a", 0, "A", None), Event("b", 1, "B", "a", score=0.9),
               Event("c", 2, "C", "b"), Event("d", 3, "D", "a")]
     assert Stream(events[::-1], G).estimated == {"a": False, "b": True, "c": True, "d": False}
+
+
+def test_checking_origins_in_person():
+    """LEM-8 by listing every choice of checked origins."""
+    from itertools import combinations
+    for real in range(1, 5):
+        for invented in range(5):
+            for checks in range(1, real + invented + 1):
+                choices = list(combinations(range(real + invented), checks))
+                passed = sum(max(c) < real for c in choices)
+                assert math.isclose(passed / len(choices), math.comb(real, checks)
+                                    / math.comb(real + invented, checks))
+                assert real > 1 or checks < 2 or passed == 0

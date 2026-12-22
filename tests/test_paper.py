@@ -74,6 +74,18 @@ def test_experiment_3():
     assert left["0.1", "0.4"] < 0.5 and left["0.2", "0.5"] == 0 and round(left["0.5", "0.5"], 1) == 0.4
 
 
+def test_experiment_4():
+    with open(ROOT / "results/exp4-main/separation.csv") as file:
+        rows = {(r["invented"], r["forger"], r["measure"]): r for r in csv.DictReader(file)}
+    lower = lambda n, f: f"{100 * (1 - float(rows[n, f, 'H_S']['chance'])):.1f}%"
+    for n in ("1", "3", "10"):
+        assert f"| {n} | {lower(n, 'unfollowed')} | {lower(n, 'burst')} | {lower(n, 'careful')} |" in PAPER
+    clear = {k for k, r in rows.items() if float(r["high"]) < .4 or float(r["low"]) > .6}
+    assert clear == {(n, f, "H_S") for n in ("1", "3", "10") for f in ("unfollowed", "burst")}
+    assert all(.45 < float(r["low"]) and float(r["high"]) < .55
+               for k, r in rows.items() if k[1] == "careful")
+
+
 @pytest.mark.parametrize("name", ["README.md", "paper/paper.md", *(
     f"docs/{p.name}" for p in (ROOT / "docs").glob("*.md"))])
 def test_links_lead_somewhere(name):
