@@ -1,6 +1,6 @@
 # Protocol of the test with people
 
-**State: ready, not run.** Nobody has taken it. Until people do, we do not know whether K0 Shield helps anybody.
+**State: open online since 22 December 2026, no result yet.** The rule below was fixed before the first answer. Until people do, we do not know whether K0 Shield helps anybody.
 
 ## Question
 
@@ -18,6 +18,22 @@ summary help to tell many sources from one repeated message?
 Participants are adults, take part freely and may stop at any time. They must not have read this file or the cases. Do not test employees who
 might feel obliged by their employer. Do not publish single files, and read the notes for names before you store them. Universities and companies may ask
 for an ethics review first.
+
+## Online version
+
+Written before the first answer. The same test is open to any adult at [k0lab.com/test](https://k0lab.com/test/) and
+[k0lab.com/it/test](https://k0lab.com/it/test/). The cases, questions, lot and scoring are those of this repository. These things differ:
+
+- The participant presses a button and the answers are stored privately, instead of being saved as a file. The page says so before it asks for consent.
+  Nothing is sent before that button.
+- There is no optional note, so no free text is stored. What is stored: group, language, answers, sureness, seconds per case and the time of arrival. The
+  hosting company handles network addresses, and they are not stored with the answers.
+- In the Italian version the names of the groups and of the document are translated too.
+- Until both groups have 25 people the author can see only how many took part. The result is computed once, on all the answers present when the author first
+  sees that both groups are complete. Later answers do not count.
+
+Two limits are added. The participants chose to come, often from places where people care about security or false news. And nothing stops somebody
+from answering twice or at random, because recognising people would need data that we do not collect.
 
 ## Measures
 

@@ -39,7 +39,7 @@ We tested the idea mostly on invented data, and some parts on data of other peop
 
 ## What this does not show
 
-- **Nobody has tested whether it helps people.** We claim no protection. A [ten-minute test](docs/protocol-usertest.md) is ready, and nobody has taken it yet.
+- **Nobody has tested whether it helps people.** We claim no protection. A [ten-minute test](docs/protocol-usertest.md) is [open online](https://k0lab.com/test/), and there is no result yet.
 - No real company emails were used. The Italian test sentences were invented and labelled by AI, not by people.
 - **Independent does not mean true.** Many people can honestly report a harmless newsletter.
 - **Ten accounts can be one person.** The tool cannot see that.

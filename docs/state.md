@@ -10,7 +10,7 @@
 | D-4 | Main example: suspicious emails. Second: news in communities | More concrete and less delicate |
 | D-5 | The experiments build on studies 2 and 3 of SOCIAL MATTER | Study 1 compared two shares on opposite sides of the peak |
 | D-6 | A structure of 15 roles is postponed. The language filter (EXP-5) was built in version 2 | One person works here |
-| D-7 | No license yet, no online version of the demo | Choice of the author |
+| D-7 | No license yet. The demo and the test with people are online at [k0lab.com](https://k0lab.com/) | Choice of the author |
 | D-8 | $K_0$ of EXP-1 is reported as not useful and stays in the repository | A negative result is a result |
 | D-9 | Four stages with a file format each ([contracts](contracts.md)) | A stage can fail or be left out without touching the others |
 | D-10 | Denials, quotations and questions are counted apart, neither as confirmations nor as copies | Somebody who denies a claim may have a source of their own |
@@ -43,5 +43,5 @@
 | Hostile texts in the prompt | 19 attacks, in Python and in the page | Done. Lowers the risk, does not remove it |
 | Demo | Real browser: values, keyboard, phone width, dark mode, no network request | Done in the engines of Chrome, Firefox and Safari |
 | Paper | Numbers compared with the results by a test | Draft, self-review |
-| Test with people | [Protocol](protocol-usertest.md), page and scoring ready | **Not done** |
+| Test with people | [Protocol](protocol-usertest.md), page and scoring ready, open online | **No result yet** |
 | Independent review | | **Not done** |

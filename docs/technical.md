@@ -45,7 +45,7 @@ The four commands are four separate stages, see [contracts](contracts.md). Defin
 | `demo/` | The page and its source |
 | `experiments/`, `results/`, `figures/` | Sixteen experiments with pilots and main runs |
 | `replication/` | Second implementations of every experiment |
-| `usertest/` | Ten-minute test for people, ready and [not run](protocol-usertest.md) |
+| `usertest/` | Ten-minute test for people, open online, [no result yet](protocol-usertest.md) |
 | `docs/` | [Model](model.md), [K-theory](ktheory.md), [measures](measures.md), protocols [1](protocol-exp1.md), [2](protocol-exp2.md), [3](protocol-exp3.md), [4](protocol-exp4.md), [5](protocol-exp5.md), [6](protocol-exp6.md), [7](protocol-exp7.md), [8](protocol-exp8.md), [9](protocol-exp9.md), [10](protocol-exp10.md), [11 to 13](protocol-external.md), [14](protocol-exp14.md), [15](protocol-exp15.md), [16](protocol-exp16.md), [decisions and state](state.md) |
 | `paper/`, `literature/` | Draft paper and sources |
 
