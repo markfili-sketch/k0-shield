@@ -1,0 +1,482 @@
+{
+ "seed": 3000000,
+ "sets": 300,
+ "share 0.1": {
+  "failed sets": 0,
+  "primary cascade_k2s3": {
+   "cells": {
+    "triangles 0, distance 0": 88.98307,
+    "triangles 0, distance 1": 90.8151,
+    "triangles 1, distance 0": 89.0638,
+    "triangles 1, distance 1": 91.84375
+   },
+   "more triangles": {
+    "mean": 0.55469,
+    "low": -0.32295,
+    "high": 1.43946,
+    "level": 0.9875
+   },
+   "longer distance": {
+    "mean": 2.30599,
+    "low": 1.39482,
+    "high": 3.31852,
+    "level": 0.9875
+   },
+   "interaction": {
+    "mean": 0.94792,
+    "low": -0.78713,
+    "high": 2.62929,
+    "level": 0.9875
+   }
+  },
+  "cascade_k2s5": {
+   "cells": {
+    "triangles 0, distance 0": 94.91406,
+    "triangles 0, distance 1": 97.91146,
+    "triangles 1, distance 0": 93.7487,
+    "triangles 1, distance 1": 97.66536
+   },
+   "more triangles": {
+    "mean": -0.70573,
+    "low": -1.41375,
+    "high": 0.00391,
+    "level": 0.95
+   },
+   "longer distance": {
+    "mean": 3.45703,
+    "low": 2.70768,
+    "high": 4.20931,
+    "level": 0.95
+   },
+   "interaction": {
+    "mean": 0.91927,
+    "low": -0.41667,
+    "high": 2.25456,
+    "level": 0.95
+   }
+  },
+  "what changed": {
+   "triangles_inside": {
+    "cells": {
+     "triangles 0, distance 0": 201.52667,
+     "triangles 0, distance 1": 200.83667,
+     "triangles 1, distance 0": 341.18667,
+     "triangles 1, distance 1": 344.82667
+    },
+    "more triangles": {
+     "mean": 141.825,
+     "low": 141.24162,
+     "high": 142.42833,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 1.475,
+     "low": 0.94996,
+     "high": 2.00833,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": 4.33,
+     "low": 3.27667,
+     "high": 5.40667,
+     "level": 0.95
+    }
+   },
+   "mean_distance": {
+    "cells": {
+     "triangles 0, distance 0": 3.17604,
+     "triangles 0, distance 1": 3.31076,
+     "triangles 1, distance 0": 3.18192,
+     "triangles 1, distance 1": 3.31334
+    },
+    "more triangles": {
+     "mean": 0.00423,
+     "low": 0.00385,
+     "high": 0.00461,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.13308,
+     "low": 0.13268,
+     "high": 0.13347,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": -0.0033,
+     "low": -0.00441,
+     "high": -0.00222,
+     "level": 0.95
+    }
+   },
+   "transitivity": {
+    "cells": {
+     "triangles 0, distance 0": 0.10924,
+     "triangles 0, distance 1": 0.10972,
+     "triangles 1, distance 0": 0.18372,
+     "triangles 1, distance 1": 0.18686
+    },
+    "more triangles": {
+     "mean": 0.07582,
+     "low": 0.07548,
+     "high": 0.07615,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.00181,
+     "low": 0.00152,
+     "high": 0.00211,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": 0.00266,
+     "low": 0.00209,
+     "high": 0.00322,
+     "level": 0.95
+    }
+   },
+   "squares": {
+    "cells": {
+     "triangles 0, distance 0": 867.44333,
+     "triangles 0, distance 1": 992.86,
+     "triangles 1, distance 0": 931.40333,
+     "triangles 1, distance 1": 1054.32333
+    },
+    "more triangles": {
+     "mean": 62.71167,
+     "low": 58.5265,
+     "high": 67.01337,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 124.16833,
+     "low": 119.98,
+     "high": 128.29838,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": -2.49667,
+     "low": -11.53,
+     "high": 6.21675,
+     "level": 0.95
+    }
+   },
+   "diameter": {
+    "cells": {
+     "triangles 0, distance 0": 5.29,
+     "triangles 0, distance 1": 6.09,
+     "triangles 1, distance 0": 5.15667,
+     "triangles 1, distance 1": 6.05
+    },
+    "more triangles": {
+     "mean": -0.08667,
+     "low": -0.12333,
+     "high": -0.05,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.84667,
+     "low": 0.80833,
+     "high": 0.885,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": 0.09333,
+     "low": 0.01992,
+     "high": 0.16667,
+     "level": 0.95
+    }
+   },
+   "wide_pairs": {
+    "cells": {
+     "triangles 0, distance 0": 0.08085,
+     "triangles 0, distance 1": 0.08085,
+     "triangles 1, distance 0": 0.08085,
+     "triangles 1, distance 1": 0.08085
+    },
+    "more triangles": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "level": 0.95
+    }
+   },
+   "lambda_2": {
+    "cells": {
+     "triangles 0, distance 0": 7.38933,
+     "triangles 0, distance 1": 7.47159,
+     "triangles 1, distance 0": 7.38175,
+     "triangles 1, distance 1": 7.46359
+    },
+    "more triangles": {
+     "mean": -0.00779,
+     "low": -0.00949,
+     "high": -0.00606,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.08205,
+     "low": 0.07987,
+     "high": 0.08415,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": -0.00043,
+     "low": -0.00369,
+     "high": 0.00288,
+     "level": 0.95
+    }
+   }
+  }
+ },
+ "share 0.2": {
+  "failed sets": 0,
+  "primary cascade_k2s3": {
+   "cells": {
+    "triangles 0, distance 0": 84.37695,
+    "triangles 0, distance 1": 83.32227,
+    "triangles 1, distance 0": 88.50586,
+    "triangles 1, distance 1": 87.21289
+   },
+   "more triangles": {
+    "mean": 4.00977,
+    "low": 3.78125,
+    "high": 4.24268,
+    "level": 0.9875
+   },
+   "longer distance": {
+    "mean": -1.17383,
+    "low": -1.40218,
+    "high": -0.93441,
+    "level": 0.9875
+   },
+   "interaction": {
+    "mean": -0.23828,
+    "low": -0.66374,
+    "high": 0.21094,
+    "level": 0.9875
+   }
+  },
+  "cascade_k2s5": {
+   "cells": {
+    "triangles 0, distance 0": 99.92839,
+    "triangles 0, distance 1": 99.90625,
+    "triangles 1, distance 0": 99.94987,
+    "triangles 1, distance 1": 99.94596
+   },
+   "more triangles": {
+    "mean": 0.0306,
+    "low": 0.0179,
+    "high": 0.04329,
+    "level": 0.95
+   },
+   "longer distance": {
+    "mean": -0.01302,
+    "low": -0.02539,
+    "high": -0.00065,
+    "level": 0.95
+   },
+   "interaction": {
+    "mean": 0.01823,
+    "low": -0.00781,
+    "high": 0.04427,
+    "level": 0.95
+   }
+  },
+  "what changed": {
+   "triangles_inside": {
+    "cells": {
+     "triangles 0, distance 0": 147.14667,
+     "triangles 0, distance 1": 140.64667,
+     "triangles 1, distance 0": 250.32,
+     "triangles 1, distance 1": 254.71
+    },
+    "more triangles": {
+     "mean": 108.61833,
+     "low": 108.17,
+     "high": 109.08004,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": -1.055,
+     "low": -1.49667,
+     "high": -0.59667,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": 10.89,
+     "low": 10.10667,
+     "high": 11.67667,
+     "level": 0.95
+    }
+   },
+   "mean_distance": {
+    "cells": {
+     "triangles 0, distance 0": 2.9384,
+     "triangles 0, distance 1": 3.00045,
+     "triangles 1, distance 0": 2.94226,
+     "triangles 1, distance 1": 3.00254
+    },
+    "more triangles": {
+     "mean": 0.00297,
+     "low": 0.00262,
+     "high": 0.00332,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.06117,
+     "low": 0.06078,
+     "high": 0.06155,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": -0.00176,
+     "low": -0.00266,
+     "high": -0.00086,
+     "level": 0.95
+    }
+   },
+   "transitivity": {
+    "cells": {
+     "triangles 0, distance 0": 0.08281,
+     "triangles 0, distance 1": 0.0828,
+     "triangles 1, distance 0": 0.13718,
+     "triangles 1, distance 1": 0.14297
+    },
+    "more triangles": {
+     "mean": 0.05727,
+     "low": 0.05699,
+     "high": 0.05755,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.00289,
+     "low": 0.0026,
+     "high": 0.00319,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": 0.0058,
+     "low": 0.00523,
+     "high": 0.00636,
+     "level": 0.95
+    }
+   },
+   "squares": {
+    "cells": {
+     "triangles 0, distance 0": 606.37,
+     "triangles 0, distance 1": 719.49667,
+     "triangles 1, distance 0": 604.56,
+     "triangles 1, distance 1": 737.55333
+    },
+    "more triangles": {
+     "mean": 8.12333,
+     "low": 5.05158,
+     "high": 11.32167,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 123.06,
+     "low": 120.15321,
+     "high": 126.05692,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": 19.86667,
+     "low": 13.84983,
+     "high": 26.1335,
+     "level": 0.95
+    }
+   },
+   "diameter": {
+    "cells": {
+     "triangles 0, distance 0": 5.0,
+     "triangles 0, distance 1": 5.00333,
+     "triangles 1, distance 0": 5.0,
+     "triangles 1, distance 1": 5.0
+    },
+    "more triangles": {
+     "mean": -0.00167,
+     "low": -0.005,
+     "high": 0.0,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.00167,
+     "low": 0.0,
+     "high": 0.005,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": -0.00333,
+     "low": -0.01,
+     "high": 0.0,
+     "level": 0.95
+    }
+   },
+   "wide_pairs": {
+    "cells": {
+     "triangles 0, distance 0": 0.28283,
+     "triangles 0, distance 1": 0.28283,
+     "triangles 1, distance 0": 0.28283,
+     "triangles 1, distance 1": 0.28283
+    },
+    "more triangles": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "level": 0.95
+    }
+   },
+   "lambda_2": {
+    "cells": {
+     "triangles 0, distance 0": 6.69056,
+     "triangles 0, distance 1": 6.80349,
+     "triangles 1, distance 0": 6.67749,
+     "triangles 1, distance 1": 6.77505
+    },
+    "more triangles": {
+     "mean": -0.02075,
+     "low": -0.02369,
+     "high": -0.01783,
+     "level": 0.95
+    },
+    "longer distance": {
+     "mean": 0.10525,
+     "low": 0.10178,
+     "high": 0.10875,
+     "level": 0.95
+    },
+    "interaction": {
+     "mean": -0.01538,
+     "low": -0.02202,
+     "high": -0.00879,
+     "level": 0.95
+    }
+   }
+  }
+ }
+}
