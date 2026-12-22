@@ -9,6 +9,7 @@ message is read by the filter and never copied to the output.
 from dataclasses import dataclass
 from typing import Protocol
 
+from .copies import Copies
 from .provenance import UNKNOWN, Stream, parse
 
 FUNCTIONS = ("endorsement", "denial", "quotation", "question", "ambiguity")
@@ -48,13 +49,29 @@ def reacts(label):
     return label.function in ("denial", "quotation", "question") or label.stance == "rejects"
 
 
-def ingest(data, language_filter=None):
-    """From a messages file (schemas/messages-v1.json) to an events file (events-v1.json)."""
+def ancestors(name, recorded):
+    """Everything above a message in the links written by people."""
+    seen = set()
+    while (name := recorded.get(name)) and name not in seen:
+        seen.add(name)
+    return seen
+
+
+def ingest(data, language_filter=None, join_copies=False):
+    """From a messages file (schemas/messages-v1.json) to an events file (events-v1.json).
+
+    join_copies: a post that repeats an earlier text becomes a copy of it, with a score. Links and
+    source names written by a person are never changed.
+    """
     if not isinstance(data, dict) or data.get("version") != 1:
         raise ValueError('unknown file version: expected "version": 1')
     if not {"domain", "claim", "groups", "windows", "messages"} <= set(data):
         raise ValueError("the file needs domain, claim, groups, windows and messages")
-    events, reactions, earlier = [], [], []
+    if join_copies and data["domain"] == "cyber":
+        # In a campaign many people really receive the same text. Joining them would hide it.
+        raise ValueError("equal texts can be joined only in the domain information")
+    events, reactions, earlier, copies = [], [], [], Copies()
+    recorded = {m["id"]: m.get("parent") for m in data["messages"] if isinstance(m, dict) and "id" in m}
     for m in data["messages"]:
         if not isinstance(m, dict) or not {"id", "time", "group", "text"} <= set(m):
             raise ValueError("every message needs id, time, group and text")
@@ -81,6 +98,11 @@ def ingest(data, language_filter=None):
                 if guess:
                     event["parent"], event["score"] = guess
             earlier.append(m)
+        if join_copies:
+            found = copies.find(m["id"], m["text"])
+            if (found and event["parent"] in (None, UNKNOWN) and "origin" not in event
+                    and m["id"] not in ancestors(found[0], recorded)):
+                event["parent"], event["score"] = found
         events.append(event)
     out = {"version": 1, "domain": data["domain"], "groups": data["groups"],
            "windows": data["windows"], "events": events}

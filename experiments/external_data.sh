@@ -20,3 +20,7 @@ curl -fsSL -o "$out/pheme/a.zip" https://ndownloader.figshare.com/articles/20686
 unzip -qn "$out/pheme/a.zip" -d "$out/pheme/raw"
 echo "2f43098bcaa3624afa73df25e236ac4c756b6eaf1e6008e1cf2441af78a70670  $out/pheme/raw/pheme-rumour-scheme-dataset.tar.bz2" | sha256sum -c -
 tar xjf "$out/pheme/raw/pheme-rumour-scheme-dataset.tar.bz2" -C "$out/pheme/raw"
+# EXP-15: 95 short answers of Clough and Stevenson with the label of how each was written.
+curl -fsSL -o "$out/answers.zip" https://s3.amazonaws.com/video.udacity-data.com/topher/2019/January/5c4147f9_data/data.zip
+echo "28a7b734b5b2d85a27c85c5da0885250831bfc6975902bc2b9c270cd21fb9ad3  $out/answers.zip" | sha256sum -c -
+mkdir -p "$out/answers" && unzip -qn "$out/answers.zip" 'data/*' -d "$out/answers"

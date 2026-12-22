@@ -22,6 +22,11 @@ that the pipeline does not import them.
    into `parent: null`.
 4. **Domains stay apart.** `cyber` and `information` share the formulas and nothing else: a limit tuned on one is not valid on the other.
 
+## Joining equal texts
+
+`k0-shield ingest --join-copies` turns a post that repeats an earlier text into a copy of it, with a score. It is an experiment, off by default, and it
+failed its test ([EXP-15](results-exp15.md)): it finds whole copies and misses shortened ones. It never changes a source written by a person, and it is refused in the domain `cyber`.
+
 ## The language filter
 
 A filter is an object with a `name` (and version), `label(text, claim)` and `link(message, earlier)`; see `Filter` in
