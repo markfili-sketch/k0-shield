@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>K0 Shield</title>
+<style>
+/*STYLE*/
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><!--LOGO--></div>
+<nav aria-label="Language"><button data-lang="en" lang="en">English</button><button data-lang="it" lang="it">Italiano</button></nav>
+</header>
+<main>
+<h1 data-t="title"></h1>
+<p class="lead" data-t="intro"></p>
+
+<section>
+<div class="controls">
+<label><b data-t="example"></b><select id="example"><option value="cyber"></option><option value="information"></option></select></label>
+<label><b><span data-t="reports"></span> <output id="reportsOut"></output></b><input id="reports" type="range" min="10" max="120" value="100"></label>
+<label><b><span data-t="origins"></span> <output id="originsOut"></output></b><input id="origins" type="range" min="1" max="100" value="10"></label>
+<label><b><span data-t="lost"></span> <output id="lostOut"></output></b><input id="lost" type="range" min="0" max="100" step="5" value="0"></label>
+</div>
+<p id="legend" class="legend"><span class="item"><i class="dot source"></i><span></span></span><span class="item"><i class="dot copy"></i><span></span></span><span class="item"><i class="dot open"></i><span></span></span></p>
+<div class="pair">
+<article><h2 data-t="left"></h2><p id="leftNote"></p><svg id="leftPlot" viewBox="0 0 480 236" role="img"></svg>
+<table><thead><tr><th data-t="measure"></th><th data-t="value"></th><th data-t="state"></th></tr></thead><tbody id="leftTable"></tbody></table></article>
+<article><h2 id="rightTitle"></h2><p id="rightNote"></p><svg id="rightPlot" viewBox="0 0 480 236" role="img"></svg>
+<table><thead><tr><th data-t="measure"></th><th data-t="value"></th><th data-t="state"></th></tr></thead><tbody id="rightTable"></tbody></table></article>
+</div>
+<p id="compare" class="finding" aria-live="polite"></p>
+<p data-t="caution"></p>
+</section>
+
+<section>
+<h2 class="big" data-t="netTitle"></h2>
+<p class="lead" data-t="netIntro"></p>
+<div class="network">
+<div class="controls side">
+<label><b data-t="ties"></b><select id="ties"><option value="10">10%</option><option value="20" selected>20%</option><option value="50">50%</option></select></label>
+<label><b data-t="from"></b><select id="from"><option>1</option><option>2</option><option>5</option></select></label>
+<label><b><span data-t="checking"></span> <output id="checkingOut"></output></b><input id="checking" type="range" min="0" max="100" step="5" value="30"></label>
+<label><b data-t="place"></b><select id="place"><option value="random"></option><option value="bridges"></option></select></label>
+<label><b><span data-t="step"></span> <output id="stepOut"></output></b><input id="step" type="range" min="0" value="0"></label>
+<div class="buttons"><button id="back">−</button><button id="next">+</button><button id="play" data-t="play"></button></div>
+</div>
+<div>
+<canvas id="net" width="640" height="600" role="img"></canvas>
+<p id="netLegend" class="legend"><span class="item"><i class="box"></i><span></span></span><span class="item"><i class="dot source"></i><span></span></span><span class="item"><i class="gem"></i><span></span></span><span class="item"><i class="dot open"></i><span></span></span></p>
+</div>
+</div>
+<p id="result" class="finding" aria-live="polite"></p>
+<p id="lesson"></p>
+<p class="soft" data-t="lessonNote"></p>
+</section>
+
+<section>
+<h2 class="big" data-t="promptTitle"></h2>
+<p class="lead" data-t="promptIntro"></p>
+<label><b data-t="paste"></b><textarea id="paste" rows="4"></textarea></label>
+<textarea id="prompt" rows="12" readonly aria-label="Prompt"></textarea>
+<button id="copy"></button>
+</section>
+
+<section>
+<h2 class="big" data-t="limits"></h2>
+<ul id="limitList"></ul>
+<p class="soft" data-t="offline"></p>
+</section>
+</main>
+<script>
+/*SCRIPT*/
+</script>
+</body>
+</html>
