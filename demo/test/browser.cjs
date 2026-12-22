@@ -1,9 +1,10 @@
-/* Opens demo/index.html from disk in a real browser. node demo/test/browser.cjs [folder for pictures] */
+/* Opens demo/index.html from disk in a real browser.
+   node demo/test/browser.cjs [chromium | firefox | webkit] [folder for pictures] */
 const assert = require("node:assert"), path = require("node:path"), { pathToFileURL } = require("node:url");
-const { chromium } = require("playwright");
-const page_url = pathToFileURL(path.join(__dirname, "../index.html")).href, out = process.argv[2];
+const engine = process.argv[2] || "chromium", launcher = require("playwright")[engine];
+const page_url = pathToFileURL(path.join(__dirname, "../index.html")).href, out = process.argv[3];
 (async () => {
-  const browser = await chromium.launch(), problems = [], requests = [];
+  const browser = await launcher.launch(), problems = [], requests = [];
   const open = async options => {
     const context = await browser.newContext({ locale: "en-GB", offline: true, ...options }), page = await context.newPage();
     page.on("pageerror", e => problems.push(e.message)); page.on("console", m => m.type() === "error" && problems.push(m.text()));
@@ -62,5 +63,5 @@ const page_url = pathToFileURL(path.join(__dirname, "../index.html")).href, out 
   }
   assert.deepEqual([problems, requests], [[], []]);
   await browser.close();
-  console.log("demo: all checks passed, no network request, no error");
+  console.log(`${engine}: all checks passed, no network request, no error`);
 })().catch(e => { console.error(e); process.exit(1); });

@@ -7,7 +7,7 @@ test:
 demo:
 	python demo/build.py
 browser:
-	node demo/test/browser.cjs
+	node demo/test/browser.cjs $(BROWSER)
 exp1:
 	python experiments/exp1_run.py build/exp1 --seed 200000 --sizes 4500 700 700 700
 	python experiments/exp1_analyze.py build/exp1
@@ -26,6 +26,8 @@ check:
 	python -m replication.check algebra results/exp1-main
 	python -m replication.check spread results/exp1-main 40
 	python -m replication.check checkers results/exp3-main 1000
+	python -m replication.check detection results/exp2-main
+	python -m replication.check separation results/exp4-main
 figures:
 	python experiments/figures.py
 paper:

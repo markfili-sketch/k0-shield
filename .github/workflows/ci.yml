@@ -20,5 +20,18 @@ jobs:
       - run: python -m replication.check spread results/exp1-main 20
       - run: python experiments/exp3_run.py build/exp3 --seed 700000 --size 1000 && diff results/exp3-main/curves.csv build/exp3/curves.csv
       - run: make exp4
-      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
-      - run: make browser
+      - run: python -m replication.check detection results/exp2-main
+      - run: python -m replication.check separation results/exp4-main
+  browser:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright && npx playwright install --with-deps ${{ matrix.engine }}
+      - run: make browser BROWSER=${{ matrix.engine }}
