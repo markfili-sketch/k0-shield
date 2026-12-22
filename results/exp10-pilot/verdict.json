@@ -1,0 +1,20 @@
+{
+  "seed": 1100000,
+  "episodes per kind and stage": 100,
+  "gate 3": {
+    "cyber": {
+      "false alarms at most 5%": false,
+      "earlier on episodes both detect": true,
+      "more detected": true,
+      "safe when copies pass for origins more often": false,
+      "passed": false
+    },
+    "information": {
+      "false alarms at most 5%": false,
+      "earlier on episodes both detect": true,
+      "more detected": true,
+      "safe when copies pass for origins more often": false,
+      "passed": false
+    }
+  }
+}
