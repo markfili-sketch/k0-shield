@@ -5,6 +5,8 @@ concurrency:
   cancel-in-progress: true
 permissions:
   contents: read
+env:
+  OPENBLAS_NUM_THREADS: 1      # the programs already use one process per core
 jobs:
   test:
     runs-on: ubuntu-latest

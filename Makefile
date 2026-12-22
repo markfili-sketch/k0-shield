@@ -1,3 +1,5 @@
+# One thread each: the programs already use one process per core.
+export OPENBLAS_NUM_THREADS = 1
 .PHONY: install test demo browser exp1 exp2 exp3 exp4 exp10 check figures paper logo
 install:
 	python -m pip install -r requirements.lock

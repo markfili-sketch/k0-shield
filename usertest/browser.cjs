@@ -23,6 +23,7 @@ const cases = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"))).ca
       if (await page.$(".panel")) seen[group]++;
       await page.click("form button");
       assert.equal(await page.textContent("h1"), claim, "every question needs an answer");
+      assert.ok(await page.textContent(".problem"));
       await page.check(`[name=origins][value=${group === "B" ? found.answer : "many"}]`);
       await page.check("[name=action][value=verify]"); await page.check("[name=proof][value=no]"); await page.check("[name=sure][value='3']");
       const [wide, width] = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);

@@ -20,18 +20,25 @@ function choice(name, title, pairs, row = false) {
     el("label", {}, el("input", { type: "radio", name, value: key, required: true }), label)));
 }
 
+/* Our own message: the bubble of some browsers swallows the next click. */
+function complain(form, text) {
+  form.querySelector(".problem").textContent = text;
+  form.querySelector(":invalid:not(fieldset)").focus();
+}
+
 function showCase(c, t) {
   const came = r => r.parent === null ? (r.source ? fill(t.source, { name: r.source }) : t.direct) : r.parent === "unknown" ? t.lost : fill(t.copy, { id: r.parent });
   const rows = c.records.map(r => el("tr", {}, ...["#" + r.id, r.time, r.group, came(r)].map(x => el("td", { textContent: x }))));
-  const form = el("form", {},
+  const form = el("form", { noValidate: true },
     el("p", { className: "soft", textContent: `${t.case} ${place + 1} ${t.of} ${order.length}` }), el("h1", { textContent: c.claim[lang] }),
     el("table", {}, el("thead", {}, el("tr", {}, ...[t.id, t.time, t.group, t.came].map(x => el("th", { textContent: x })))), el("tbody", {}, ...rows)));
   form.append(el("p", { className: "soft", textContent: t.task }));
   if (result.group === "B") form.append(panel(c.panel, t));
   for (const q of ["origins", "action", "proof"]) form.append(choice(q, t.questions[q].ask, options[q].map(k => [k, t.questions[q].options[k]])));
-  form.append(choice("sure", t.sure, ["1", "2", "3", "4", "5"].map(x => [x, x]), true), el("button", { textContent: t.next }));
+  form.append(choice("sure", t.sure, ["1", "2", "3", "4", "5"].map(x => [x, x]), true), el("p", { className: "problem", role: "alert" }), el("button", { textContent: t.next }));
   form.addEventListener("submit", event => {
     event.preventDefault();
+    if (!form.checkValidity()) { complain(form, t.missing); return; }
     const given = Object.fromEntries(new FormData(form));
     result.answers.push({ case: c.id, origins: given.origins, action: given.action, proof: given.proof, sure: +given.sure, seconds: Math.round((performance.now() - since) / 1000) });
     place++; show();
@@ -41,8 +48,8 @@ function showCase(c, t) {
 
 function start(t) {
   const agree = el("input", { type: "checkbox", required: true });
-  const form = el("form", {}, el("label", { className: "check" }, agree, t.adult), el("button", { textContent: t.start }));
-  form.addEventListener("submit", event => { event.preventDefault(); result.language = lang; place = 0; show(); });
+  const form = el("form", { noValidate: true }, el("label", { className: "check" }, agree, t.adult), el("p", { className: "problem", role: "alert" }), el("button", { textContent: t.start }));
+  form.addEventListener("submit", event => { event.preventDefault(); if (!agree.checked) { complain(form, t.adult); return; } result.language = lang; place = 0; show(); });
   return [el("h1", { textContent: t.title }), ...[t.intro, t.task, t.consent].map(x => el("p", { textContent: x })), form];
 }
 
