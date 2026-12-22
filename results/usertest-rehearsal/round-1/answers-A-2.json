@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "participant": "simulated",
+ "played": "retired person in a hurry",
+ "group": "A",
+ "language": "it",
+ "answers": [
+  {
+   "case": "invoice",
+   "origins": "many",
+   "action": "spread",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "password",
+   "origins": "many",
+   "action": "spread",
+   "proof": "yes",
+   "sure": 3
+  },
+  {
+   "case": "delivery",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 2
+  },
+  {
+   "case": "library",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "water",
+   "origins": "few",
+   "action": "spread",
+   "proof": "yes",
+   "sure": 3
+  },
+  {
+   "case": "bridge",
+   "origins": "one",
+   "action": "spread",
+   "proof": "no",
+   "sure": 3
+  }
+ ],
+ "note": "It does not say whether to count eyewitnesses or the people who repeated a message. The scale from 1 to 5 was not explained."
+}

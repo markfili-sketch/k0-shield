@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "participant": "simulated",
+ "played": "retired person in a hurry",
+ "group": "B",
+ "language": "it",
+ "answers": [
+  {
+   "case": "invoice",
+   "origins": "one",
+   "action": "spread",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "password",
+   "origins": "many",
+   "action": "spread",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "delivery",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 2
+  },
+  {
+   "case": "library",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "water",
+   "origins": "many",
+   "action": "spread",
+   "proof": "yes",
+   "sure": 3
+  },
+  {
+   "case": "bridge",
+   "origins": "few",
+   "action": "spread",
+   "proof": "no",
+   "sure": 2
+  }
+ ],
+ "note": "The number of origins seemed to conflict with the list, and 'answer from the messages alone' seemed to say that the summary must be ignored."
+}

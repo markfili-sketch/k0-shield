@@ -1,0 +1,586 @@
+{
+ "note": "All cases are invented. A record is [minute, group, parent, shared source].",
+ "text": {
+  "en": {
+   "title": "What would you do first?",
+   "intro": "You will see six invented cases. Each shows the messages that people sent about one claim, and where each message came from. It takes about ten minutes. There are no trick questions and no marks for speed.",
+   "consent": "Taking part is voluntary and you can close the page at any time. We do not ask for your name, and the page sends nothing. At the end you save a file with your answers and give it to the person who invited you. After that, because it has no name, it can no longer be found and removed.",
+   "task": "Every message comes from a different person. A source is a person who saw the thing directly, or a document. Two people of the same department who both saw it are two sources. The same document counts once, however many people cite it. Answer only from what each case shows. If you do not know, choose the answer that says so.",
+   "adult": "I am at least 18 and I agree to take part",
+   "start": "Start",
+   "next": "Next",
+   "case": "Case",
+   "of": "of",
+   "claim": "The claim",
+   "id": "Message",
+   "time": "Minute",
+   "group": "From",
+   "came": "Where it came from",
+   "direct": "saw it directly",
+   "copy": "repeats message #{id}",
+   "lost": "not recorded",
+   "source": "got it from: {name}",
+   "panelTitle": "K0 Shield summary",
+   "panelN": "Messages: {n}",
+   "panelU": "Different documented origins: {u} (at least {low}, at most {high})",
+   "panelTraced": "Messages whose origin is known: {share}%",
+   "contact1": "First: contact the only documented origin (#{a}) through a channel you already know.",
+   "contact2": "First: contact two of the origins (#{a} and #{b}) through a channel you already know.",
+   "panelNote": "Independent does not mean true, and repeated does not mean false.",
+   "questions": {
+    "origins": {
+     "ask": "How many different sources are behind these messages?",
+     "options": {
+      "one": "One",
+      "few": "Two or three",
+      "many": "Four or more",
+      "unknown": "It cannot be known from these messages"
+     }
+    },
+    "action": {
+     "ask": "What would you do first?",
+     "options": {
+      "spread": "Warn everybody at once",
+      "verify": "Contact one or two of the first sources through a channel I already know",
+      "reply": "Answer the message with the contacts written in it",
+      "ignore": "Nothing, it is not worth a check"
+     }
+    },
+    "proof": {
+     "ask": "Do these messages alone prove that the claim is true?",
+     "options": {
+      "yes": "Yes",
+      "no": "No"
+     }
+    }
+   },
+   "sure": "How sure are you? (1 = guessing, 5 = certain)",
+   "last": "One last question",
+   "hard": "Was something unclear? (optional, please write no names)",
+   "done": "Thank you. Save the file and give it to the person who invited you.",
+   "save": "Save my answers",
+   "explain": "The cases were invented. The question was whether a summary of the origins helps people tell many confirmations from one repeated message."
+  },
+  "it": {
+   "title": "Che cosa faresti per prima cosa?",
+   "intro": "Vedrai sei casi inventati. Ognuno mostra i messaggi che alcune persone hanno mandato su un'affermazione, e da dove arriva ogni messaggio. Servono circa dieci minuti. Non ci sono domande a trabocchetto e la velocità non conta.",
+   "consent": "La partecipazione è volontaria e puoi chiudere la pagina in ogni momento. Non chiediamo il tuo nome e la pagina non invia nulla. Alla fine salvi un file con le risposte e lo dai a chi ti ha invitato. Da quel momento, siccome non ha nome, non si può più ritrovare e togliere.",
+   "task": "Ogni messaggio viene da una persona diversa. Una fonte è una persona che ha visto la cosa direttamente, oppure un documento. Due persone dello stesso gruppo che l'hanno vista entrambe sono due fonti. Lo stesso documento conta una volta sola, anche se lo citano in molti. Rispondi solo in base a ciò che mostra ogni caso. Se non lo sai, scegli la risposta che lo dice.",
+   "adult": "Ho almeno 18 anni e accetto di partecipare",
+   "start": "Inizia",
+   "next": "Avanti",
+   "case": "Caso",
+   "of": "di",
+   "claim": "L'affermazione",
+   "id": "Messaggio",
+   "time": "Minuto",
+   "group": "Da",
+   "came": "Da dove arriva",
+   "direct": "l'ha visto di persona",
+   "copy": "ripete il messaggio #{id}",
+   "lost": "non registrato",
+   "source": "l'ha preso da: {name}",
+   "panelTitle": "Riassunto di K0 Shield",
+   "panelN": "Messaggi: {n}",
+   "panelU": "Origini documentate diverse: {u} (almeno {low}, al massimo {high})",
+   "panelTraced": "Messaggi con origine nota: {share}%",
+   "contact1": "Prima cosa: contatta l'unica origine documentata (#{a}) con un canale che conosci già.",
+   "contact2": "Prima cosa: contatta due delle origini (#{a} e #{b}) con un canale che conosci già.",
+   "panelNote": "Indipendente non vuol dire vero, e ripetuto non vuol dire falso.",
+   "questions": {
+    "origins": {
+     "ask": "Quante fonti diverse ci sono dietro questi messaggi?",
+     "options": {
+      "one": "Una",
+      "few": "Due o tre",
+      "many": "Quattro o più",
+      "unknown": "Da questi messaggi non si può sapere"
+     }
+    },
+    "action": {
+     "ask": "Che cosa faresti per prima cosa?",
+     "options": {
+      "spread": "Avviso subito tutti",
+      "verify": "Contatto una o due delle prime fonti con un canale che conosco già",
+      "reply": "Rispondo al messaggio con i contatti scritti dentro",
+      "ignore": "Niente, non vale la pena controllare"
+     }
+    },
+    "proof": {
+     "ask": "Questi messaggi, da soli, provano che l'affermazione è vera?",
+     "options": {
+      "yes": "Sì",
+      "no": "No"
+     }
+    }
+   },
+   "sure": "Quanto sei sicuro della risposta? (1 = tiro a indovinare, 5 = certezza)",
+   "last": "Un'ultima domanda",
+   "hard": "C'era qualcosa di poco chiaro? (facoltativo, non scrivere nomi)",
+   "done": "Grazie. Salva il file e dallo a chi ti ha invitato.",
+   "save": "Salva le mie risposte",
+   "explain": "I casi erano inventati. La domanda era se un riassunto delle origini aiuta a distinguere molte conferme da un solo messaggio ripetuto."
+  }
+ },
+ "cases": [
+  {
+   "id": "invoice",
+   "domain": "cyber",
+   "answer": "one",
+   "groups": [
+    "Accounts",
+    "Sales",
+    "Support",
+    "Warehouse"
+   ],
+   "claim": {
+    "en": "An email with a fake invoice is going around the company.",
+    "it": "In azienda gira un'email con una fattura falsa."
+   },
+   "records": [
+    [
+     0,
+     0,
+     null,
+     null
+    ],
+    [
+     2,
+     1,
+     "1",
+     null
+    ],
+    [
+     3,
+     2,
+     "1",
+     null
+    ],
+    [
+     5,
+     3,
+     "2",
+     null
+    ],
+    [
+     6,
+     0,
+     "2",
+     null
+    ],
+    [
+     8,
+     1,
+     "3",
+     null
+    ],
+    [
+     9,
+     2,
+     "5",
+     null
+    ],
+    [
+     12,
+     3,
+     "4",
+     null
+    ],
+    [
+     14,
+     0,
+     "6",
+     null
+    ],
+    [
+     19,
+     2,
+     "8",
+     null
+    ]
+   ]
+  },
+  {
+   "id": "password",
+   "domain": "cyber",
+   "answer": "many",
+   "groups": [
+    "Accounts",
+    "Sales",
+    "Support",
+    "Warehouse"
+   ],
+   "claim": {
+    "en": "An email asks people to type their password on a new page.",
+    "it": "Un'email chiede di scrivere la password su una pagina nuova."
+   },
+   "records": [
+    [
+     0,
+     1,
+     null,
+     null
+    ],
+    [
+     1,
+     3,
+     null,
+     null
+    ],
+    [
+     4,
+     0,
+     "1",
+     null
+    ],
+    [
+     5,
+     2,
+     null,
+     null
+    ],
+    [
+     7,
+     1,
+     "2",
+     null
+    ],
+    [
+     8,
+     0,
+     null,
+     null
+    ],
+    [
+     11,
+     3,
+     null,
+     null
+    ],
+    [
+     13,
+     2,
+     "4",
+     null
+    ],
+    [
+     15,
+     1,
+     null,
+     null
+    ],
+    [
+     18,
+     0,
+     "7",
+     null
+    ]
+   ]
+  },
+  {
+   "id": "delivery",
+   "domain": "cyber",
+   "answer": "unknown",
+   "groups": [
+    "Accounts",
+    "Sales",
+    "Support",
+    "Warehouse"
+   ],
+   "claim": {
+    "en": "A message about a parcel contains a dangerous link.",
+    "it": "Un messaggio su un pacco contiene un link pericoloso."
+   },
+   "records": [
+    [
+     0,
+     2,
+     null,
+     null
+    ],
+    [
+     3,
+     0,
+     "unknown",
+     null
+    ],
+    [
+     4,
+     1,
+     "unknown",
+     null
+    ],
+    [
+     6,
+     3,
+     "1",
+     null
+    ],
+    [
+     9,
+     2,
+     "unknown",
+     null
+    ],
+    [
+     10,
+     0,
+     "unknown",
+     null
+    ],
+    [
+     13,
+     1,
+     "3",
+     null
+    ],
+    [
+     14,
+     3,
+     "unknown",
+     null
+    ],
+    [
+     17,
+     2,
+     "unknown",
+     null
+    ],
+    [
+     21,
+     0,
+     "unknown",
+     null
+    ]
+   ]
+  },
+  {
+   "id": "library",
+   "domain": "information",
+   "answer": "one",
+   "groups": [
+    "Forum",
+    "Group chat",
+    "Neighbours"
+   ],
+   "claim": {
+    "en": "The town library will close in May.",
+    "it": "La biblioteca comunale chiuderà a maggio."
+   },
+   "records": [
+    [
+     0,
+     0,
+     null,
+     "press note"
+    ],
+    [
+     4,
+     2,
+     null,
+     "press note"
+    ],
+    [
+     6,
+     1,
+     "1",
+     null
+    ],
+    [
+     9,
+     0,
+     "2",
+     null
+    ],
+    [
+     11,
+     2,
+     "3",
+     null
+    ],
+    [
+     15,
+     1,
+     null,
+     "press note"
+    ],
+    [
+     16,
+     0,
+     "4",
+     null
+    ],
+    [
+     20,
+     2,
+     "6",
+     null
+    ],
+    [
+     24,
+     1,
+     "7",
+     null
+    ],
+    [
+     31,
+     0,
+     "3",
+     null
+    ]
+   ]
+  },
+  {
+   "id": "water",
+   "domain": "information",
+   "answer": "many",
+   "groups": [
+    "Forum",
+    "Group chat",
+    "Neighbours"
+   ],
+   "claim": {
+    "en": "There is no water in the streets near the station.",
+    "it": "Manca l'acqua nelle vie vicino alla stazione."
+   },
+   "records": [
+    [
+     0,
+     2,
+     null,
+     null
+    ],
+    [
+     3,
+     1,
+     "1",
+     null
+    ],
+    [
+     5,
+     2,
+     null,
+     null
+    ],
+    [
+     8,
+     0,
+     null,
+     null
+    ],
+    [
+     10,
+     1,
+     null,
+     null
+    ],
+    [
+     12,
+     0,
+     "3",
+     null
+    ],
+    [
+     16,
+     2,
+     null,
+     null
+    ],
+    [
+     19,
+     1,
+     "4",
+     null
+    ],
+    [
+     22,
+     0,
+     "5",
+     null
+    ],
+    [
+     27,
+     2,
+     "7",
+     null
+    ]
+   ]
+  },
+  {
+   "id": "bridge",
+   "domain": "information",
+   "answer": "few",
+   "groups": [
+    "Forum",
+    "Group chat",
+    "Neighbours"
+   ],
+   "claim": {
+    "en": "The old bridge has a new crack and will be shut.",
+    "it": "Il ponte vecchio ha una nuova crepa e sarà chiuso."
+   },
+   "records": [
+    [
+     0,
+     1,
+     null,
+     null
+    ],
+    [
+     2,
+     0,
+     "1",
+     null
+    ],
+    [
+     5,
+     2,
+     "1",
+     null
+    ],
+    [
+     7,
+     1,
+     null,
+     null
+    ],
+    [
+     8,
+     0,
+     "2",
+     null
+    ],
+    [
+     12,
+     2,
+     "4",
+     null
+    ],
+    [
+     15,
+     1,
+     "4",
+     null
+    ],
+    [
+     18,
+     0,
+     "3",
+     null
+    ],
+    [
+     23,
+     2,
+     "5",
+     null
+    ],
+    [
+     29,
+     1,
+     "6",
+     null
+    ]
+   ]
+  }
+ ]
+}

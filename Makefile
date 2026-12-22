@@ -6,8 +6,10 @@ test:
 	python -m pytest -q
 demo:
 	python demo/build.py
+	python usertest/build.py
 browser:
 	node demo/test/browser.cjs $(BROWSER)
+	node usertest/browser.cjs $(BROWSER)
 exp1:
 	python experiments/exp1_run.py build/exp1 --seed 200000 --sizes 4500 700 700 700
 	python experiments/exp1_analyze.py build/exp1

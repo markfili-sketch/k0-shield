@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "participant": "simulated",
+ "played": "office worker",
+ "group": "A",
+ "language": "en",
+ "answers": [
+  {
+   "case": "invoice",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "password",
+   "origins": "many",
+   "action": "spread",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "delivery",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "library",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "water",
+   "origins": "few",
+   "action": "verify",
+   "proof": "no",
+   "sure": 2
+  },
+  {
+   "case": "bridge",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 2
+  }
+ ],
+ "note": "It was unclear whether 'source' means a person, a group chat or a press note. 'Not recorded' could not be traced. The scale from 1 to 5 was not defined."
+}

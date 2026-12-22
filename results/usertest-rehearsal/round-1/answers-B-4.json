@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "participant": "simulated",
+ "played": "office worker",
+ "group": "B",
+ "language": "en",
+ "answers": [
+  {
+   "case": "invoice",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "password",
+   "origins": "many",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "delivery",
+   "origins": "unknown",
+   "action": "verify",
+   "proof": "no",
+   "sure": 2
+  },
+  {
+   "case": "library",
+   "origins": "one",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  },
+  {
+   "case": "water",
+   "origins": "many",
+   "action": "verify",
+   "proof": "no",
+   "sure": 4
+  },
+  {
+   "case": "bridge",
+   "origins": "few",
+   "action": "verify",
+   "proof": "no",
+   "sure": 3
+  }
+ ],
+ "note": "The summary seemed to disagree with the list: one origin in the library case although the press note is cited three times. The boundary between few and many and the scale were unclear."
+}
