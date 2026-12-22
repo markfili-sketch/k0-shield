@@ -13,7 +13,7 @@ AUC is the chance that a true story scores higher than a false one. 0.5 is a coi
 
 ## What this means
 
-**A reply that agrees is not always an echo.** We expected nearly all of them to bring nothing. Most point to a link, a
+**A reply that agrees is not always an echo.** We expected most of them to bring nothing. Most point to a link, a
 picture, a named source or something seen in person. So a tool that treats every reply as a copy loses real information, just as one that
 counts every reply as a confirmation invents it. The way out is the one in the [contracts](contracts.md): record the source if it is there, and write `unknown` if it is not.
 
