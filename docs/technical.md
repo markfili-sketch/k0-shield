@@ -1,0 +1,49 @@
+# Technical guide
+
+## Use it on a file
+
+Python 3.12 or later. The measures need no other library.
+
+```sh
+python -m pip install .
+k0-shield measure examples/emails.json
+k0-shield prompt examples/news.json --text message.txt
+```
+
+The first window of the example has 100 reports and 1 origin. The second has 10 reports and 10 origins.
+
+| Measure | Question |
+|---|---|
+| $N$ | How many reports? |
+| $U$ | How many documented origins, and between which bounds? |
+| $H_G$ | How evenly spread over the groups? |
+| $H_S$ | How varied are the known origins? |
+| $V$ | How fast do origins and groups change? |
+| $C$ | How sure are the links? |
+
+Definitions and file format: [docs/measures.md](measures.md). A value that cannot be computed is `missing`, never zero.
+
+## Repeat the work
+
+| Command | What it does |
+|---|---|
+| `make install` | Installs the locked libraries. Use a virtual environment |
+| `make test` | Runs the tests (Node is needed for the demo tests) |
+| `make exp1` to `make exp4` | Repeats an experiment and compares the files: about 10, 4, 1 and 1 minutes on 4 cores |
+| `make check` | Compares saved results with the second implementations |
+| `make demo`, `make browser` | Builds the demo, tries it in a real browser (needs Playwright) |
+| `make figures`, `make paper`, `make logo` | Rebuilds figures, PDF and logo |
+
+## Layout
+
+| Path | Content |
+|---|---|
+| `src/k0shield/` | Measures, networks, spreading, $K_0$, command line |
+| `demo/` | The page and its source |
+| `experiments/`, `results/`, `figures/` | Four experiments with pilots and main runs |
+| `replication/` | Second implementations of spreading and algebra |
+| `docs/` | [Model](model.md), [K-theory](ktheory.md), [measures](measures.md), protocols [1](protocol-exp1.md), [2](protocol-exp2.md), [3](protocol-exp3.md), [4](protocol-exp4.md), [decisions and state](state.md) |
+| `paper/`, `literature/` | Draft paper and sources |
+
+It joins two projects: [SOCIAL MATTER](https://github.com/markfili-sketch/social-matter), on how messages spread, and
+[K₀ Lab](https://github.com/markfili-sketch/k-theory-research-lab), on K-theory.

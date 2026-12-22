@@ -8,7 +8,6 @@ import pytest
 
 ROOT = Path(__file__).parents[1]
 PAPER = (ROOT / "paper/paper.md").read_text().replace("−", "-")
-README = (ROOT / "README.md").read_text()
 
 
 def read(path):

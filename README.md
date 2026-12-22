@@ -8,88 +8,45 @@
 <p align="center"><b>An open lab for telling independent confirmation from repetition in networks.</b><br>
 <i>A project of K₀ Lab.</i></p>
 
-A hundred people report a suspicious email. Did a hundred people receive it, or did one warning travel around? The number of
-reports cannot tell. Their **origins** can.
+A hundred people report a suspicious email. Did a hundred people receive it, or did one warning travel around? Counting the
+reports cannot tell you. Asking **where each report comes from** can help.
+
+![The demo: 100 reports from one source, and 100 reports from ten](figures/demo.png)
 
 ## Try it
 
-Download the repository (**Code**, then **Download ZIP**) and open `demo/index.html` in a browser. It works without internet, in English and Italian. Nothing you type leaves the page.
-
-- **Repetition or confirmation?** Two streams with the same reports and departments, and different origins. Hide some origins and watch what can still be said.
-- **Who should check the origins?** A network of 200 people, some of whom ask for two different sources before sharing.
-- **A careful question** to paste into an external assistant, with the text marked as untrusted.
+Click **Code**, then **Download ZIP**. Unpack it and open `demo/index.html` in your browser. There is nothing to install, it works without internet, and nothing you type leaves the page. English and Italian.
 
 ## What we found
 
-All data are synthetic. Each protocol was frozen before its main runs. Read the [paper](paper/paper.md) ([PDF](paper/paper.pdf)).
+We tested the idea on invented data, with the rules of each test written down before running it.
 
-**1. K-theory did not help to predict spreading here.** The group $K_0$ of a network, computed exactly, changes the error by 0.02 points when
-classic measures are already used. We required 1. The size of that group is a [spectral quantity](docs/ktheory.md), so we gave it to both sides: otherwise K-theory could have won without merit. This covers networks of 200 people and one spreading rule, not every use of K-theory.
-
-![Prediction error and gain from K-theory](figures/exp1.png)
-
-**2. A missing origin is safer than a false one.** When origins are lost, the alarm goes quiet. When copies pass for originals, it rings for echoes: with 10% of them and a limit tuned on clean data, false alarms rise from 0 to 19%.
-
-![Detection when origins are lost or false](figures/exp2.png)
-
-**3. Where to check depends on the network.** With one source, an echo stops when 40 to 50% of random people check. Starting with the people who connect groups is much better in fairly closed groups, and worse in very open ones. A second source, real or invented, passes the check.
-
-![Cascades as more people check](figures/exp3.png)
-
-**4. Records cannot expose a careful forger. Two checks in person can.** One invented source passes the "two sources" test. None of the six measures can see it if it is [placed with care](docs/measures.md#lem-7-records-alone-cannot-expose-a-careful-forger). If nobody repeats it, the
-variety of origins $H_S$ drops, but with one invention it still misleads three times in ten. If only one source is real, contacting any two [exposes an invention](docs/measures.md#lem-8-what-checking-origins-in-person-proves), provided the forger cannot answer for them.
-
-**In practice, in this model:** write "unknown" when you do not know, count origins and not reports, and contact two sources before trusting the count.
-
-## What this is not
-
-**Its effectiveness has not been tested with people, and we claim no protection.** Independent does not mean true, and different accounts may belong to one person. There is no score for people, no
-judgement of truth, and no automatic action. Every review so far is a self-review. More in [limits and ethics](docs/limits.md).
-
-## Use it on a file
-
-Python 3.12 or later. The measures need no other library.
-
-```sh
-python -m pip install .
-k0-shield measure examples/emails.json
-k0-shield prompt examples/news.json --text message.txt
-```
-
-The first window of the example has 100 reports and 1 origin. The second has 10 reports and 10 origins.
-
-| Measure | Question |
+| Question | Answer |
 |---|---|
-| $N$ | How many reports? |
-| $U$ | How many documented origins, and between which bounds? |
-| $H_G$ | How evenly spread over the groups? |
-| $H_S$ | How varied are the known origins? |
-| $V$ | How fast do origins and groups change? |
-| $C$ | How sure are the links? |
+| **What if we do not know where some reports come from?** | Say so. With missing origins the alarm goes quiet, but it does not cry wolf. |
+| **What if some copies pass for originals?** | This is worse. With 10% of disguised copies, false alarms rise from 0 to 19%. Better an honest "unknown" than a wrong guess. |
+| **Can people stop an echo by checking sources?** | Yes, in our simulated networks, when 40 to 50% of people chosen at random ask for two different sources. |
+| **What if someone invents a second source?** | That check fails. If the invention is done with care, no measure of the records can reveal it. A careless one leaves a trace, but the trace misleads three times in ten. |
+| **So what helps?** | Contact two of the claimed sources yourself, through a channel nobody else controls. If only one is real, you will find an invention. |
+| **Does advanced mathematics (K-theory) predict how messages spread?** | Not here. It improved the prediction by 0.02 points, and we had asked for at least 1. |
 
-Definitions and file format: [docs/measures.md](docs/measures.md). A value that cannot be computed is `missing`, never zero.
+**In short:** count sources, not reports. Write "unknown" when you do not know. Contact two sources before you trust the count.
 
-## Repeat the work
+## What this does not show
 
-| Command | What it does |
-|---|---|
-| `make install` | Installs the locked libraries. Use a virtual environment |
-| `make test` | Runs the tests (Node is needed for the demo tests) |
-| `make exp1` to `make exp4` | Repeats an experiment and compares the files: about 10, 4, 1 and 1 minutes on 4 cores |
-| `make check` | Compares saved results with the second implementations |
-| `make demo`, `make browser` | Builds the demo, tries it in a real browser (needs Playwright) |
-| `make figures`, `make paper`, `make logo` | Rebuilds figures, PDF and logo |
+- **Nobody has tested it with real people or real data.** We claim no protection.
+- **Independent does not mean true.** Many people can honestly report a harmless newsletter.
+- **Ten accounts can be one person.** The tool cannot see that.
+- The result on K-theory covers one size of network and one rule of spreading, not every use.
+- Nobody outside the project has reviewed it.
 
-## Layout
+The tool gives no scores to people, does not judge truth and takes no action by itself. More in [limits and ethics](docs/limits.md).
 
-| Path | Content |
-|---|---|
-| `src/k0shield/` | Measures, networks, spreading, $K_0$, command line |
-| `demo/` | The page and its source |
-| `experiments/`, `results/`, `figures/` | Four experiments with pilots and main runs |
-| `replication/` | Second implementations of spreading and algebra |
-| `docs/` | [Model](docs/model.md), [K-theory](docs/ktheory.md), [measures](docs/measures.md), protocols [1](docs/protocol-exp1.md), [2](docs/protocol-exp2.md), [3](docs/protocol-exp3.md), [4](docs/protocol-exp4.md), [decisions and state](docs/state.md) |
-| `paper/`, `literature/` | Draft paper and sources |
+## Read more
+
+- [Paper](paper/paper.md) ([PDF](paper/paper.pdf)): methods, numbers and figures
+- [Technical guide](docs/technical.md): use it on your own file, repeat the experiments
+- [The six measures](docs/measures.md), [the model](docs/model.md), [K-theory](docs/ktheory.md), [decisions and state](docs/state.md)
 
 It joins two projects: [SOCIAL MATTER](https://github.com/markfili-sketch/social-matter), on how messages spread, and
 [K₀ Lab](https://github.com/markfili-sketch/k-theory-research-lab), on K-theory.
