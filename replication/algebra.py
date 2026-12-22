@@ -49,8 +49,8 @@ def modulo(matrix, p):
             det = -det
         pivot = int(m[rank, c])
         det = det * pivot % p
-        m[rank] = m[rank] * pow(pivot, -1, p) % p
-        below = m[rank + 1:, c].copy()
-        m[rank + 1:] = (m[rank + 1:] - below[:, None] * m[rank]) % p
+        row = m[rank, c:] * pow(pivot, -1, p) % p
+        below = rank + 1 + np.flatnonzero(m[rank + 1:, c])
+        m[below, c:] = (m[below, c:] - m[below, c][:, None] * row) % p
         rank += 1
     return rank, det % p if rank == n else 0

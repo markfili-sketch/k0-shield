@@ -1,0 +1,103 @@
+"""Figures from the saved results. python experiments/figures.py"""
+
+import csv
+import json
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+ROOT = Path(__file__).parents[1]
+TEAL, WARM, VIOLET, INK, SOFT, GRID = "#009294", "#C2571A", "#6B62C9", "#1B1F3B", "#5D6280", "#E3E5EE"
+plt.rcParams.update({"font.family": ["Inter", "DejaVu Sans"], "font.size": 10, "text.color": INK,
+                     "axes.edgecolor": GRID, "axes.labelcolor": SOFT, "xtick.color": SOFT,
+                     "ytick.color": SOFT, "axes.spines.top": False, "axes.spines.right": False,
+                     "axes.grid": True, "grid.color": GRID, "axes.axisbelow": True,
+                     "axes.titlesize": 11, "axes.titleweight": "bold", "axes.titlelocation": "left"})
+
+
+def save(figure, name):
+    figure.savefig(ROOT / "figures" / name, dpi=180, metadata={"Software": None})
+    plt.close(figure)
+
+
+def table(path):
+    with open(ROOT / "results" / path) as file:
+        return list(csv.DictReader(file))
+
+
+def prediction():
+    data = json.loads((ROOT / "results/exp1-main/analysis.json").read_text())
+    main = data["same family"]["cascade_k2s3"]
+    figure, (left, right) = plt.subplots(1, 2, figsize=(9.2, 3.5), layout="constrained")
+    names = [("B0", "Average only"), ("K0 only", "K-theory only"), ("B1", "Cross ties and degrees"),
+             ("B2", "All classic measures"), ("B3", "Classic and K-theory")]
+    values = [main["mae"][k] for k, _ in names]
+    left.barh([n for _, n in names], values, height=0.55,
+              color=[WARM if "K0" in k or k == "B3" else TEAL for k, _ in names])
+    for i, v in enumerate(values):
+        left.text(v + 0.4, i, f"{v:.2f}", va="center")
+    left.invert_yaxis()
+    left.grid(axis="y", visible=False)
+    left.set(title="Mean error on 1,500 new networks", xlabel="Points", xlim=(0, 25))
+    rows = [("Main family", main)] + [(f"Family “{k}”", v) for k, v in data["other families"].items()]
+    for i, (_, r) in enumerate(rows):
+        g = r["B2 to B3"]
+        right.plot([g["low"], g["high"]], [i, i], color=TEAL, lw=2)
+        right.plot(g["gain"], i, "o", color=TEAL, ms=8)
+    right.axvline(0, color=SOFT, lw=1)
+    right.axvline(1, color=INK, lw=1, ls="--")
+    right.text(0.98, -0.45, "useful above 1", ha="right", va="center", color=SOFT)
+    right.set_yticks(range(len(rows)), [n for n, _ in rows])
+    right.set(title="Error removed by K-theory", xlabel="Points, 95% interval", xlim=(-0.3, 1.2),
+              ylim=(3.5, -0.8))
+    right.grid(axis="y", visible=False)
+    save(figure, "exp1.png")
+
+
+def provenance():
+    rows = [r for r in table("exp2-main/detection.csv") if r["limits_from"] == "clean data"]
+    figure, axes = plt.subplots(1, 2, figsize=(9.2, 3.5), layout="constrained", sharey=True)
+    pick = lambda score, damage: [r for r in rows if r["score"] == score and float(
+        r["false_origin" if damage == "lost" else "lost"]) == 0]
+    for axis, damage, title in ((axes[0], "lost", "Origins lost: the rule goes quiet"),
+                                (axes[1], "false_origin", "False origins: the rule rings for echoes")):
+        chosen = pick("U", damage)
+        x = [100 * float(r[damage]) for r in chosen]
+        for key, colour, name in (("detected", TEAL, "Campaigns detected"),
+                                  ("echo", WARM, "Echoes that ring")):
+            axis.plot(x, [100 * float(r[key]) for r in chosen], "o-", color=colour, lw=2, ms=6,
+                      label=name, clip_on=False)
+        axis.set(title=title, ylim=(0, 100), xlim=(0, max(x)),
+                 xlabel="Events with unknown origin (%)" if damage == "lost" else
+                 "Copies that look like originals (%)")
+    axes[0].set_ylabel("Episodes with an alarm (%)")
+    axes[0].legend(frameon=False, loc="center left")
+    save(figure, "exp2.png")
+
+
+def checkers():
+    rows = table("exp3-main/curves.csv")
+    figure, axes = plt.subplots(1, 3, figsize=(9.2, 3.6), layout="constrained", sharey=True)
+    lines = (("random", "1", TEAL, "One origin, random checkers"),
+             ("bridges", "1", WARM, "One origin, bridges first"),
+             ("random", "2", VIOLET, "Two origins, random checkers"))
+    for axis, share in zip(axes, ("0.1", "0.2", "0.5")):
+        for place, origins, colour, name in lines:
+            part = [r for r in rows if (r["cross_share"], r["checkers"], r["origins"])
+                    == (share, place, origins)]
+            axis.plot([100 * float(r["checking"]) for r in part],
+                      [float(r["cascades"]) for r in part], "o-", color=colour, lw=2, ms=5,
+                      label=name, clip_on=False)
+        axis.set(title=f"{100 * float(share):.0f}% ties between groups", ylim=(0, 100), xlim=(0, 100),
+                 xlabel="People who check (%)")
+    axes[0].set_ylabel("Cascades (%)")
+    figure.legend(*axes[0].get_legend_handles_labels(), loc="outside lower center", ncols=3, frameon=False)
+    save(figure, "exp3.png")
+
+
+if __name__ == "__main__":
+    prediction()
+    provenance()
+    checkers()

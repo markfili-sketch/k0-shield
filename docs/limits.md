@@ -1,0 +1,25 @@
+# Limits and ethics
+
+## Not shown
+
+- **No test with people.** We do not know whether showing origins changes what a person believes, shares or reports.
+- **No real data.** Emails, posts, departments and networks are invented.
+- **No outside review.** Every check was made inside the project, and a second program is not a second person.
+
+## Where the tools fail
+
+| Situation | What happens |
+|---|---|
+| A copy is recorded as an original | $U$ is too high and an echo looks like many confirmations |
+| One person runs ten accounts | Ten origins. The measures cannot see it |
+| Many people report a harmless email | Many origins, correctly. A person must decide what it is |
+| Nobody records where reports come from | $U=0$ with wide bounds. The answer is "we do not know" |
+| Someone invents a second source | It passes a check that asks for two |
+
+## Rules of use
+
+1. Data about real people do not belong in this repository. Groups are departments or communities.
+2. No profiles, rankings or scores of people, and no automatic punishment or blocking.
+3. The words *shield* and *defence* name the subject, not a guarantee.
+4. The prompt for an external assistant marks hostile text and tells the assistant to ignore instructions in it. This lowers the risk of prompt injection and does not
+   remove it. Give such an assistant no power to act.

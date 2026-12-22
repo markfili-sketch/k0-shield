@@ -1,0 +1,84 @@
+"""Every central number of the paper comes from a saved result."""
+
+import csv
+import json
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).parents[1]
+PAPER = (ROOT / "paper/paper.md").read_text().replace("−", "-")
+README = (ROOT / "README.md").read_text()
+
+
+def read(path):
+    return json.loads((ROOT / "results" / path).read_text())
+
+
+def test_experiment_1():
+    data = read("exp1-main/analysis.json")
+    main = data["same family"]["cascade_k2s3"]
+    for name, label in (("B0", "Average only"), ("K0 only", "K-theory only"),
+                        ("B1", "Cross-group ties and spread of degrees"),
+                        ("B2", "All classic measures (B2)"), ("B3", "Classic measures and K-theory (B3)")):
+        assert f"| {label} | {main['mae'][name]:.2f} |" in PAPER
+    g = main["B2 to B3"]
+    assert f"{g['gain']:.2f} points of error (95% interval {g['low']:.2f} to {g['high']:.2f})" in PAPER
+    groups = [data[k].values() for k in ("same family", "other families", "other learners")]
+    assert {r["verdict"] for g in groups for r in g} | {data["single runs"]["verdict"]} == {"not useful"}
+    s = data["sensitivity"]
+    assert f"{s['5']['gain']:.2f} points ({s['5']['low']:.2f} to {s['5']['high']:.2f})" in PAPER
+    assert f"it found {s['2']['gain']:.2f}" in PAPER
+    d = data["other families"]["degrees"]["B2 to B3"]
+    assert f"{d['gain']:.2f} points ({d['low']:.2f} to {d['high']:.2f})" in PAPER
+    f = read("exp1-main/followup.json")["degrees"]
+    assert f"alone gives {f['k0_log_exponent']['gain']:.2f}" in PAPER
+    assert f"{f['k0_log_exponent of another network']['gain']:.2f} remains" in PAPER
+    assert f"{f['bias of B2']:.1f} points too high" in PAPER
+    assert data["k0"]["networks with free rank above 0"] == 0
+
+
+def test_experiment_2():
+    with open(ROOT / "results/exp2-main/detection.csv") as file:
+        rows = {(float(r["lost"]), float(r["false_origin"]), r["limits_from"], r["score"]): r
+                for r in csv.DictReader(file)}
+    percent = lambda r, k: f"{100 * float(r[k]):.1f}%"
+    for label, lost, false, limit in (
+            ("None", 0, 0, "Clean data"), ("60% of origins lost", .6, 0, "Same quality"),
+            ("60% of origins lost", .6, 0, "Clean data"), ("90% of origins lost", .9, 0, "Same quality"),
+            ("90% of origins lost", .9, 0, "Clean data"),
+            ("10% of copies look original", 0, .1, "Same quality"),
+            ("10% of copies look original", 0, .1, "Clean data"),
+            ("20% of copies look original", 0, .2, "Clean data")):
+        r = rows[lost, false, limit.lower(), "U"]
+        assert f"| {label} | {limit} | {percent(r, 'detected')} | {percent(r, 'false_alarms')} |" in PAPER
+    assert all(float(r["gain_low"]) > 0 for k, r in rows.items() if k[2:] == ("same quality", "U"))
+    assert {percent(r, "detected") for k, r in rows.items() if k[3] == "N"} == {"9.0%"}
+    assert percent(rows[.2, 0, "clean data", "U_high"], "echo") == "75.7%"
+    assert percent(rows[0, 0, "clean data", "U"], "newsletter") == "95.2%"
+    # Unsafe means more than 10% of false alarms.
+    unsafe = {k[1] for k, r in rows.items() if k[2:] == ("clean data", "U") and float(r["false_alarms"]) > .1}
+    assert min(unsafe) == 0.1
+
+
+def test_experiment_3():
+    data = read("exp3-main/analysis.json")
+    assert data["runs"] == 198000 and data["largest cost with five origins"] == 0
+    tests = list(data["tests"].values())
+    for t, label in zip(tests, ("20% (primary) | 30%", "10% | 10%", "50% | 30%")):
+        assert f"| {label} | {t['mean']:.1f} | {t['low']:.1f} to {t['high']:.1f} |" in PAPER
+    assert ", ".join(f"{t['mean']:.1f}%" for t in tests[3:5]) + f" and {tests[5]['mean']:.1f}%" in PAPER
+    with open(ROOT / "results/exp3-main/curves.csv") as file:
+        left = {(r["cross_share"], r["checking"]): float(r["cascades"]) for r in csv.DictReader(file)
+                if r["checkers"] == "random" and r["origins"] == "1"}
+    assert left["0.1", "0.4"] < 0.5 and left["0.2", "0.5"] == 0 and round(left["0.5", "0.5"], 1) == 0.4
+
+
+@pytest.mark.parametrize("name", ["README.md", "paper/paper.md", *(
+    f"docs/{p.name}" for p in (ROOT / "docs").glob("*.md"))])
+def test_links_lead_somewhere(name):
+    import re
+    path = ROOT / name
+    for link in re.findall(r"\]\(([^)#]+)", path.read_text()):
+        if not link.startswith("http"):
+            assert (path.parent / link).exists(), link

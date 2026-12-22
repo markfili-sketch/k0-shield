@@ -1,0 +1,13 @@
+{
+  "seed": 200000,
+  "sizes": {
+    "lattice": 4500,
+    "random": 700,
+    "unequal": 700,
+    "degrees": 700
+  },
+  "starts": 512,
+  "networks": 6600,
+  "errors": 0,
+  "runs": 10137600
+}

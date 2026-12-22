@@ -1,0 +1,161 @@
+# Repetition or Confirmation? Origins, Networks and a Negative Result for K-Theory
+
+**Markiyan Filipchuk**, K₀ Lab. Draft, 22 December 2026. Not peer reviewed. All data are synthetic.
+
+## Abstract
+
+A hundred reports can be a hundred confirmations, or one message that travelled. K0 Shield is an open laboratory for
+telling the two apart. It separates six measures of a stream of reports and studies them with three simulated experiments whose
+protocols were frozen before the main runs. First, we ask whether the operator K-theory of a network, computed exactly, helps to
+predict spreading. It does not: on 1,500 new networks it changes the mean error by 0.02 points (95% interval
+−0.02 to 0.07), far from the one point we had required. We also show why a careless comparison could mislead, since the size of the torsion of $K_0$ is a
+spectral quantity. Second, counting origins still separates wide campaigns from echoes when most origins are lost, if the alarm is tuned on data
+of the same quality. Copies that pass for originals are worse: with 10% of them and an alarm tuned on clean data, false alarms
+rise to 19%. Third, when some people require two distinct origins before sharing, an echo stops with 40 to 50% of random checkers. Whether it is better to
+start with the people who connect groups depends on the network, and a second origin defeats most of the defence. Effectiveness with real people has not been tested, and we claim no protection.
+
+## 1. Question
+
+In experiments, people judged a claim repeated from one primary source about as credible as a claim with several independent sources
+[REF-004]. The confusion matters wherever reports pile up. Our main example is a company where employees
+report a suspicious email: did many people receive it, or did one warning go around? The second example is news in online communities.
+
+The work joins two earlier projects. SOCIAL MATTER studied how messages spread when a person needs confirmation from two contacts
+[REF-007], a rule known as complex contagion [REF-005]. K₀ Lab studies K-theory. A natural but speculative idea was that
+invariants from K-theory could describe networks well enough to predict spreading. We test it and report the answer.
+
+## 2. Origins and six measures
+
+Each event names the event it repeats, or is a documented origin, or has an unknown origin. For a time window we compute
+the volume $N$, the number of documented origins $U$, the entropy between groups $H_G$, the entropy of the known origins $H_S$, their rate of change $V$,
+and a calibrated confidence $C$ in estimated links. A value that cannot be computed is *missing*, never zero.
+
+If $T$ chains stay open, the true number of origins $U^*$ satisfies $\max(U,1)\le U^*\le U+T$, provided that the known links are right
+([proof](../docs/measures.md#lem-6-bounds-when-origins-are-lost)). So a report can say "between 2 and 6 origins" and not a false exact number.
+
+## 3. Networks and K-theory
+
+Let $A$ be the adjacency matrix of a network without isolated people, with every tie read as two opposite arrows. For the $C^*$-algebra of this graph
+[REF-001, REF-002],
+
+$$K_0\cong\operatorname{coker}(I-A^{T}),\qquad K_1\cong\ker(I-A^{T}),$$
+
+and here $A^T=A$. The Smith normal form gives both groups exactly.
+
+**The size of the torsion is spectral.** If $\det(I-A)\ne0$ then $|K_0|=|\det(I-A)|=\prod_i|1-\lambda_i|$, which depends only on the eigenvalues of $A$. The
+proof is one line from the Smith form, and the [full version](../docs/ktheory.md) treats the case with a kernel. If only the model with K-theory received this number,
+it could win for a reason that has nothing to do with K-theory. We gave it to both models. All 6,600 networks of our experiment had a
+nonzero determinant, so for them this caution covers the whole size of the group. What remains to $K_0$ is its shape: the number of cyclic factors, the largest one, and the
+primes that divide them.
+
+Two facts limit what we can expect. $K_0$ does not see who starts, while the start can decide everything. And for random
+graphs, cokernels of related matrices follow universal random laws [REF-003], which suggests that much of the shape is noise. This second remark is a heuristic, because our networks are not those of the theorem.
+
+## 4. Experiment 1: does K-theory improve predictions?
+
+**Design.** 6,600 networks of 200 people in four groups. The share of ties between groups varies from 2 to 70%, and in half the networks ties inside groups are partly rearranged, as in
+study 3 of SOCIAL MATTER. For each network, 512 starts of three people in one group, threshold 2. The outcome is the percentage of starts that
+reach at least half of the people outside that group. Gradient boosting learns on 3,000 networks and predicts 1,500 new ones, and 2,100 more from three families it has never seen. We
+[froze](../docs/protocol-exp1.md) the learner, the measures and the threshold of one point before the main runs.
+
+![Prediction error and gain from K-theory](../figures/exp1.png)
+
+| Predictors | Mean error, points |
+|---|---:|
+| Average only | 21.05 |
+| K-theory only | 19.39 |
+| Cross-group ties and spread of degrees | 6.76 |
+| All classic measures (B2) | 3.17 |
+| Classic measures and K-theory (B3) | 3.14 |
+
+**Result.** K-theory removes 0.02 points of error (95% interval −0.02 to 0.07). The whole interval is below one point, so by our rule it is **not useful**. Every other comparison
+in the protocol gives the same verdict: three other outcomes, three other families, two other learners, and single runs observed up to step 2.
+
+**Could the test have seen an effect?** Yes. We added to the outcome an artificial effect of plus or minus 5 points that only $K_0$ carries. The same analysis found a gain of 2.51 points (2.34 to 2.68). With
+an effect of 2 points it found 0.51, clearly above zero but below our threshold. So small effects may exist without being useful.
+
+**An exception worth stating.** In the family where groups have different numbers of ties, K-theory removed 0.52 points (0.42 to 0.61), below the
+threshold but above zero. An exploratory check, made after seeing the results, traces it to one column, the largest cyclic factor, which alone gives 0.45. When each test network receives the largest factor *of another network* of the same family, 0.40 remains. So most of the gain does
+not come from knowing the group of a network. It comes from a shift common to the whole family, which happens to correct a model that predicts 4.8 points too high there.
+
+## 5. Experiment 2: how good must the provenance be?
+
+**Design.** Invented episodes of 60 minutes in eight departments. In a *campaign* 20 to 80% of the reporters received the email. In an *echo* one to three did, and the rest forwarded
+the warning. Size, times and departments follow the same distribution, so volume cannot separate them. It is therefore **expected** that origins win on
+perfect data. We ask how they fail. An alarm rings when a measure passes a limit, set for at most 5% of false alarms
+([protocol](../docs/protocol-exp2.md)).
+
+![Detection when origins are lost or false](../figures/exp2.png)
+
+| Damage | Limit tuned on | Campaigns detected | False alarms |
+|---|---|---:|---:|
+| None | Clean data | 95.2% | 0.0% |
+| 60% of origins lost | Same quality | 89.4% | 3.1% |
+| 60% of origins lost | Clean data | 63.0% | 0.0% |
+| 90% of origins lost | Same quality | 73.6% | 5.5% |
+| 90% of origins lost | Clean data | 3.4% | 0.0% |
+| 10% of copies look original | Same quality | 91.1% | 3.7% |
+| 10% of copies look original | Clean data | 97.8% | 19.3% |
+| 20% of copies look original | Clean data | 98.5% | 38.1% |
+
+Counting reports detects 9.0% of the campaigns in every row, by construction.
+
+**Result.** With a limit tuned on data of the same quality, counting origins beats counting reports at every level we tried, up to 95% of origins lost and up to 40% of false origins. With a limit tuned on clean data the two kinds of damage fail
+in opposite ways. Lost origins make the alarm quiet: it misses campaigns but does not ring for echoes. False origins make it ring for echoes, and it becomes unsafe by our definition from
+10%. In practice, an honest "unknown" is better than a wrong guess. Using the upper bound $U+T$ as an alarm is also a mistake: with 20% of origins lost and a clean limit it rings for
+75.7% of the echoes.
+
+**Independent is not dangerous.** Harmless newsletters, reported independently, trigger the origin alarm as often as campaigns (95.2% on clean data). The measure says how many people saw something themselves. A person must decide
+what it is.
+
+## 6. Experiment 3: who should check the origins?
+
+**Design.** In the networks of SOCIAL MATTER a person shares after hearing a message from two contacts. *Checkers* also ask that those contacts carry two distinct origins. Five people
+start, with 1, 2 or 5 origins behind them ([protocol](../docs/protocol-exp3.md), 3,000 networks, 198,000 runs).
+
+Two cases are [proved](../docs/model.md#thm-4-one-origin), not simulated. With one origin a checker never shares. With five different origins checkers change nothing at all, because the first people who share already carry two origins. In this
+model, checking costs nothing when sources really are different.
+
+![Cascades as more people check](../figures/exp3.png)
+
+**Result.** With one origin, cascades disappear when 40% (at 10% cross-group ties) or 50% (at 20%) of random people check. At 50% cross-group ties, 0.4% of cascades remain with 50% of checkers. Is it better to start with the *bridges*, the people with most ties to other
+groups?
+
+| Cross-group ties | Checkers | Extra echoes stopped by bridges first, points | Interval (98.33%) |
+|---:|---:|---:|---:|
+| 20% (primary) | 30% | 59.8 | 55.7 to 63.7 |
+| 10% | 10% | 60.3 | 56.5 to 64.2 |
+| 50% | 30% | −16.2 | −20.6 to −12.0 |
+
+When groups are fairly closed, bridges are the right place. When half of all ties cross the groups, choosing them is *worse* than choosing at random. Our explanation, which we did not test, follows the two steps of SOCIAL
+MATTER, where spreading peaks at an intermediate share of cross ties, as known before [REF-006]: with few cross ties the message fills its group and fails at the border, so the border is the place to stop it. With many, it struggles to fill its first group, and there people with many outside ties matter least.
+
+**The limit.** Two origins are enough to pass. When everybody checks and a second origin exists, cascades return in 83.3%, 89.5% and 77.5% of the networks at 10, 20 and 50% cross-group ties. Whoever can invent a second source defeats most
+of this defence.
+
+## 7. Limits
+
+- **Nobody has tested this with people.** We do not know whether seeing $U$ changes a decision. K0 Shield is a laboratory and a set of tools, not a proven defence.
+- All data are synthetic. Real chains must be reconstructed, and that is the hard part. Our checkers always see true origins, the best case.
+- Ten accounts run by one person look like ten origins.
+- Experiment 1 covers one size (200), one threshold rule and mostly equal degrees. It does not say that K-theory is useless for networks in general.
+- In experiment 2 the episodes were built so that volume fails. Real echoes and campaigns may differ in volume or time, which would help volume.
+- Freezing the protocols was internal, not an external registration. All reviews are self-reviews. We claim no new theorem.
+
+## 8. Reproduction
+
+`make exp1`, `make exp2` and `make exp3` repeat the experiments and compare the files. A second implementation, which shares only the network generator and the recipe of the starting positions, checked 800 networks for the algebra, 40 networks
+(61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiment 2 has no second implementation of its simulation. Its measures agree with a second version in JavaScript on 60 episodes. The numbers in this text are compared with the
+saved results by `tests/test_paper.py`.
+
+## References
+
+- **REF-001** I. Raeburn, W. Szymański. Cuntz–Krieger algebras of infinite graphs and matrices. *Trans. Amer. Math. Soc.* 356 (2004), 39–59. [doi](https://doi.org/10.1090/S0002-9947-03-03341-5)
+- **REF-002** T. M. Carlsen, S. Eilers, M. Tomforde. Index maps in the K-theory of graph algebras. [arXiv:1011.4154](https://arxiv.org/abs/1011.4154)
+- **REF-003** M. M. Wood. The distribution of sandpile groups of random graphs. *J. Amer. Math. Soc.* 30 (2017). [doi](https://doi.org/10.1090/jams/866)
+- **REF-004** S. R. Yousif, R. Aboody, F. C. Keil. The Illusion of Consensus. *Psychological Science* (2019). [doi](https://doi.org/10.1177/0956797619856844)
+- **REF-005** D. Centola, M. Macy. Complex Contagions and the Weakness of Long Ties. *American Journal of Sociology* (2007). [doi](https://doi.org/10.1086/521848)
+- **REF-006** A. Nematzadeh, E. Ferrara, A. Flammini, Y.-Y. Ahn. Optimal Network Modularity for Information Diffusion. *Phys. Rev. Lett.* 113 (2014), 088701. [doi](https://doi.org/10.1103/PhysRevLett.113.088701)
+- **REF-007** M. Filipchuk. SOCIAL MATTER, version 0.3.0 (2026). [Repository](https://github.com/markfili-sketch/social-matter)
+
+What we read of each source is noted in [references.bib](../literature/references.bib). For several it was only the abstract.
