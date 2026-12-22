@@ -19,6 +19,7 @@
 | D-13 | The test with people was rehearsed with language models, whose files are marked and never scored with those of people | A rehearsal finds unclear words. It says nothing about people |
 | D-14 | Data of other people stay out of the repository, only totals enter | They belong to others and their copies have no licence |
 | D-20 | People who can stop are a separate model (`reversible.py`) | Permanent sharing is what the theorems of the basic model need |
+| D-21 | K-theory stays out of the tools | EXP-1 and EXP-9 found no use for it in three kinds of network |
 | D-30 | The language filter stays as an experiment, off by default | EXP-5 failed in both languages |
 
 ## State
