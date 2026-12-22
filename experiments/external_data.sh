@@ -26,3 +26,4 @@ echo "28a7b734b5b2d85a27c85c5da0885250831bfc6975902bc2b9c270cd21fb9ad3  $out/ans
 mkdir -p "$out/answers" && unzip -qn "$out/answers.zip" 'data/*' -d "$out/answers"
 # EXP-16: COUNTER, licence CC BY-NC-SA 4.0.
 curl -fsSL -o "$out/counter.parquet" https://huggingface.co/datasets/ucrelnlp/counter/resolve/9ab56bc4d2b1f1e4ec187b7c2c9e0b2bbfd66c92/default/train/0000.parquet
+echo "177928cc99e15c1fde272328bcad487d0425e7d3fc0aeaa4483eae33414daefc  $out/counter.parquet" | sha256sum -c -

@@ -1,0 +1,58 @@
+{
+ "pairs": 600,
+ "labels": {
+  "wholly derived": 135,
+  "partially derived": 288,
+  "not derived": 177
+ },
+ "rules": {
+  "shorter text only (main)": {
+   "joined": {
+    "wholly derived": 83,
+    "partially derived": 23,
+    "not derived": 6
+   },
+   "independent joined, share": 0.0339,
+   "independent joined, upper end": 0.07232,
+   "copies found, share": 0.25059
+  },
+  "all pieces (EXP-15)": {
+   "joined": {
+    "wholly derived": 42,
+    "partially derived": 2,
+    "not derived": 0
+   },
+   "independent joined, share": 0.0,
+   "independent joined, upper end": 0.02063,
+   "copies found, share": 0.10402
+  }
+ },
+ "pairs with the right number of origins": {
+  "never join": 0.295,
+  "always join": 0.705,
+  "shorter text only (main)": 0.46167,
+  "all pieces (EXP-15)": 0.36833
+ },
+ "gain of the rule": {
+  "never join": {
+   "mean": 0.16667,
+   "low": 0.135,
+   "high": 0.19833
+  },
+  "always join": {
+   "mean": -0.24333,
+   "low": -0.31,
+   "high": -0.17167
+  },
+  "all pieces (EXP-15)": {
+   "mean": 0.09333,
+   "low": 0.06833,
+   "high": 0.12
+  }
+ },
+ "conditions": {
+  "independent stories joined below 10%": true,
+  "at least half of the copies found": false,
+  "better than never and always joining": false
+ }
+}

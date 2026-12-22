@@ -90,3 +90,20 @@ def test_exp14_page_and_rules():
                  f"First tweets {a['first tweets']:.2f}, all supporting messages {a['messages']:.2f}",
                  f"{known['true']} true and {known['false']} false stories"):
         assert text in page, text
+
+
+def test_exp16_page_and_summary():
+    root = Path(__file__).parents[1]
+    page = (root / "docs/results-exp16.md").read_text(encoding="utf-8")
+    r = json.loads((root / "results/exp16-main/analysis.json").read_text())
+    new, old = r["rules"]["shorter text only (main)"], r["rules"]["all pieces (EXP-15)"]
+    for k in ("wholly derived", "partially derived"):
+        assert f"| {k.capitalize()} | {r['labels'][k]} | {new['joined'][k]} | {old['joined'][k]} |" in page
+    assert f"| 177 | {new['joined']['not derived']} | {old['joined']['not derived']} |" in page
+    share = r["pairs with the right number of origins"]
+    for v in (new["copies found, share"], new["independent joined, share"], new["independent joined, upper end"],
+              *(share[k] for k in ("never join", "always join", "shorter text only (main)"))):
+        assert f"{100 * v:.1f}%" in page
+    assert list(r["conditions"].values()) == [True, False, False]
+    summary = (root / "docs/external-summary.md").read_text(encoding="utf-8")
+    assert f"{sum(new['joined'][k] for k in ('wholly derived', 'partially derived'))} of 423" in summary

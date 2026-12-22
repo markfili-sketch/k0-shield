@@ -39,7 +39,7 @@ On Weibo people repost a whole message, so two copies are almost equal. Here peo
 
 - `k0-shield ingest --join-copies` exists as an experiment, only for the domain `information`. It helps when whole messages are passed on. It leaves $U$ too high when people shorten or rewrite.
 - **The rival is an idea, not a result.** It found 38 of 57 copies with no mistake, but it was not the rule under test, and it still leaves $U$ too high in every question.
-  It needs its own frozen test on other texts. Posts that quote the same short notice could fool it.
+  It then failed its own frozen test on newspaper stories ([EXP-16](results-exp16.md)).
 - The safe habit does not change: a post without a documented source is `unknown`, not an origin.
 
 ## Limits
