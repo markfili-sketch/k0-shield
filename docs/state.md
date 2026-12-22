@@ -12,6 +12,11 @@
 | D-6 | Ising model, language filter and a structure of 15 roles are postponed | None is needed for the three questions |
 | D-7 | No license yet, no online version of the demo | Choice of the author |
 | D-8 | $K_0$ of EXP-1 is reported as not useful and stays in the repository | A negative result is a result |
+| D-9 | Four stages with a file format each ([contracts](contracts.md)) | A stage can fail or be left out without touching the others |
+| D-10 | Denials, quotations and questions are counted apart, neither as confirmations nor as copies | Somebody who denies a claim may have a source of their own |
+| D-11 | The first action, in the tool and in the prompt, is to contact two declared origins | Records alone cannot expose a careful forger (LEM-7, LEM-8) |
+| D-12 | No alarm in the tools | EXP-10: it rings earlier, but false alarms rise to one in four when disguised copies become more common |
+| D-13 | The test with people was rehearsed with language models, whose files are marked and never scored with those of people | A rehearsal finds unclear words. It says nothing about people |
 
 ## State
 
@@ -21,10 +26,12 @@
 | $K_0$ of networks | FLINT against two other methods | Done |
 | Six measures | Python against JavaScript, bounds on damaged chains | Done |
 | EXP-1 | Protocol, main runs, second implementation: algebra on all networks, spreading on 40 | Done, negative |
-| EXP-2 | Protocol, main runs. The simulation has no second implementation | Done |
+| EXP-2 | Protocol, main runs, second implementation of all of it | Done |
 | EXP-3 | Protocol, main runs, second implementation on all runs | Done |
-| EXP-4 | Protocol, main run. The simulation has no second implementation | Done |
-| Demo | Real browser: values, keyboard, phone width, dark mode, no network request | Done in Chromium only |
+| EXP-4 | Protocol, main run, second implementation of all of it | Done |
+| EXP-10, early alarm | Protocol, main run, second implementation of all of it | Done. Condition on worse records failed |
+| Hostile texts in the prompt | 19 attacks, in Python and in the page | Done. Lowers the risk, does not remove it |
+| Demo | Real browser: values, keyboard, phone width, dark mode, no network request | Done in the engines of Chrome, Firefox and Safari |
 | Paper | Numbers compared with the results by a test | Draft, self-review |
-| Test with users | | **Not done** |
+| Test with people | [Protocol](protocol-usertest.md), page and scoring ready | **Not done** |
 | Independent review | | **Not done** |
