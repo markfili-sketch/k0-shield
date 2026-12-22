@@ -17,6 +17,7 @@
 | D-11 | The first action, in the tool and in the prompt, is to contact two declared origins | Records alone cannot expose a careful forger (LEM-7, LEM-8) |
 | D-12 | No alarm in the tools | EXP-10: it rings earlier, but false alarms rise to one in four when disguised copies become more common |
 | D-13 | The test with people was rehearsed with language models, whose files are marked and never scored with those of people | A rehearsal finds unclear words. It says nothing about people |
+| D-20 | People who can stop are a separate model (`reversible.py`) | Permanent sharing is what the theorems of the basic model need |
 | D-30 | The language filter stays as an experiment, off by default | EXP-5 failed in both languages |
 
 ## State
@@ -31,6 +32,7 @@
 | EXP-3 | Protocol, main runs, second implementation on all runs | Done |
 | EXP-4 | Protocol, main run, second implementation of all of it | Done |
 | EXP-5, language filter | Protocol, main run. Labels by simulated annotators (AI), second count of the origins, none of the rules | Done, negative |
+| EXP-6 to EXP-9, networks | Protocols, main runs, second implementations ([results](results-networks.md)) | Done. K-theory negative again |
 | EXP-10, early alarm | Protocol, main run, second implementation of all of it | Done. Condition on worse records failed |
 | Hostile texts in the prompt | 19 attacks, in Python and in the page | Done. Lowers the risk, does not remove it |
 | Demo | Real browser: values, keyboard, phone width, dark mode, no network request | Done in the engines of Chrome, Firefox and Safari |

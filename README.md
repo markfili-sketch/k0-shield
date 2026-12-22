@@ -25,12 +25,12 @@ We tested the idea on invented data, with the rules of each test written down be
 |---|---|
 | **What if we do not know where some reports come from?** | Say so. With missing origins the alarm goes quiet, but it does not cry wolf. |
 | **What if some copies pass for originals?** | This is worse. With 10% of disguised copies, false alarms rise from 0 to 19%. Better an honest "unknown" than a wrong guess. |
-| **Can people stop an echo by checking sources?** | Yes, in our simulated networks, when 40 to 50% of people chosen at random ask for two different sources. |
+| **Can people stop an echo by checking sources?** | Partly. In simulated networks of similar people, 40 to 50% of random checkers stop it. When people differ, as they do in life, it can take up to 80%. If some people have many more contacts and they check first, 20 to 30% are enough. |
 | **What if someone invents a second source?** | That check fails. If the invention is done with care, no measure of the records can reveal it. A careless one leaves a trace, but the trace misleads three times in ten. |
 | **So what helps?** | Contact two of the claimed sources yourself, through a channel nobody else controls. If only one is real, you will find an invention. |
 | **Does counting sources raise the alarm earlier?** | Yes, but not safely. It rang about 27 minutes earlier on emails and 33 hours earlier on news. When disguised copies become more common, false alarms jump from 4% to about 25%. So the tool sets no alarm. |
 | **Can a program recognise who confirms and who denies?** | Ours cannot. It recognised only about one confirmation in nine, in English and in Italian. It stays switched off. |
-| **Does advanced mathematics (K-theory) predict how messages spread?** | Not here. It improved the prediction by 0.02 points, and we had asked for at least 1. |
+| **Does advanced mathematics (K-theory) predict how messages spread?** | No, in none of three kinds of network. On new networks of the same kind the best improvement was 0.02 points, and we had asked for at least 1. |
 
 **In short:** count sources, not reports. Write "unknown" when you do not know. Contact two sources before you trust the count.
 
@@ -40,7 +40,7 @@ We tested the idea on invented data, with the rules of each test written down be
 - The example sentences were invented and labelled by AI, not by people.
 - **Independent does not mean true.** Many people can honestly report a harmless newsletter.
 - **Ten accounts can be one person.** The tool cannot see that.
-- The result on K-theory covers one size of network and one rule of spreading, not every use.
+- The result on K-theory covers networks of 200 people and one rule of spreading, not every use.
 - Nobody outside the project has reviewed it.
 
 The tool gives no scores to people, does not judge truth and takes no action by itself. More in [limits and ethics](docs/limits.md).
@@ -49,6 +49,7 @@ The tool gives no scores to people, does not judge truth and takes no action by 
 
 - [Paper](paper/paper.md) ([PDF](paper/paper.pdf)): methods, numbers and figures
 - [Technical guide](docs/technical.md): use it on your own file, repeat the experiments
+- [Networks closer to real ones](docs/results-networks.md): people who differ, people who can stop
 - [The language filter](docs/language.md) and why it failed
 - [The six measures](docs/measures.md), [the model](docs/model.md), [K-theory](docs/ktheory.md), [decisions and state](docs/state.md)
 

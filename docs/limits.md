@@ -12,6 +12,7 @@
 |---|---|
 | A copy is recorded as an original | $U$ is too high and an echo looks like many confirmations |
 | One person runs ten accounts | Ten origins. The measures cannot see it |
+| People differ in ties and thresholds | Random checkers are much weaker than EXP-3 suggests, and checking stops some true messages (EXP-7) |
 | Many people report a harmless email | Many origins, correctly. A person must decide what it is |
 | Nobody records where reports come from | $U=0$ with wide bounds. The answer is "we do not know" |
 | Disguised copies become more common than in the data used to set an alarm | The alarm rings for echoes far too often (EXP-10). So the tools set no alarm |

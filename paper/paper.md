@@ -1,18 +1,20 @@
 # Repetition or Confirmation? Origins, Networks and a Negative Result for K-Theory
 
-**Markiyan Filipchuk**, K₀ Lab. Draft, 22 December 2026. Not peer reviewed. All data are synthetic.
+**Markiyan Filipchuk**, K₀ Lab. Draft of version 2, 22 December 2026. Not peer reviewed. All data are synthetic.
 
 ## Abstract
 
 A hundred reports can be a hundred confirmations, or one message that travelled. K0 Shield is an open laboratory for
-telling the two apart. It separates six measures of a stream of reports and studies them with four simulated experiments whose
+telling the two apart. It separates six measures of a stream of reports and studies them with ten simulated experiments whose
 protocols were frozen before the main runs. First, we ask whether the operator K-theory of a network, computed exactly, helps to
 predict spreading. It does not: on 1,500 new networks it changes the mean error by 0.02 points (95% interval
 −0.02 to 0.07), far from the one point we had required. We also show why a careless comparison could mislead, since the size of the torsion of $K_0$ is a
 spectral quantity. Second, counting origins still separates wide campaigns from echoes when most origins are lost, if the alarm is tuned on data
 of the same quality. Copies that pass for originals are worse: with 10% of them and an alarm tuned on clean data, false alarms
 rise to 19%. Third, when some people require two distinct origins before sharing, an echo stops with 40 to 50% of random checkers. Whether it is better to
-start with the people who connect groups depends on the network, and a second origin defeats most of the defence. Fourth, no measure can expose a forger who places invented origins with care, while a careless one lowers the entropy of the origins. Checking two sources in person does what the records cannot. Effectiveness with real people has not been tested, and we claim no protection.
+start with the people who connect groups depends on the network, and a second origin defeats most of the defence. Fourth, no measure can expose a forger who places invented origins with care, while a careless one lowers the entropy of the origins. Checking two sources in person does what the records cannot.
+
+Version 2 adds six experiments. K-theory fails again on directed and on uneven networks. When people differ, random checkers are much weaker than the third experiment suggested, and the best connected people are the ones who should check. An alarm on origins rings earlier than one on volume, but becomes unsafe when disguised copies grow more common. A language filter built on rules fails in English and in Italian. Effectiveness with real people has not been tested, and we claim no protection.
 
 ## 1. Question
 
@@ -130,6 +132,8 @@ groups?
 When groups are fairly closed, bridges are the right place. When half of all ties cross the groups, choosing them is *worse* than choosing at random. Our explanation, which we did not test, follows the two steps of SOCIAL
 MATTER, where spreading peaks at an intermediate share of cross ties, as known before [REF-006]: with few cross ties the message fills its group and fails at the border, so the border is the place to stop it. With many, it struggles to fill its first group, and there people with many outside ties matter least.
 
+**Read this with [experiment 7](#10-experiments-6-to-9-networks-closer-to-real-ones):** when people differ, random checkers are weaker than this.
+
 **The limit.** Two origins are enough to pass. When everybody checks and a second origin exists, cascades return in 83.3%, 89.5% and 77.5% of the networks at 10, 20 and 50% cross-group ties. Whoever can invent a second source defeats most
 of this defence.
 
@@ -197,21 +201,42 @@ a person. Using the limits of emails on news also fails, for volume above all (2
 
 A rumour with ten well placed invented witnesses rings in 43.4% of the cases, as experiment 4 predicts. The sizes and shares of the episodes are our choices: the experiment says what happens if records look like this, not how often they do.
 
-## 10. Limits
+## 10. Experiments 6 to 9: networks closer to real ones
+
+So far everybody had similar ties, the same threshold, and could not stop. Here we drop these assumptions one at a time. [Full results](../docs/results-networks.md), with the four protocols.
+
+![Echoes among people who do not check, and the gain from K-theory in three regimes](../figures/networks.png)
+
+**K-theory again (9).** We repeated experiment 1 on 11,100 networks, directed or with very uneven ties, and with the $K_0$ and $K_1$ of the directed graph [REF-008]. On 1,500 new networks the gain is −0.04 points (−0.07 to −0.01) for directed networks and −0.03 (−0.06 to 0.00) for uneven ones.
+We had asked for more than 1. The instrument works: under an artificial parity rule, where [a proof](../docs/ktheory.md#thm-22-a-rule-in-which-k_0-must-count) says that $K_0$ decides the answer, the same analysis removes 20.8 and 27.2 points of error.
+It would miss an effect of 2 points. $K_0$ has now failed in three regimes of threshold spreading. This is evidence about simulated networks, not a theorem.
+
+**Checkers among people who differ (7).** Where ties are uneven, *who* checks matters most. With 20% of checkers, choosing the best connected first instead of at random removes 96.8 points of cascades (95.3 to 98.1). People who are easily convinced help the echo: with 40% of checkers
+a strong mix of thresholds adds 42.2 points (38.2 to 46.4) at the same average. And checking is no longer free: in that mix, up to 7.8% of true messages with five sources stop when everybody checks.
+
+**This corrects experiment 3.** A cascade there means half of *all* outsiders. Checkers never share an echo, so with many checkers a cascade becomes almost impossible, however far the echo goes among the others. We noticed this after the main runs. Measured only among people who do not check, with half of the people
+checking at random and 20% cross-group ties, an echo still reaches 3% of them in the networks of experiment 3, but 66% when ties and thresholds are uneven. By this stricter measure random checkers must be 40 to 80%, depending on the setting. This part is exploratory.
+
+**When people can stop (8).** We start from the worst case, everybody shares, and let people stop. With threshold 2 to start and 1 to go on, 98.6% must stop at once if they may start again, and 94.7% must stop for good. Stopping the source changes nothing once the message has spread.
+
+@@EXP6@@
+
+## 11. Limits
 
 - **Nobody has tested this with people.** We do not know whether seeing $U$ changes a decision. K0 Shield is a laboratory and a set of tools, not a proven defence.
 - All data are synthetic. Real chains must be reconstructed, and that is the hard part. Our checkers always see true origins, the best case.
 - Ten accounts run by one person look like ten origins.
-- Experiment 1 covers one size (200), one threshold rule and mostly equal degrees. It does not say that K-theory is useless for networks in general.
+- Experiments 1 and 9 cover networks of 200 people and one rule of spreading. They do not say that K-theory is useless for networks in general.
 - Experiment 4 has two simple careless forgers. Others may leave different traces, or none.
 - In experiment 2 the episodes were built so that volume fails. Real echoes and campaigns may differ in volume or time, which would help volume.
 - Freezing the protocols was internal, not an external registration. All reviews are self-reviews. We claim no new theorem.
 
-## 11. Reproduction
+## 12. Reproduction
 
-`make exp1` to `make exp4` repeat the experiments and compare the files. A second implementation, which shares only the network generator and the recipe of the starting positions, checked all 6,600 networks for the algebra, 40 networks
+`make exp1` to `make exp10` repeat the experiments and compare the files (experiment 5 has its [own steps](../docs/language.md#use-and-reproduction)). A second implementation, which shares only the network generator and the recipe of the starting positions, checked all 6,600 networks for the algebra, 40 networks
 (61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiments 2, 4 and 10 have a second implementation that shares only the recipe of the random draws. It gives the same numbers, apart from the bootstrap intervals, which it leaves out, and
-the logistic model of experiment 2, whose alarm rates agree within 0.8 points because the first program stopped its solver early. The numbers in this text are compared with the
+the logistic model of experiment 2, whose alarm rates agree within 0.8 points because the first program stopped its solver early.
+Experiments 6 to 9 have [their own checks](../docs/results-networks.md#checks). The rules of the language filter have no second implementation. The numbers in this text are compared with the
 saved results by `tests/test_paper.py`.
 
 ## References
@@ -223,5 +248,6 @@ saved results by `tests/test_paper.py`.
 - **REF-005** D. Centola, M. Macy. Complex Contagions and the Weakness of Long Ties. *American Journal of Sociology* (2007). [doi](https://doi.org/10.1086/521848)
 - **REF-006** A. Nematzadeh, E. Ferrara, A. Flammini, Y.-Y. Ahn. Optimal Network Modularity for Information Diffusion. *Phys. Rev. Lett.* 113 (2014), 088701. [doi](https://doi.org/10.1103/PhysRevLett.113.088701)
 - **REF-007** M. Filipchuk. SOCIAL MATTER, version 0.3.0 (2026). [Repository](https://github.com/markfili-sketch/social-matter)
+- **REF-008** D. Drinen, M. Tomforde. Computing K-theory and Ext for graph C*-algebras. *Illinois J. Math.* 46 (2002). [arXiv:math/0103036](https://arxiv.org/abs/math/0103036)
 
 What we read of each source is noted in [references.bib](../literature/references.bib). For several it was only the abstract.
