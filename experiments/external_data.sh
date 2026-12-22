@@ -14,3 +14,9 @@ unzip -qn "$out/rumoureval-mirror/Dataset.zip" 'semeval2017*' test_label.json -d
 get thunlp/Chinese_Rumor_Dataset c1178d8cfd4c245c296889a51fc252b17c9037c5 weibo
 get nhabbash/truth-discovery cc1e0bc38c017632a480d6b247bc2e6ade146d79 books-mirror
 ln -sfn books-mirror/data "$out/books"
+# EXP-14: the complete PHEME data, version 2 on figshare (annotations CC BY).
+mkdir -p "$out/pheme/raw"
+curl -fsSL -o "$out/pheme/a.zip" https://ndownloader.figshare.com/articles/2068650/versions/2
+unzip -qn "$out/pheme/a.zip" -d "$out/pheme/raw"
+echo "2f43098bcaa3624afa73df25e236ac4c756b6eaf1e6008e1cf2441af78a70670  $out/pheme/raw/pheme-rumour-scheme-dataset.tar.bz2" | sha256sum -c -
+tar xjf "$out/pheme/raw/pheme-rumour-scheme-dataset.tar.bz2" -C "$out/pheme/raw"
