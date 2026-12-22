@@ -85,6 +85,31 @@ def test_experiment_4():
                for k, r in rows.items() if k[1] == "careful")
 
 
+def test_experiment_10():
+    with open(ROOT / "results/exp10-main/early.csv") as file:
+        rows = {(r["domain"], r["quality"], r["score"]): r for r in csv.DictReader(file)}
+    ours, percent = "U, H_S, V", lambda r, k: f"{100 * float(r[k]):.1f}%"
+    pair = lambda quality, score: [rows[d, quality, score] for d in ("cyber", "information")]
+    line = lambda label, values: f"| {label} | {' | '.join(values)} |"
+    same, worse = pair("same", ours), pair("worse", ours)
+    lead = [f"{float(r['lead']):.1f} ({float(r['lead_low']):.1f} to {float(r['lead_high']):.1f}) {unit}"
+            for r, unit in zip(same, ("minutes", "hours"))]
+    for label, values in (
+            ("Detected by volume", [percent(r, "detected") for r in pair("same", "N")]),
+            ("Detected by origins", [percent(r, "detected") for r in same]),
+            ("Missed by origins, of 2,000", [r["missed"] for r in same]),
+            ("Detected by both, of 2,000", [r["both"] for r in same]),
+            ("Lead of origins on these", lead),
+            ("False alarms of origins", [percent(r, "false_alarms") for r in same]),
+            ("The same, with more disguised copies", [percent(r, "false_alarms") for r in worse])):
+        assert line(label, values) in PAPER
+    other = rows["information", "limits of cyber", "N"]
+    assert f"volume above all ({percent(other, 'false_alarms')} false alarms)" in PAPER
+    assert f"rings in {percent(same[1], 'rings_3')} of the cases" in PAPER
+    for checks in read("exp10-main/verdict.json")["gate 3"].values():
+        assert list(checks.values()) == [True, True, True, False, False]
+
+
 @pytest.mark.parametrize("name", ["README.md", "paper/paper.md", *(
     f"docs/{p.name}" for p in (ROOT / "docs").glob("*.md"))])
 def test_links_lead_somewhere(name):

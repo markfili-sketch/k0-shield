@@ -153,7 +153,32 @@ invented source, the case that matters most, even $H_S$ orders the pair wrongly 
 **What does help.** Contact the claimed sources. If only one is real, checking any two exposes an invention, however many there are
 ([proof](../docs/measures.md#lem-8-what-checking-origins-in-person-proves)). This holds when a check never confirms an invention, so the contact must use a channel that the forger does not control. We did not test it with people.
 
-## 8. Limits
+## 8. Experiment 10: do origins ring earlier?
+
+**Design.** In experiment 2 volume had no chance. Here real confirmations are larger on average, so volume is a serious rival. We compare an alarm on $N$ with a logistic model on
+$U$, $H_S$ and $V$, both set for about 4% false alarms, in two separate domains: emails (60 minutes, 30% of origins lost) and news (72 hours, 60% lost).
+2,000 episodes per kind ([protocol](../docs/protocol-exp10.md)). The gate had four conditions. The last asks that the alarm stays under 10% false alarms when copies pass for origins more
+often than in the data used to set it: 10% of copies instead of 2% for emails, 15% instead of 5% for news.
+
+![Detection and false alarms of the two rules](../figures/exp10.png)
+
+| | Emails | News |
+|---|---:|---:|
+| Detected by volume | 35.1% | 29.1% |
+| Detected by origins | 96.5% | 75.0% |
+| Missed by origins, of 2,000 | 70 | 499 |
+| Detected by both, of 2,000 | 703 | 573 |
+| Lead of origins on these | 26.5 (25.6 to 27.4) minutes | 33.1 (32.0 to 34.3) hours |
+| False alarms of origins | 3.8% | 4.4% |
+| The same, with more disguised copies | 23.2% | 27.5% |
+
+**Result.** Origins ring earlier and more often at the same rate of false alarms, in both domains. But the alarm **fails the last condition** in both. When disguised copies become more common and nobody notices, false alarms
+rise to about one episode in four. Under the first three conditions alone the gate would have been passed. So we do not offer an alarm: the tools show the measures, set no limit, and leave the judgement to
+a person. Using the limits of emails on news also fails, for volume above all (28.4% false alarms), so each domain needs its own.
+
+A rumour with ten well placed invented witnesses rings in 43.4% of the cases, as experiment 4 predicts. The sizes and shares of the episodes are our choices: the experiment says what happens if records look like this, not how often they do.
+
+## 9. Limits
 
 - **Nobody has tested this with people.** We do not know whether seeing $U$ changes a decision. K0 Shield is a laboratory and a set of tools, not a proven defence.
 - All data are synthetic. Real chains must be reconstructed, and that is the hard part. Our checkers always see true origins, the best case.
@@ -163,10 +188,11 @@ invented source, the case that matters most, even $H_S$ orders the pair wrongly 
 - In experiment 2 the episodes were built so that volume fails. Real echoes and campaigns may differ in volume or time, which would help volume.
 - Freezing the protocols was internal, not an external registration. All reviews are self-reviews. We claim no new theorem.
 
-## 9. Reproduction
+## 10. Reproduction
 
 `make exp1` to `make exp4` repeat the experiments and compare the files. A second implementation, which shares only the network generator and the recipe of the starting positions, checked all 6,600 networks for the algebra, 40 networks
-(61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiments 2 and 4 have no second implementation of their simulations. Their measures agree with a second version in JavaScript on 60 episodes. The numbers in this text are compared with the
+(61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiments 2, 4 and 10 have a second implementation that shares only the recipe of the random draws. It gives the same numbers, apart from the bootstrap intervals, which it leaves out, and
+the logistic model of experiment 2, whose alarm rates agree within 0.8 points because the first program stopped its solver early. The numbers in this text are compared with the
 saved results by `tests/test_paper.py`.
 
 ## References

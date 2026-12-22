@@ -97,7 +97,33 @@ def checkers():
     save(figure, "exp3.png")
 
 
+def early():
+    rows = {(r["domain"], r["quality"], r["score"]): r for r in table("exp10-main/early.csv")}
+    figure, (left, right) = plt.subplots(1, 2, figsize=(9.2, 3.5), layout="constrained")
+    ours, places = "U, H_S, V", (("cyber", "Emails"), ("information", "News"))
+    for axis, title, bars in (
+            (left, "Real confirmations detected", (("N", "same", VIOLET, "Volume"),
+                                                   (ours, "same", TEAL, "Origins"))),
+            (right, "False alarms of the origin rule (5% allowed)", ((ours, "same", TEAL, "Records as in the tuning"),
+                                                        (ours, "worse", WARM, "More disguised copies")))):
+        key = "detected" if axis is left else "false_alarms"
+        for j, (score, quality, colour, name) in enumerate(bars):
+            values = [100 * float(rows[d, quality, score][key]) for d, _ in places]
+            spots = [i + (j - 0.5) * 0.36 for i in range(2)]
+            axis.bar(spots, values, width=0.33, color=colour, label=name)
+            for x, v in zip(spots, values):
+                axis.text(x, v + (1.5 if axis is left else 0.6), f"{v:.1f}", ha="center")
+        axis.set_xticks(range(2), [n for _, n in places])
+        axis.set(title=title, ylim=(0, 119 if axis is left else 40))
+        axis.grid(axis="x", visible=False)
+        axis.legend(frameon=False, loc="upper right" if axis is left else "upper left",
+                    ncols=2 if axis is left else 1)
+    left.set_ylabel("Episodes (%)")
+    save(figure, "exp10.png")
+
+
 if __name__ == "__main__":
     prediction()
     provenance()
     checkers()
+    early()

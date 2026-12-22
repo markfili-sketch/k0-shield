@@ -8,6 +8,8 @@ Python 3.12 or later. The measures need no other library.
 python -m pip install .
 k0-shield measure examples/emails.json
 k0-shield prompt examples/news.json --text message.txt
+k0-shield ingest messages.json > events.json
+k0-shield context network.json
 ```
 
 The first window of the example has 100 reports and 1 origin. The second has 10 reports and 10 origins.
@@ -21,7 +23,8 @@ The first window of the example has 100 reports and 1 origin. The second has 10 
 | $V$ | How fast do origins and groups change? |
 | $C$ | How sure are the links? |
 
-Definitions and file format: [docs/measures.md](measures.md). A value that cannot be computed is `missing`, never zero.
+Every window ends with the first thing to do: contact two of the declared origins through a channel that does not come from the messages. The prompt repeats it.
+The four commands are four separate stages, see [contracts](contracts.md). Definitions: [measures](measures.md). A value that cannot be computed is `missing`, never zero.
 
 ## Repeat the work
 
@@ -31,7 +34,7 @@ Definitions and file format: [docs/measures.md](measures.md). A value that canno
 | `make test` | Runs the tests (Node is needed for the demo tests) |
 | `make exp1` to `make exp4` | Repeats an experiment and compares the files: about 10, 4, 1 and 1 minutes on 4 cores |
 | `make check` | Compares saved results with the second implementations |
-| `make demo`, `make browser` | Builds the demo, tries it in a real browser (needs Playwright) |
+| `make demo`, `make browser` | Builds the demo and the test for people, tries them in a real browser (needs Playwright; `BROWSER=firefox` or `webkit`) |
 | `make figures`, `make paper`, `make logo` | Rebuilds figures, PDF and logo |
 
 ## Layout
@@ -41,7 +44,8 @@ Definitions and file format: [docs/measures.md](measures.md). A value that canno
 | `src/k0shield/` | Measures, networks, spreading, $K_0$, command line |
 | `demo/` | The page and its source |
 | `experiments/`, `results/`, `figures/` | Four experiments with pilots and main runs |
-| `replication/` | Second implementations of spreading and algebra |
+| `replication/` | Second implementations of every experiment |
+| `usertest/` | Ten-minute test for people, ready and [not run](protocol-usertest.md) |
 | `docs/` | [Model](model.md), [K-theory](ktheory.md), [measures](measures.md), protocols [1](protocol-exp1.md), [2](protocol-exp2.md), [3](protocol-exp3.md), [4](protocol-exp4.md), [decisions and state](state.md) |
 | `paper/`, `literature/` | Draft paper and sources |
 
