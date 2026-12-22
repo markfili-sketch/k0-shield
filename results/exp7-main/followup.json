@@ -1,0 +1,115 @@
+{
+ "status": "exploratory, written after the main results",
+ "checkers until at most 5% of echoes reach half of those who do not check": {
+  "0.1 lattice same random": 40,
+  "0.1 lattice mild random": 50,
+  "0.1 lattice strong random": 60,
+  "0.1 lattice same most ties first": 40,
+  "0.1 lattice mild most ties first": 50,
+  "0.1 lattice strong most ties first": 60,
+  "0.1 random same random": 40,
+  "0.1 random mild random": 50,
+  "0.1 random strong random": 60,
+  "0.1 random same most ties first": 40,
+  "0.1 random mild most ties first": 50,
+  "0.1 random strong most ties first": 60,
+  "0.1 uneven same random": 60,
+  "0.1 uneven mild random": 70,
+  "0.1 uneven strong random": 70,
+  "0.1 uneven same most ties first": 20,
+  "0.1 uneven mild most ties first": 20,
+  "0.1 uneven strong most ties first": 30,
+  "0.2 lattice same random": 50,
+  "0.2 lattice mild random": 60,
+  "0.2 lattice strong random": 60,
+  "0.2 lattice same most ties first": 50,
+  "0.2 lattice mild most ties first": 60,
+  "0.2 lattice strong most ties first": 60,
+  "0.2 random same random": 60,
+  "0.2 random mild random": 60,
+  "0.2 random strong random": 70,
+  "0.2 random same most ties first": 60,
+  "0.2 random mild most ties first": 60,
+  "0.2 random strong most ties first": 70,
+  "0.2 uneven same random": 70,
+  "0.2 uneven mild random": 70,
+  "0.2 uneven strong random": 80,
+  "0.2 uneven same most ties first": 20,
+  "0.2 uneven mild most ties first": 30,
+  "0.2 uneven strong most ties first": 30,
+  "0.5 lattice same random": 60,
+  "0.5 lattice mild random": 60,
+  "0.5 lattice strong random": 70,
+  "0.5 lattice same most ties first": 60,
+  "0.5 lattice mild most ties first": 60,
+  "0.5 lattice strong most ties first": 70,
+  "0.5 random same random": 50,
+  "0.5 random mild random": 60,
+  "0.5 random strong random": 70,
+  "0.5 random same most ties first": 50,
+  "0.5 random mild most ties first": 60,
+  "0.5 random strong most ties first": 70,
+  "0.5 uneven same random": 80,
+  "0.5 uneven mild random": 80,
+  "0.5 uneven strong random": 80,
+  "0.5 uneven same most ties first": 30,
+  "0.5 uneven mild most ties first": 30,
+  "0.5 uneven strong most ties first": 30
+ },
+ "mean reached at 20% cross, half check, random order": {
+  "lattice same": {
+   "mean": 3.4208,
+   "low": 2.83144,
+   "high": 4.05553,
+   "level": 0.95
+  },
+  "lattice mild": {
+   "mean": 13.84439,
+   "low": 12.63918,
+   "high": 15.08807,
+   "level": 0.95
+  },
+  "lattice strong": {
+   "mean": 36.24781,
+   "low": 34.60077,
+   "high": 37.91059,
+   "level": 0.95
+  },
+  "random same": {
+   "mean": 10.13847,
+   "low": 8.71663,
+   "high": 11.61395,
+   "level": 0.95
+  },
+  "random mild": {
+   "mean": 28.30452,
+   "low": 26.13219,
+   "high": 30.47412,
+   "level": 0.95
+  },
+  "random strong": {
+   "mean": 57.3848,
+   "low": 55.21845,
+   "high": 59.52075,
+   "level": 0.95
+  },
+  "uneven same": {
+   "mean": 44.44264,
+   "low": 42.22206,
+   "high": 46.64127,
+   "level": 0.95
+  },
+  "uneven mild": {
+   "mean": 55.63871,
+   "low": 53.67044,
+   "high": 57.52579,
+   "level": 0.95
+  },
+  "uneven strong": {
+   "mean": 65.62398,
+   "low": 64.23021,
+   "high": 67.00531,
+   "level": 0.95
+  }
+ }
+}

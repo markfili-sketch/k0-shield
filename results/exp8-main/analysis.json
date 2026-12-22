@@ -1,0 +1,390 @@
+{
+ "seed": 1600000,
+ "sets": 1000,
+ "primary": {
+  "H1 start 2, go on 2: once - for good": {
+   "mean": 21.623,
+   "low": 21.29799,
+   "high": 21.939,
+   "level": 0.9875
+  },
+  "H2 start 3, go on 3: once - for good": {
+   "mean": 29.16,
+   "low": 28.841,
+   "high": 29.48101,
+   "level": 0.9875
+  },
+  "H3 start 2, for good: go on 1 - go on 2": {
+   "mean": 17.895,
+   "low": 17.49,
+   "high": 18.29751,
+   "level": 0.9875
+  },
+  "H4 once: start 2, go on 2 - start 3, go on 3": {
+   "mean": 11.936,
+   "low": 11.75,
+   "high": 12.13,
+   "level": 0.9875
+  }
+ },
+ "share 0.1, start 2, go on 1": {
+  "once": {
+   "mean": 98.426,
+   "low": 98.344,
+   "high": 98.508,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 94.924,
+   "low": 94.684,
+   "high": 95.154,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 6.25,
+   "low": 6.115,
+   "high": 6.385,
+   "level": 0.95
+  },
+  "lit by one group": 92.0,
+  "still lit when the source stops": 92.0,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 4
+ },
+ "share 0.1, start 2, go on 2": {
+  "once": {
+   "mean": 98.368,
+   "low": 98.288,
+   "high": 98.45,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 77.51,
+   "low": 77.272,
+   "high": 77.754,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 6.25,
+   "low": 6.115,
+   "high": 6.385,
+   "level": 0.95
+  },
+  "lit by one group": 92.0,
+  "still lit when the source stops": 92.0,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 6
+ },
+ "share 0.1, start 3, go on 1": {
+  "once": {
+   "mean": 93.558,
+   "low": 93.436,
+   "high": 93.67805,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 94.924,
+   "low": 94.68795,
+   "high": 95.16,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 14.86,
+   "low": 14.635,
+   "high": 15.08,
+   "level": 0.95
+  },
+  "lit by one group": 0.8,
+  "still lit when the source stops": 0.8,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 0
+ },
+ "share 0.1, start 3, go on 2": {
+  "once": {
+   "mean": 90.15,
+   "low": 90.006,
+   "high": 90.294,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 77.51,
+   "low": 77.266,
+   "high": 77.764,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 14.86,
+   "low": 14.635,
+   "high": 15.085,
+   "level": 0.95
+  },
+  "lit by one group": 0.8,
+  "still lit when the source stops": 0.8,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 10
+ },
+ "share 0.1, start 3, go on 3": {
+  "once": {
+   "mean": 87.87,
+   "low": 87.71,
+   "high": 88.024,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 58.54,
+   "low": 58.305,
+   "high": 58.77512,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 14.86,
+   "low": 14.635,
+   "high": 15.08,
+   "level": 0.95
+  },
+  "lit by one group": 0.8,
+  "still lit when the source stops": 0.8,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 956
+ },
+ "share 0.2, start 2, go on 1": {
+  "once": {
+   "mean": 98.6,
+   "low": 98.528,
+   "high": 98.672,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 94.748,
+   "low": 94.512,
+   "high": 94.986,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 5.765,
+   "low": 5.655,
+   "high": 5.88,
+   "level": 0.95
+  },
+  "lit by one group": 99.5,
+  "still lit when the source stops": 99.5,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 17
+ },
+ "share 0.2, start 2, go on 2": {
+  "once": {
+   "mean": 98.476,
+   "low": 98.4,
+   "high": 98.552,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 76.853,
+   "low": 76.618,
+   "high": 77.10202,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 5.765,
+   "low": 5.655,
+   "high": 5.88,
+   "level": 0.95
+  },
+  "lit by one group": 99.5,
+  "still lit when the source stops": 99.5,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 32
+ },
+ "share 0.2, start 3, go on 1": {
+  "once": {
+   "mean": 93.204,
+   "low": 93.086,
+   "high": 93.324,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 94.748,
+   "low": 94.508,
+   "high": 94.988,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 14.615,
+   "low": 14.39,
+   "high": 14.835,
+   "level": 0.95
+  },
+  "lit by one group": 17.7,
+  "still lit when the source stops": 17.7,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 0
+ },
+ "share 0.2, start 3, go on 2": {
+  "once": {
+   "mean": 89.726,
+   "low": 89.58,
+   "high": 89.868,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 76.853,
+   "low": 76.619,
+   "high": 77.102,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 14.615,
+   "low": 14.395,
+   "high": 14.835,
+   "level": 0.95
+  },
+  "lit by one group": 17.7,
+  "still lit when the source stops": 17.7,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 46
+ },
+ "share 0.2, start 3, go on 3": {
+  "once": {
+   "mean": 86.54,
+   "low": 86.396,
+   "high": 86.684,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 57.38,
+   "low": 57.175,
+   "high": 57.59,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 14.615,
+   "low": 14.395,
+   "high": 14.84,
+   "level": 0.95
+  },
+  "lit by one group": 17.7,
+  "still lit when the source stops": 17.7,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 1131
+ },
+ "share 0.5, start 2, go on 1": {
+  "once": {
+   "mean": 98.302,
+   "low": 98.238,
+   "high": 98.364,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 94.786,
+   "low": 94.542,
+   "high": 95.036,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 5.635,
+   "low": 5.535,
+   "high": 5.74,
+   "level": 0.95
+  },
+  "lit by one group": 94.0,
+  "still lit when the source stops": 94.0,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 127
+ },
+ "share 0.5, start 2, go on 2": {
+  "once": {
+   "mean": 97.566,
+   "low": 97.496,
+   "high": 97.636,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 77.073,
+   "low": 76.86698,
+   "high": 77.28202,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 5.635,
+   "low": 5.535,
+   "high": 5.74,
+   "level": 0.95
+  },
+  "lit by one group": 94.0,
+  "still lit when the source stops": 94.0,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 416
+ },
+ "share 0.5, start 3, go on 1": {
+  "once": {
+   "mean": 90.046,
+   "low": 89.966,
+   "high": 90.126,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 94.786,
+   "low": 94.544,
+   "high": 95.026,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 19.085,
+   "low": 18.92,
+   "high": 19.255,
+   "level": 0.95
+  },
+  "lit by one group": 0.1,
+  "still lit when the source stops": 0.1,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 0
+ },
+ "share 0.5, start 3, go on 2": {
+  "once": {
+   "mean": 86.98,
+   "low": 86.896,
+   "high": 87.062,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 77.073,
+   "low": 76.865,
+   "high": 77.272,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 19.085,
+   "low": 18.915,
+   "high": 19.25,
+   "level": 0.95
+  },
+  "lit by one group": 0.1,
+  "still lit when the source stops": 0.1,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 106
+ },
+ "share 0.5, start 3, go on 3": {
+  "once": {
+   "mean": 82.824,
+   "low": 82.74,
+   "high": 82.908,
+   "level": 0.95
+  },
+  "for good": {
+   "mean": 57.475,
+   "low": 57.295,
+   "high": 57.66,
+   "level": 0.95
+  },
+  "held to light": {
+   "mean": 19.085,
+   "low": 18.915,
+   "high": 19.255,
+   "level": 0.95
+  },
+  "lit by one group": 0.1,
+  "still lit when the source stops": 0.1,
+  "still lit when nobody is held": 100.0,
+  "runs that alternate": 1107
+ }
+}

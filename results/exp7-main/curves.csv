@@ -1,0 +1,1189 @@
+cross_share,network,thresholds,order,origins,checkers,cascades,outside
+0.1,lattice,same,random,1,0,92.5,92.672
+0.1,lattice,same,random,1,10,82.2,74.333333
+0.1,lattice,same,random,1,20,58.2,47.219333
+0.1,lattice,same,random,1,30,17.6,15.831333
+0.1,lattice,same,random,1,40,0.2,2.3806667
+0.1,lattice,same,random,1,50,0,0.39333333
+0.1,lattice,same,random,1,60,0,0.095333333
+0.1,lattice,same,random,1,70,0,0.024666667
+0.1,lattice,same,random,1,80,0,0.008
+0.1,lattice,same,random,1,90,0,0.004
+0.1,lattice,same,random,1,100,0,0
+0.1,lattice,same,random,5,0,92.5,92.672
+0.1,lattice,same,random,5,10,92.5,92.672
+0.1,lattice,same,random,5,20,92.5,92.672
+0.1,lattice,same,random,5,30,92.5,92.672
+0.1,lattice,same,random,5,40,92.5,92.672
+0.1,lattice,same,random,5,50,92.5,92.672
+0.1,lattice,same,random,5,60,92.5,92.672
+0.1,lattice,same,random,5,70,92.5,92.672
+0.1,lattice,same,random,5,80,92.5,92.672
+0.1,lattice,same,random,5,90,92.5,92.672
+0.1,lattice,same,random,5,100,92.5,92.672
+0.1,lattice,same,most ties first,1,0,92.5,92.672
+0.1,lattice,same,most ties first,1,10,82.2,74.333333
+0.1,lattice,same,most ties first,1,20,58.2,47.219333
+0.1,lattice,same,most ties first,1,30,17.6,15.831333
+0.1,lattice,same,most ties first,1,40,0.2,2.3806667
+0.1,lattice,same,most ties first,1,50,0,0.39333333
+0.1,lattice,same,most ties first,1,60,0,0.095333333
+0.1,lattice,same,most ties first,1,70,0,0.024666667
+0.1,lattice,same,most ties first,1,80,0,0.008
+0.1,lattice,same,most ties first,1,90,0,0.004
+0.1,lattice,same,most ties first,1,100,0,0
+0.1,lattice,same,most ties first,5,0,92.5,92.672
+0.1,lattice,same,most ties first,5,10,92.5,92.672
+0.1,lattice,same,most ties first,5,20,92.5,92.672
+0.1,lattice,same,most ties first,5,30,92.5,92.672
+0.1,lattice,same,most ties first,5,40,92.5,92.672
+0.1,lattice,same,most ties first,5,50,92.5,92.672
+0.1,lattice,same,most ties first,5,60,92.5,92.672
+0.1,lattice,same,most ties first,5,70,92.5,92.672
+0.1,lattice,same,most ties first,5,80,92.5,92.672
+0.1,lattice,same,most ties first,5,90,92.5,92.672
+0.1,lattice,same,most ties first,5,100,92.5,92.672
+0.1,lattice,mild,random,1,0,99.6,99.604
+0.1,lattice,mild,random,1,10,98.9,89.014
+0.1,lattice,mild,random,1,20,91.8,73.116
+0.1,lattice,mild,random,1,30,55.2,41.877333
+0.1,lattice,mild,random,1,40,2.2,10.575333
+0.1,lattice,mild,random,1,50,0,2.66
+0.1,lattice,mild,random,1,60,0,0.772
+0.1,lattice,mild,random,1,70,0,0.252
+0.1,lattice,mild,random,1,80,0,0.10466667
+0.1,lattice,mild,random,1,90,0,0.039333333
+0.1,lattice,mild,random,1,100,0,0
+0.1,lattice,mild,random,5,0,99.6,99.604
+0.1,lattice,mild,random,5,10,99.4,99.424667
+0.1,lattice,mild,random,5,20,99.5,99.530667
+0.1,lattice,mild,random,5,30,99.3,99.338667
+0.1,lattice,mild,random,5,40,99.3,99.339333
+0.1,lattice,mild,random,5,50,99.3,99.339333
+0.1,lattice,mild,random,5,60,99.2,99.239333
+0.1,lattice,mild,random,5,70,99.1,99.139333
+0.1,lattice,mild,random,5,80,99.2,99.238
+0.1,lattice,mild,random,5,90,99.2,99.238
+0.1,lattice,mild,random,5,100,99.3,99.304
+0.1,lattice,mild,most ties first,1,0,99.6,99.604
+0.1,lattice,mild,most ties first,1,10,98.9,89.014
+0.1,lattice,mild,most ties first,1,20,91.8,73.116
+0.1,lattice,mild,most ties first,1,30,55.2,41.877333
+0.1,lattice,mild,most ties first,1,40,2.2,10.575333
+0.1,lattice,mild,most ties first,1,50,0,2.66
+0.1,lattice,mild,most ties first,1,60,0,0.772
+0.1,lattice,mild,most ties first,1,70,0,0.252
+0.1,lattice,mild,most ties first,1,80,0,0.10466667
+0.1,lattice,mild,most ties first,1,90,0,0.039333333
+0.1,lattice,mild,most ties first,1,100,0,0
+0.1,lattice,mild,most ties first,5,0,99.6,99.604
+0.1,lattice,mild,most ties first,5,10,99.4,99.424667
+0.1,lattice,mild,most ties first,5,20,99.5,99.530667
+0.1,lattice,mild,most ties first,5,30,99.3,99.338667
+0.1,lattice,mild,most ties first,5,40,99.3,99.339333
+0.1,lattice,mild,most ties first,5,50,99.3,99.339333
+0.1,lattice,mild,most ties first,5,60,99.2,99.239333
+0.1,lattice,mild,most ties first,5,70,99.1,99.139333
+0.1,lattice,mild,most ties first,5,80,99.2,99.238
+0.1,lattice,mild,most ties first,5,90,99.2,99.238
+0.1,lattice,mild,most ties first,5,100,99.3,99.304
+0.1,lattice,strong,random,1,0,100,100
+0.1,lattice,strong,random,1,10,100,89.952
+0.1,lattice,strong,random,1,20,99.5,78.920667
+0.1,lattice,strong,random,1,30,87.8,60.483333
+0.1,lattice,strong,random,1,40,10.8,27.331333
+0.1,lattice,strong,random,1,50,0,8.074
+0.1,lattice,strong,random,1,60,0,2.6246667
+0.1,lattice,strong,random,1,70,0,0.92466667
+0.1,lattice,strong,random,1,80,0,0.342
+0.1,lattice,strong,random,1,90,0,0.118
+0.1,lattice,strong,random,1,100,0,0
+0.1,lattice,strong,random,5,0,100,100
+0.1,lattice,strong,random,5,10,100,99.964667
+0.1,lattice,strong,random,5,20,100,99.971333
+0.1,lattice,strong,random,5,30,100,99.992667
+0.1,lattice,strong,random,5,40,100,99.996667
+0.1,lattice,strong,random,5,50,100,100
+0.1,lattice,strong,random,5,60,100,100
+0.1,lattice,strong,random,5,70,99.8,99.8
+0.1,lattice,strong,random,5,80,99.8,99.8
+0.1,lattice,strong,random,5,90,99.7,99.7
+0.1,lattice,strong,random,5,100,99.5,99.5
+0.1,lattice,strong,most ties first,1,0,100,100
+0.1,lattice,strong,most ties first,1,10,100,89.952
+0.1,lattice,strong,most ties first,1,20,99.5,78.920667
+0.1,lattice,strong,most ties first,1,30,87.8,60.483333
+0.1,lattice,strong,most ties first,1,40,10.8,27.331333
+0.1,lattice,strong,most ties first,1,50,0,8.074
+0.1,lattice,strong,most ties first,1,60,0,2.6246667
+0.1,lattice,strong,most ties first,1,70,0,0.92466667
+0.1,lattice,strong,most ties first,1,80,0,0.342
+0.1,lattice,strong,most ties first,1,90,0,0.118
+0.1,lattice,strong,most ties first,1,100,0,0
+0.1,lattice,strong,most ties first,5,0,100,100
+0.1,lattice,strong,most ties first,5,10,100,99.964667
+0.1,lattice,strong,most ties first,5,20,100,99.971333
+0.1,lattice,strong,most ties first,5,30,100,99.992667
+0.1,lattice,strong,most ties first,5,40,100,99.996667
+0.1,lattice,strong,most ties first,5,50,100,100
+0.1,lattice,strong,most ties first,5,60,100,100
+0.1,lattice,strong,most ties first,5,70,99.8,99.8
+0.1,lattice,strong,most ties first,5,80,99.8,99.8
+0.1,lattice,strong,most ties first,5,90,99.7,99.7
+0.1,lattice,strong,most ties first,5,100,99.5,99.5
+0.1,random,same,random,1,0,95.1,95.146667
+0.1,random,same,random,1,10,82.2,74.172667
+0.1,random,same,random,1,20,59.2,47.984
+0.1,random,same,random,1,30,24.9,20.29
+0.1,random,same,random,1,40,3.2,4.3513333
+0.1,random,same,random,1,50,0.1,0.74266667
+0.1,random,same,random,1,60,0,0.16
+0.1,random,same,random,1,70,0,0.033333333
+0.1,random,same,random,1,80,0,0.010666667
+0.1,random,same,random,1,90,0,0.0033333333
+0.1,random,same,random,1,100,0,0
+0.1,random,same,random,5,0,95.1,95.146667
+0.1,random,same,random,5,10,95.1,95.146667
+0.1,random,same,random,5,20,95.1,95.146667
+0.1,random,same,random,5,30,95.1,95.146667
+0.1,random,same,random,5,40,95.1,95.146667
+0.1,random,same,random,5,50,95.1,95.146667
+0.1,random,same,random,5,60,95.1,95.146667
+0.1,random,same,random,5,70,95.1,95.146667
+0.1,random,same,random,5,80,95.1,95.146667
+0.1,random,same,random,5,90,95.1,95.146667
+0.1,random,same,random,5,100,95.1,95.146667
+0.1,random,same,most ties first,1,0,95.1,95.146667
+0.1,random,same,most ties first,1,10,82.2,74.172667
+0.1,random,same,most ties first,1,20,59.2,47.984
+0.1,random,same,most ties first,1,30,24.9,20.29
+0.1,random,same,most ties first,1,40,3.2,4.3513333
+0.1,random,same,most ties first,1,50,0.1,0.74266667
+0.1,random,same,most ties first,1,60,0,0.16
+0.1,random,same,most ties first,1,70,0,0.033333333
+0.1,random,same,most ties first,1,80,0,0.010666667
+0.1,random,same,most ties first,1,90,0,0.0033333333
+0.1,random,same,most ties first,1,100,0,0
+0.1,random,same,most ties first,5,0,95.1,95.146667
+0.1,random,same,most ties first,5,10,95.1,95.146667
+0.1,random,same,most ties first,5,20,95.1,95.146667
+0.1,random,same,most ties first,5,30,95.1,95.146667
+0.1,random,same,most ties first,5,40,95.1,95.146667
+0.1,random,same,most ties first,5,50,95.1,95.146667
+0.1,random,same,most ties first,5,60,95.1,95.146667
+0.1,random,same,most ties first,5,70,95.1,95.146667
+0.1,random,same,most ties first,5,80,95.1,95.146667
+0.1,random,same,most ties first,5,90,95.1,95.146667
+0.1,random,same,most ties first,5,100,95.1,95.146667
+0.1,random,mild,random,1,0,99.7,99.703333
+0.1,random,mild,random,1,10,98.7,88.827333
+0.1,random,mild,random,1,20,92.5,74.007333
+0.1,random,mild,random,1,30,72.9,52.526
+0.1,random,mild,random,1,40,25.5,22.776667
+0.1,random,mild,random,1,50,0.1,4.5646667
+0.1,random,mild,random,1,60,0,0.96933333
+0.1,random,mild,random,1,70,0,0.26666667
+0.1,random,mild,random,1,80,0,0.106
+0.1,random,mild,random,1,90,0,0.044
+0.1,random,mild,random,1,100,0,0
+0.1,random,mild,random,5,0,99.7,99.703333
+0.1,random,mild,random,5,10,99.6,99.604
+0.1,random,mild,random,5,20,99.5,99.506
+0.1,random,mild,random,5,30,99.5,99.506
+0.1,random,mild,random,5,40,99.5,99.506
+0.1,random,mild,random,5,50,99.5,99.506
+0.1,random,mild,random,5,60,99.5,99.506
+0.1,random,mild,random,5,70,99.5,99.506
+0.1,random,mild,random,5,80,99.4,99.407333
+0.1,random,mild,random,5,90,99.5,99.506
+0.1,random,mild,random,5,100,99.5,99.506
+0.1,random,mild,most ties first,1,0,99.7,99.703333
+0.1,random,mild,most ties first,1,10,98.7,88.827333
+0.1,random,mild,most ties first,1,20,92.5,74.007333
+0.1,random,mild,most ties first,1,30,72.9,52.526
+0.1,random,mild,most ties first,1,40,25.5,22.776667
+0.1,random,mild,most ties first,1,50,0.1,4.5646667
+0.1,random,mild,most ties first,1,60,0,0.96933333
+0.1,random,mild,most ties first,1,70,0,0.26666667
+0.1,random,mild,most ties first,1,80,0,0.106
+0.1,random,mild,most ties first,1,90,0,0.044
+0.1,random,mild,most ties first,1,100,0,0
+0.1,random,mild,most ties first,5,0,99.7,99.703333
+0.1,random,mild,most ties first,5,10,99.6,99.604
+0.1,random,mild,most ties first,5,20,99.5,99.506
+0.1,random,mild,most ties first,5,30,99.5,99.506
+0.1,random,mild,most ties first,5,40,99.5,99.506
+0.1,random,mild,most ties first,5,50,99.5,99.506
+0.1,random,mild,most ties first,5,60,99.5,99.506
+0.1,random,mild,most ties first,5,70,99.5,99.506
+0.1,random,mild,most ties first,5,80,99.4,99.407333
+0.1,random,mild,most ties first,5,90,99.5,99.506
+0.1,random,mild,most ties first,5,100,99.5,99.506
+0.1,random,strong,random,1,0,100,100
+0.1,random,strong,random,1,10,100,89.976
+0.1,random,strong,random,1,20,99.8,79.816667
+0.1,random,strong,random,1,30,96.5,67.922
+0.1,random,strong,random,1,40,65.4,46.096667
+0.1,random,strong,random,1,50,1.2,15.894
+0.1,random,strong,random,1,60,0,3.3593333
+0.1,random,strong,random,1,70,0,0.94266667
+0.1,random,strong,random,1,80,0,0.304
+0.1,random,strong,random,1,90,0,0.094666667
+0.1,random,strong,random,1,100,0,0
+0.1,random,strong,random,5,0,100,100
+0.1,random,strong,random,5,10,100,100
+0.1,random,strong,random,5,20,100,100
+0.1,random,strong,random,5,30,100,100
+0.1,random,strong,random,5,40,100,100
+0.1,random,strong,random,5,50,100,100
+0.1,random,strong,random,5,60,100,100
+0.1,random,strong,random,5,70,100,100
+0.1,random,strong,random,5,80,99.9,99.9
+0.1,random,strong,random,5,90,99.9,99.9
+0.1,random,strong,random,5,100,99.8,99.8
+0.1,random,strong,most ties first,1,0,100,100
+0.1,random,strong,most ties first,1,10,100,89.976
+0.1,random,strong,most ties first,1,20,99.8,79.816667
+0.1,random,strong,most ties first,1,30,96.5,67.922
+0.1,random,strong,most ties first,1,40,65.4,46.096667
+0.1,random,strong,most ties first,1,50,1.2,15.894
+0.1,random,strong,most ties first,1,60,0,3.3593333
+0.1,random,strong,most ties first,1,70,0,0.94266667
+0.1,random,strong,most ties first,1,80,0,0.304
+0.1,random,strong,most ties first,1,90,0,0.094666667
+0.1,random,strong,most ties first,1,100,0,0
+0.1,random,strong,most ties first,5,0,100,100
+0.1,random,strong,most ties first,5,10,100,100
+0.1,random,strong,most ties first,5,20,100,100
+0.1,random,strong,most ties first,5,30,100,100
+0.1,random,strong,most ties first,5,40,100,100
+0.1,random,strong,most ties first,5,50,100,100
+0.1,random,strong,most ties first,5,60,100,100
+0.1,random,strong,most ties first,5,70,100,100
+0.1,random,strong,most ties first,5,80,99.9,99.9
+0.1,random,strong,most ties first,5,90,99.9,99.9
+0.1,random,strong,most ties first,5,100,99.8,99.8
+0.1,uneven,same,random,1,0,99,99.002
+0.1,uneven,same,random,1,10,97.5,86.461333
+0.1,uneven,same,random,1,20,91.2,70.4
+0.1,uneven,same,random,1,30,69.5,47.214
+0.1,uneven,same,random,1,40,25,22.025333
+0.1,uneven,same,random,1,50,0.1,6.954
+0.1,uneven,same,random,1,60,0,1.3686667
+0.1,uneven,same,random,1,70,0,0.26866667
+0.1,uneven,same,random,1,80,0,0.044
+0.1,uneven,same,random,1,90,0,0.0066666667
+0.1,uneven,same,random,1,100,0,0
+0.1,uneven,same,random,5,0,99,99.002
+0.1,uneven,same,random,5,10,99,99.002
+0.1,uneven,same,random,5,20,99,99.002
+0.1,uneven,same,random,5,30,99,99.002
+0.1,uneven,same,random,5,40,99,99.002
+0.1,uneven,same,random,5,50,99,99.002
+0.1,uneven,same,random,5,60,99,99.002
+0.1,uneven,same,random,5,70,99,99.002
+0.1,uneven,same,random,5,80,99,99.002
+0.1,uneven,same,random,5,90,99,99.002
+0.1,uneven,same,random,5,100,99,99.002
+0.1,uneven,same,most ties first,1,0,99,99.002
+0.1,uneven,same,most ties first,1,10,35.6,30.301333
+0.1,uneven,same,most ties first,1,20,0,0.69266667
+0.1,uneven,same,most ties first,1,30,0,0.041333333
+0.1,uneven,same,most ties first,1,40,0,0.012
+0.1,uneven,same,most ties first,1,50,0,0.006
+0.1,uneven,same,most ties first,1,60,0,0.004
+0.1,uneven,same,most ties first,1,70,0,0.0026666667
+0.1,uneven,same,most ties first,1,80,0,0.00066666667
+0.1,uneven,same,most ties first,1,90,0,0
+0.1,uneven,same,most ties first,1,100,0,0
+0.1,uneven,same,most ties first,5,0,99,99.002
+0.1,uneven,same,most ties first,5,10,99,99.002
+0.1,uneven,same,most ties first,5,20,99,99.002
+0.1,uneven,same,most ties first,5,30,99,99.002
+0.1,uneven,same,most ties first,5,40,99,99.002
+0.1,uneven,same,most ties first,5,50,99,99.002
+0.1,uneven,same,most ties first,5,60,99,99.002
+0.1,uneven,same,most ties first,5,70,99,99.002
+0.1,uneven,same,most ties first,5,80,99,99.002
+0.1,uneven,same,most ties first,5,90,99,99.002
+0.1,uneven,same,most ties first,5,100,99,99.002
+0.1,uneven,mild,random,1,0,100,99.427333
+0.1,uneven,mild,random,1,10,99.6,87.663333
+0.1,uneven,mild,random,1,20,98,74.831333
+0.1,uneven,mild,random,1,30,86.7,57.344667
+0.1,uneven,mild,random,1,40,38.7,34.070667
+0.1,uneven,mild,random,1,50,0,13.800667
+0.1,uneven,mild,random,1,60,0,3.846
+0.1,uneven,mild,random,1,70,0,0.96
+0.1,uneven,mild,random,1,80,0,0.244
+0.1,uneven,mild,random,1,90,0,0.046666667
+0.1,uneven,mild,random,1,100,0,0
+0.1,uneven,mild,random,5,0,100,99.427333
+0.1,uneven,mild,random,5,10,100,99.427333
+0.1,uneven,mild,random,5,20,100,99.426667
+0.1,uneven,mild,random,5,30,100,99.426667
+0.1,uneven,mild,random,5,40,100,99.426667
+0.1,uneven,mild,random,5,50,100,99.426667
+0.1,uneven,mild,random,5,60,100,99.427333
+0.1,uneven,mild,random,5,70,100,99.427333
+0.1,uneven,mild,random,5,80,100,99.427333
+0.1,uneven,mild,random,5,90,100,99.427333
+0.1,uneven,mild,random,5,100,99.9,99.328
+0.1,uneven,mild,most ties first,1,0,100,99.427333
+0.1,uneven,mild,most ties first,1,10,72.2,58.665333
+0.1,uneven,mild,most ties first,1,20,0.4,4.0313333
+0.1,uneven,mild,most ties first,1,30,0,0.444
+0.1,uneven,mild,most ties first,1,40,0,0.172
+0.1,uneven,mild,most ties first,1,50,0,0.10266667
+0.1,uneven,mild,most ties first,1,60,0,0.065333333
+0.1,uneven,mild,most ties first,1,70,0,0.043333333
+0.1,uneven,mild,most ties first,1,80,0,0.025333333
+0.1,uneven,mild,most ties first,1,90,0,0.0093333333
+0.1,uneven,mild,most ties first,1,100,0,0
+0.1,uneven,mild,most ties first,5,0,100,99.427333
+0.1,uneven,mild,most ties first,5,10,100,99.427333
+0.1,uneven,mild,most ties first,5,20,100,99.427333
+0.1,uneven,mild,most ties first,5,30,100,99.427333
+0.1,uneven,mild,most ties first,5,40,99.9,99.328
+0.1,uneven,mild,most ties first,5,50,99.9,99.328
+0.1,uneven,mild,most ties first,5,60,99.9,99.328
+0.1,uneven,mild,most ties first,5,70,99.9,99.328
+0.1,uneven,mild,most ties first,5,80,99.9,99.328
+0.1,uneven,mild,most ties first,5,90,99.9,99.328
+0.1,uneven,mild,most ties first,5,100,99.9,99.328
+0.1,uneven,strong,random,1,0,100,98.589333
+0.1,uneven,strong,random,1,10,100,87.051333
+0.1,uneven,strong,random,1,20,100,75.345333
+0.1,uneven,strong,random,1,30,98.1,62.284
+0.1,uneven,strong,random,1,40,48.9,44.528
+0.1,uneven,strong,random,1,50,0,23.095333
+0.1,uneven,strong,random,1,60,0,7.9313333
+0.1,uneven,strong,random,1,70,0,2.2006667
+0.1,uneven,strong,random,1,80,0,0.584
+0.1,uneven,strong,random,1,90,0,0.12533333
+0.1,uneven,strong,random,1,100,0,0
+0.1,uneven,strong,random,5,0,100,98.589333
+0.1,uneven,strong,random,5,10,100,98.582
+0.1,uneven,strong,random,5,20,100,98.577333
+0.1,uneven,strong,random,5,30,100,98.582667
+0.1,uneven,strong,random,5,40,100,98.583333
+0.1,uneven,strong,random,5,50,100,98.585333
+0.1,uneven,strong,random,5,60,99.9,98.490667
+0.1,uneven,strong,random,5,70,99.9,98.491333
+0.1,uneven,strong,random,5,80,99.9,98.492
+0.1,uneven,strong,random,5,90,99.9,98.492
+0.1,uneven,strong,random,5,100,99.8,98.393333
+0.1,uneven,strong,most ties first,1,0,100,98.589333
+0.1,uneven,strong,most ties first,1,10,96.4,76.718667
+0.1,uneven,strong,most ties first,1,20,5.8,14.922667
+0.1,uneven,strong,most ties first,1,30,0,1.7593333
+0.1,uneven,strong,most ties first,1,40,0,0.58133333
+0.1,uneven,strong,most ties first,1,50,0,0.3
+0.1,uneven,strong,most ties first,1,60,0,0.16333333
+0.1,uneven,strong,most ties first,1,70,0,0.098
+0.1,uneven,strong,most ties first,1,80,0,0.048666667
+0.1,uneven,strong,most ties first,1,90,0,0.018
+0.1,uneven,strong,most ties first,1,100,0,0
+0.1,uneven,strong,most ties first,5,0,100,98.589333
+0.1,uneven,strong,most ties first,5,10,100,98.589333
+0.1,uneven,strong,most ties first,5,20,100,98.589333
+0.1,uneven,strong,most ties first,5,30,99.9,98.492
+0.1,uneven,strong,most ties first,5,40,99.8,98.393333
+0.1,uneven,strong,most ties first,5,50,99.8,98.393333
+0.1,uneven,strong,most ties first,5,60,99.8,98.393333
+0.1,uneven,strong,most ties first,5,70,99.8,98.393333
+0.1,uneven,strong,most ties first,5,80,99.8,98.393333
+0.1,uneven,strong,most ties first,5,90,99.8,98.393333
+0.1,uneven,strong,most ties first,5,100,99.8,98.393333
+0.2,lattice,same,random,1,0,99.8,99.8
+0.2,lattice,same,random,1,10,99.4,89.432
+0.2,lattice,same,random,1,20,94.2,75.322667
+0.2,lattice,same,random,1,30,69.1,48.110667
+0.2,lattice,same,random,1,40,16.5,13.852
+0.2,lattice,same,random,1,50,0,1.6753333
+0.2,lattice,same,random,1,60,0,0.302
+0.2,lattice,same,random,1,70,0,0.11133333
+0.2,lattice,same,random,1,80,0,0.043333333
+0.2,lattice,same,random,1,90,0,0.014
+0.2,lattice,same,random,1,100,0,0
+0.2,lattice,same,random,5,0,99.8,99.8
+0.2,lattice,same,random,5,10,99.8,99.8
+0.2,lattice,same,random,5,20,99.8,99.8
+0.2,lattice,same,random,5,30,99.8,99.8
+0.2,lattice,same,random,5,40,99.8,99.8
+0.2,lattice,same,random,5,50,99.8,99.8
+0.2,lattice,same,random,5,60,99.8,99.8
+0.2,lattice,same,random,5,70,99.8,99.8
+0.2,lattice,same,random,5,80,99.8,99.8
+0.2,lattice,same,random,5,90,99.8,99.8
+0.2,lattice,same,random,5,100,99.8,99.8
+0.2,lattice,same,most ties first,1,0,99.8,99.8
+0.2,lattice,same,most ties first,1,10,99.4,89.432
+0.2,lattice,same,most ties first,1,20,94.2,75.322667
+0.2,lattice,same,most ties first,1,30,69.1,48.110667
+0.2,lattice,same,most ties first,1,40,16.5,13.852
+0.2,lattice,same,most ties first,1,50,0,1.6753333
+0.2,lattice,same,most ties first,1,60,0,0.302
+0.2,lattice,same,most ties first,1,70,0,0.11133333
+0.2,lattice,same,most ties first,1,80,0,0.043333333
+0.2,lattice,same,most ties first,1,90,0,0.014
+0.2,lattice,same,most ties first,1,100,0,0
+0.2,lattice,same,most ties first,5,0,99.8,99.8
+0.2,lattice,same,most ties first,5,10,99.8,99.8
+0.2,lattice,same,most ties first,5,20,99.8,99.8
+0.2,lattice,same,most ties first,5,30,99.8,99.8
+0.2,lattice,same,most ties first,5,40,99.8,99.8
+0.2,lattice,same,most ties first,5,50,99.8,99.8
+0.2,lattice,same,most ties first,5,60,99.8,99.8
+0.2,lattice,same,most ties first,5,70,99.8,99.8
+0.2,lattice,same,most ties first,5,80,99.8,99.8
+0.2,lattice,same,most ties first,5,90,99.8,99.8
+0.2,lattice,same,most ties first,5,100,99.8,99.8
+0.2,lattice,mild,random,1,0,100,100
+0.2,lattice,mild,random,1,10,100,89.976667
+0.2,lattice,mild,random,1,20,99.2,79.324
+0.2,lattice,mild,random,1,30,92.5,64.109333
+0.2,lattice,mild,random,1,40,42.9,32.862
+0.2,lattice,mild,random,1,50,0,6.8793333
+0.2,lattice,mild,random,1,60,0,1.5886667
+0.2,lattice,mild,random,1,70,0,0.55866667
+0.2,lattice,mild,random,1,80,0,0.21466667
+0.2,lattice,mild,random,1,90,0,0.086
+0.2,lattice,mild,random,1,100,0,0
+0.2,lattice,mild,random,5,0,100,100
+0.2,lattice,mild,random,5,10,100,99.998
+0.2,lattice,mild,random,5,20,100,99.999333
+0.2,lattice,mild,random,5,30,99.9,99.899333
+0.2,lattice,mild,random,5,40,99.9,99.9
+0.2,lattice,mild,random,5,50,99.9,99.9
+0.2,lattice,mild,random,5,60,99.8,99.8
+0.2,lattice,mild,random,5,70,99.7,99.7
+0.2,lattice,mild,random,5,80,99.7,99.7
+0.2,lattice,mild,random,5,90,99.7,99.7
+0.2,lattice,mild,random,5,100,99.7,99.7
+0.2,lattice,mild,most ties first,1,0,100,100
+0.2,lattice,mild,most ties first,1,10,100,89.976667
+0.2,lattice,mild,most ties first,1,20,99.2,79.324
+0.2,lattice,mild,most ties first,1,30,92.5,64.109333
+0.2,lattice,mild,most ties first,1,40,42.9,32.862
+0.2,lattice,mild,most ties first,1,50,0,6.8793333
+0.2,lattice,mild,most ties first,1,60,0,1.5886667
+0.2,lattice,mild,most ties first,1,70,0,0.55866667
+0.2,lattice,mild,most ties first,1,80,0,0.21466667
+0.2,lattice,mild,most ties first,1,90,0,0.086
+0.2,lattice,mild,most ties first,1,100,0,0
+0.2,lattice,mild,most ties first,5,0,100,100
+0.2,lattice,mild,most ties first,5,10,100,99.998
+0.2,lattice,mild,most ties first,5,20,100,99.999333
+0.2,lattice,mild,most ties first,5,30,99.9,99.899333
+0.2,lattice,mild,most ties first,5,40,99.9,99.9
+0.2,lattice,mild,most ties first,5,50,99.9,99.9
+0.2,lattice,mild,most ties first,5,60,99.8,99.8
+0.2,lattice,mild,most ties first,5,70,99.7,99.7
+0.2,lattice,mild,most ties first,5,80,99.7,99.7
+0.2,lattice,mild,most ties first,5,90,99.7,99.7
+0.2,lattice,mild,most ties first,5,100,99.7,99.7
+0.2,lattice,strong,random,1,0,100,100
+0.2,lattice,strong,random,1,10,100,89.976667
+0.2,lattice,strong,random,1,20,100,79.932
+0.2,lattice,strong,random,1,30,99.5,68.602
+0.2,lattice,strong,random,1,40,69.1,49.107333
+0.2,lattice,strong,random,1,50,0.2,18.117333
+0.2,lattice,strong,random,1,60,0,5.1186667
+0.2,lattice,strong,random,1,70,0,1.81
+0.2,lattice,strong,random,1,80,0,0.65133333
+0.2,lattice,strong,random,1,90,0,0.226
+0.2,lattice,strong,random,1,100,0,0
+0.2,lattice,strong,random,5,0,100,100
+0.2,lattice,strong,random,5,10,100,99.996667
+0.2,lattice,strong,random,5,20,100,99.997333
+0.2,lattice,strong,random,5,30,100,99.999333
+0.2,lattice,strong,random,5,40,100,100
+0.2,lattice,strong,random,5,50,100,100
+0.2,lattice,strong,random,5,60,99.9,99.904
+0.2,lattice,strong,random,5,70,99.7,99.701333
+0.2,lattice,strong,random,5,80,99.7,99.700667
+0.2,lattice,strong,random,5,90,99.6,99.6
+0.2,lattice,strong,random,5,100,99.4,99.4
+0.2,lattice,strong,most ties first,1,0,100,100
+0.2,lattice,strong,most ties first,1,10,100,89.976667
+0.2,lattice,strong,most ties first,1,20,100,79.932
+0.2,lattice,strong,most ties first,1,30,99.5,68.602
+0.2,lattice,strong,most ties first,1,40,69.1,49.107333
+0.2,lattice,strong,most ties first,1,50,0.2,18.117333
+0.2,lattice,strong,most ties first,1,60,0,5.1186667
+0.2,lattice,strong,most ties first,1,70,0,1.81
+0.2,lattice,strong,most ties first,1,80,0,0.65133333
+0.2,lattice,strong,most ties first,1,90,0,0.226
+0.2,lattice,strong,most ties first,1,100,0,0
+0.2,lattice,strong,most ties first,5,0,100,100
+0.2,lattice,strong,most ties first,5,10,100,99.996667
+0.2,lattice,strong,most ties first,5,20,100,99.997333
+0.2,lattice,strong,most ties first,5,30,100,99.999333
+0.2,lattice,strong,most ties first,5,40,100,100
+0.2,lattice,strong,most ties first,5,50,100,100
+0.2,lattice,strong,most ties first,5,60,99.9,99.904
+0.2,lattice,strong,most ties first,5,70,99.7,99.701333
+0.2,lattice,strong,most ties first,5,80,99.7,99.700667
+0.2,lattice,strong,most ties first,5,90,99.6,99.6
+0.2,lattice,strong,most ties first,5,100,99.4,99.4
+0.2,random,same,random,1,0,100,100
+0.2,random,same,random,1,10,99.7,89.703333
+0.2,random,same,random,1,20,98.2,78.588
+0.2,random,same,random,1,30,90.2,63.102667
+0.2,random,same,random,1,40,54.3,33.006
+0.2,random,same,random,1,50,0.6,4.9653333
+0.2,random,same,random,1,60,0,0.45066667
+0.2,random,same,random,1,70,0,0.102
+0.2,random,same,random,1,80,0,0.038
+0.2,random,same,random,1,90,0,0.010666667
+0.2,random,same,random,1,100,0,0
+0.2,random,same,random,5,0,100,100
+0.2,random,same,random,5,10,100,100
+0.2,random,same,random,5,20,100,100
+0.2,random,same,random,5,30,100,100
+0.2,random,same,random,5,40,100,100
+0.2,random,same,random,5,50,100,100
+0.2,random,same,random,5,60,100,100
+0.2,random,same,random,5,70,100,100
+0.2,random,same,random,5,80,100,100
+0.2,random,same,random,5,90,100,100
+0.2,random,same,random,5,100,100,100
+0.2,random,same,most ties first,1,0,100,100
+0.2,random,same,most ties first,1,10,99.7,89.703333
+0.2,random,same,most ties first,1,20,98.2,78.588
+0.2,random,same,most ties first,1,30,90.2,63.102667
+0.2,random,same,most ties first,1,40,54.3,33.006
+0.2,random,same,most ties first,1,50,0.6,4.9653333
+0.2,random,same,most ties first,1,60,0,0.45066667
+0.2,random,same,most ties first,1,70,0,0.102
+0.2,random,same,most ties first,1,80,0,0.038
+0.2,random,same,most ties first,1,90,0,0.010666667
+0.2,random,same,most ties first,1,100,0,0
+0.2,random,same,most ties first,5,0,100,100
+0.2,random,same,most ties first,5,10,100,100
+0.2,random,same,most ties first,5,20,100,100
+0.2,random,same,most ties first,5,30,100,100
+0.2,random,same,most ties first,5,40,100,100
+0.2,random,same,most ties first,5,50,100,100
+0.2,random,same,most ties first,5,60,100,100
+0.2,random,same,most ties first,5,70,100,100
+0.2,random,same,most ties first,5,80,100,100
+0.2,random,same,most ties first,5,90,100,100
+0.2,random,same,most ties first,5,100,100,100
+0.2,random,mild,random,1,0,100,100
+0.2,random,mild,random,1,10,100,89.976
+0.2,random,mild,random,1,20,99.9,79.944667
+0.2,random,mild,random,1,30,98.4,68.789333
+0.2,random,mild,random,1,40,81.9,48.848
+0.2,random,mild,random,1,50,1.4,14.036
+0.2,random,mild,random,1,60,0,1.918
+0.2,random,mild,random,1,70,0,0.51066667
+0.2,random,mild,random,1,80,0,0.20333333
+0.2,random,mild,random,1,90,0,0.067333333
+0.2,random,mild,random,1,100,0,0
+0.2,random,mild,random,5,0,100,100
+0.2,random,mild,random,5,10,100,100
+0.2,random,mild,random,5,20,100,100
+0.2,random,mild,random,5,30,100,100
+0.2,random,mild,random,5,40,100,100
+0.2,random,mild,random,5,50,100,100
+0.2,random,mild,random,5,60,100,100
+0.2,random,mild,random,5,70,100,100
+0.2,random,mild,random,5,80,100,100
+0.2,random,mild,random,5,90,99.9,99.900667
+0.2,random,mild,random,5,100,99.8,99.800667
+0.2,random,mild,most ties first,1,0,100,100
+0.2,random,mild,most ties first,1,10,100,89.976
+0.2,random,mild,most ties first,1,20,99.9,79.944667
+0.2,random,mild,most ties first,1,30,98.4,68.789333
+0.2,random,mild,most ties first,1,40,81.9,48.848
+0.2,random,mild,most ties first,1,50,1.4,14.036
+0.2,random,mild,most ties first,1,60,0,1.918
+0.2,random,mild,most ties first,1,70,0,0.51066667
+0.2,random,mild,most ties first,1,80,0,0.20333333
+0.2,random,mild,most ties first,1,90,0,0.067333333
+0.2,random,mild,most ties first,1,100,0,0
+0.2,random,mild,most ties first,5,0,100,100
+0.2,random,mild,most ties first,5,10,100,100
+0.2,random,mild,most ties first,5,20,100,100
+0.2,random,mild,most ties first,5,30,100,100
+0.2,random,mild,most ties first,5,40,100,100
+0.2,random,mild,most ties first,5,50,100,100
+0.2,random,mild,most ties first,5,60,100,100
+0.2,random,mild,most ties first,5,70,100,100
+0.2,random,mild,most ties first,5,80,100,100
+0.2,random,mild,most ties first,5,90,99.9,99.900667
+0.2,random,mild,most ties first,5,100,99.8,99.800667
+0.2,random,strong,random,1,0,100,100
+0.2,random,strong,random,1,10,100,89.976
+0.2,random,strong,random,1,20,100,80.014667
+0.2,random,strong,random,1,30,100,69.807333
+0.2,random,strong,random,1,40,96.5,57.212667
+0.2,random,strong,random,1,50,3.4,28.67
+0.2,random,strong,random,1,60,0,6.2133333
+0.2,random,strong,random,1,70,0,1.738
+0.2,random,strong,random,1,80,0,0.584
+0.2,random,strong,random,1,90,0,0.17533333
+0.2,random,strong,random,1,100,0,0
+0.2,random,strong,random,5,0,100,100
+0.2,random,strong,random,5,10,100,100
+0.2,random,strong,random,5,20,100,100
+0.2,random,strong,random,5,30,100,100
+0.2,random,strong,random,5,40,100,100
+0.2,random,strong,random,5,50,100,100
+0.2,random,strong,random,5,60,100,100
+0.2,random,strong,random,5,70,99.9,99.9
+0.2,random,strong,random,5,80,99.8,99.8
+0.2,random,strong,random,5,90,99.6,99.6
+0.2,random,strong,random,5,100,99.3,99.3
+0.2,random,strong,most ties first,1,0,100,100
+0.2,random,strong,most ties first,1,10,100,89.976
+0.2,random,strong,most ties first,1,20,100,80.014667
+0.2,random,strong,most ties first,1,30,100,69.807333
+0.2,random,strong,most ties first,1,40,96.5,57.212667
+0.2,random,strong,most ties first,1,50,3.4,28.67
+0.2,random,strong,most ties first,1,60,0,6.2133333
+0.2,random,strong,most ties first,1,70,0,1.738
+0.2,random,strong,most ties first,1,80,0,0.584
+0.2,random,strong,most ties first,1,90,0,0.17533333
+0.2,random,strong,most ties first,1,100,0,0
+0.2,random,strong,most ties first,5,0,100,100
+0.2,random,strong,most ties first,5,10,100,100
+0.2,random,strong,most ties first,5,20,100,100
+0.2,random,strong,most ties first,5,30,100,100
+0.2,random,strong,most ties first,5,40,100,100
+0.2,random,strong,most ties first,5,50,100,100
+0.2,random,strong,most ties first,5,60,100,100
+0.2,random,strong,most ties first,5,70,99.9,99.9
+0.2,random,strong,most ties first,5,80,99.8,99.8
+0.2,random,strong,most ties first,5,90,99.6,99.6
+0.2,random,strong,most ties first,5,100,99.3,99.3
+0.2,uneven,same,random,1,0,99.8,99.8
+0.2,uneven,same,random,1,10,99.3,87.968667
+0.2,uneven,same,random,1,20,98.5,75.778
+0.2,uneven,same,random,1,30,96.5,62.383333
+0.2,uneven,same,random,1,40,61.1,45.126667
+0.2,uneven,same,random,1,50,0.1,22.156667
+0.2,uneven,same,random,1,60,0,6.1086667
+0.2,uneven,same,random,1,70,0,1.0686667
+0.2,uneven,same,random,1,80,0,0.16266667
+0.2,uneven,same,random,1,90,0,0.022666667
+0.2,uneven,same,random,1,100,0,0
+0.2,uneven,same,random,5,0,99.8,99.8
+0.2,uneven,same,random,5,10,99.8,99.8
+0.2,uneven,same,random,5,20,99.8,99.8
+0.2,uneven,same,random,5,30,99.8,99.8
+0.2,uneven,same,random,5,40,99.8,99.8
+0.2,uneven,same,random,5,50,99.8,99.8
+0.2,uneven,same,random,5,60,99.8,99.8
+0.2,uneven,same,random,5,70,99.8,99.8
+0.2,uneven,same,random,5,80,99.8,99.8
+0.2,uneven,same,random,5,90,99.8,99.8
+0.2,uneven,same,random,5,100,99.8,99.8
+0.2,uneven,same,most ties first,1,0,99.8,99.8
+0.2,uneven,same,most ties first,1,10,81.5,66.616
+0.2,uneven,same,most ties first,1,20,1.7,3.0753333
+0.2,uneven,same,most ties first,1,30,0,0.138
+0.2,uneven,same,most ties first,1,40,0,0.036
+0.2,uneven,same,most ties first,1,50,0,0.014
+0.2,uneven,same,most ties first,1,60,0,0.0066666667
+0.2,uneven,same,most ties first,1,70,0,0.0026666667
+0.2,uneven,same,most ties first,1,80,0,0.002
+0.2,uneven,same,most ties first,1,90,0,0.0013333333
+0.2,uneven,same,most ties first,1,100,0,0
+0.2,uneven,same,most ties first,5,0,99.8,99.8
+0.2,uneven,same,most ties first,5,10,99.8,99.8
+0.2,uneven,same,most ties first,5,20,99.8,99.8
+0.2,uneven,same,most ties first,5,30,99.8,99.8
+0.2,uneven,same,most ties first,5,40,99.8,99.8
+0.2,uneven,same,most ties first,5,50,99.8,99.8
+0.2,uneven,same,most ties first,5,60,99.8,99.8
+0.2,uneven,same,most ties first,5,70,99.8,99.8
+0.2,uneven,same,most ties first,5,80,99.8,99.8
+0.2,uneven,same,most ties first,5,90,99.8,99.8
+0.2,uneven,same,most ties first,5,100,99.8,99.8
+0.2,uneven,mild,random,1,0,100,99.375333
+0.2,uneven,mild,random,1,10,99.8,87.794667
+0.2,uneven,mild,random,1,20,99.8,76.126667
+0.2,uneven,mild,random,1,30,98.7,63.346
+0.2,uneven,mild,random,1,40,61.8,47.994
+0.2,uneven,mild,random,1,50,0.3,27.807333
+0.2,uneven,mild,random,1,60,0,9.73
+0.2,uneven,mild,random,1,70,0,2.2993333
+0.2,uneven,mild,random,1,80,0,0.50733333
+0.2,uneven,mild,random,1,90,0,0.098
+0.2,uneven,mild,random,1,100,0,0
+0.2,uneven,mild,random,5,0,100,99.375333
+0.2,uneven,mild,random,5,10,99.9,99.275333
+0.2,uneven,mild,random,5,20,99.9,99.275333
+0.2,uneven,mild,random,5,30,99.9,99.275333
+0.2,uneven,mild,random,5,40,99.8,99.178
+0.2,uneven,mild,random,5,50,99.7,99.078667
+0.2,uneven,mild,random,5,60,99.7,99.078667
+0.2,uneven,mild,random,5,70,99.7,99.078
+0.2,uneven,mild,random,5,80,99.7,99.078
+0.2,uneven,mild,random,5,90,99.7,99.078
+0.2,uneven,mild,random,5,100,99.6,98.978667
+0.2,uneven,mild,most ties first,1,0,100,99.375333
+0.2,uneven,mild,most ties first,1,10,93,75.164667
+0.2,uneven,mild,most ties first,1,20,6.9,10.376667
+0.2,uneven,mild,most ties first,1,30,0,0.67333333
+0.2,uneven,mild,most ties first,1,40,0,0.31
+0.2,uneven,mild,most ties first,1,50,0,0.17866667
+0.2,uneven,mild,most ties first,1,60,0,0.11466667
+0.2,uneven,mild,most ties first,1,70,0,0.072
+0.2,uneven,mild,most ties first,1,80,0,0.037333333
+0.2,uneven,mild,most ties first,1,90,0,0.012666667
+0.2,uneven,mild,most ties first,1,100,0,0
+0.2,uneven,mild,most ties first,5,0,100,99.375333
+0.2,uneven,mild,most ties first,5,10,99.9,99.276
+0.2,uneven,mild,most ties first,5,20,99.8,99.176
+0.2,uneven,mild,most ties first,5,30,99.8,99.176
+0.2,uneven,mild,most ties first,5,40,99.7,99.076667
+0.2,uneven,mild,most ties first,5,50,99.6,98.979333
+0.2,uneven,mild,most ties first,5,60,99.6,98.979333
+0.2,uneven,mild,most ties first,5,70,99.6,98.978667
+0.2,uneven,mild,most ties first,5,80,99.6,98.978667
+0.2,uneven,mild,most ties first,5,90,99.6,98.978667
+0.2,uneven,mild,most ties first,5,100,99.6,98.978667
+0.2,uneven,strong,random,1,0,100,98.472
+0.2,uneven,strong,random,1,10,100,87.02
+0.2,uneven,strong,random,1,20,100,75.309333
+0.2,uneven,strong,random,1,30,99.7,62.932667
+0.2,uneven,strong,random,1,40,57.9,49.377333
+0.2,uneven,strong,random,1,50,0.1,32.875333
+0.2,uneven,strong,random,1,60,0,14.579333
+0.2,uneven,strong,random,1,70,0,4.3266667
+0.2,uneven,strong,random,1,80,0,1.0873333
+0.2,uneven,strong,random,1,90,0,0.212
+0.2,uneven,strong,random,1,100,0,0
+0.2,uneven,strong,random,5,0,100,98.472
+0.2,uneven,strong,random,5,10,100,98.467333
+0.2,uneven,strong,random,5,20,100,98.47
+0.2,uneven,strong,random,5,30,100,98.468667
+0.2,uneven,strong,random,5,40,100,98.469333
+0.2,uneven,strong,random,5,50,100,98.468
+0.2,uneven,strong,random,5,60,100,98.467333
+0.2,uneven,strong,random,5,70,99.9,98.368667
+0.2,uneven,strong,random,5,80,99.9,98.37
+0.2,uneven,strong,random,5,90,99.8,98.273333
+0.2,uneven,strong,random,5,100,99.6,98.078
+0.2,uneven,strong,most ties first,1,0,100,98.472
+0.2,uneven,strong,most ties first,1,10,98.7,78.418
+0.2,uneven,strong,most ties first,1,20,20.5,26.216667
+0.2,uneven,strong,most ties first,1,30,0,2.688
+0.2,uneven,strong,most ties first,1,40,0,1.0093333
+0.2,uneven,strong,most ties first,1,50,0,0.526
+0.2,uneven,strong,most ties first,1,60,0,0.308
+0.2,uneven,strong,most ties first,1,70,0,0.17333333
+0.2,uneven,strong,most ties first,1,80,0,0.091333333
+0.2,uneven,strong,most ties first,1,90,0,0.032
+0.2,uneven,strong,most ties first,1,100,0,0
+0.2,uneven,strong,most ties first,5,0,100,98.472
+0.2,uneven,strong,most ties first,5,10,100,98.472
+0.2,uneven,strong,most ties first,5,20,100,98.472
+0.2,uneven,strong,most ties first,5,30,99.9,98.372
+0.2,uneven,strong,most ties first,5,40,99.9,98.372
+0.2,uneven,strong,most ties first,5,50,99.9,98.372
+0.2,uneven,strong,most ties first,5,60,99.8,98.274
+0.2,uneven,strong,most ties first,5,70,99.6,98.079333
+0.2,uneven,strong,most ties first,5,80,99.6,98.079333
+0.2,uneven,strong,most ties first,5,90,99.6,98.079333
+0.2,uneven,strong,most ties first,5,100,99.6,98.078
+0.5,lattice,same,random,1,0,92.7,92.73
+0.5,lattice,same,random,1,10,86.3,77.711333
+0.5,lattice,same,random,1,20,74.4,59.648667
+0.5,lattice,same,random,1,30,55.9,39.41
+0.5,lattice,same,random,1,40,27.2,16.848
+0.5,lattice,same,random,1,50,0.3,4.0126667
+0.5,lattice,same,random,1,60,0,0.672
+0.5,lattice,same,random,1,70,0,0.32066667
+0.5,lattice,same,random,1,80,0,0.17466667
+0.5,lattice,same,random,1,90,0,0.079333333
+0.5,lattice,same,random,1,100,0,0
+0.5,lattice,same,random,5,0,92.7,92.73
+0.5,lattice,same,random,5,10,92.7,92.73
+0.5,lattice,same,random,5,20,92.7,92.73
+0.5,lattice,same,random,5,30,92.7,92.73
+0.5,lattice,same,random,5,40,92.7,92.73
+0.5,lattice,same,random,5,50,92.7,92.73
+0.5,lattice,same,random,5,60,92.7,92.73
+0.5,lattice,same,random,5,70,92.7,92.73
+0.5,lattice,same,random,5,80,92.7,92.73
+0.5,lattice,same,random,5,90,92.7,92.73
+0.5,lattice,same,random,5,100,92.7,92.73
+0.5,lattice,same,most ties first,1,0,92.7,92.73
+0.5,lattice,same,most ties first,1,10,86.3,77.711333
+0.5,lattice,same,most ties first,1,20,74.4,59.648667
+0.5,lattice,same,most ties first,1,30,55.9,39.41
+0.5,lattice,same,most ties first,1,40,27.2,16.848
+0.5,lattice,same,most ties first,1,50,0.3,4.0126667
+0.5,lattice,same,most ties first,1,60,0,0.672
+0.5,lattice,same,most ties first,1,70,0,0.32066667
+0.5,lattice,same,most ties first,1,80,0,0.17466667
+0.5,lattice,same,most ties first,1,90,0,0.079333333
+0.5,lattice,same,most ties first,1,100,0,0
+0.5,lattice,same,most ties first,5,0,92.7,92.73
+0.5,lattice,same,most ties first,5,10,92.7,92.73
+0.5,lattice,same,most ties first,5,20,92.7,92.73
+0.5,lattice,same,most ties first,5,30,92.7,92.73
+0.5,lattice,same,most ties first,5,40,92.7,92.73
+0.5,lattice,same,most ties first,5,50,92.7,92.73
+0.5,lattice,same,most ties first,5,60,92.7,92.73
+0.5,lattice,same,most ties first,5,70,92.7,92.73
+0.5,lattice,same,most ties first,5,80,92.7,92.73
+0.5,lattice,same,most ties first,5,90,92.7,92.73
+0.5,lattice,same,most ties first,5,100,92.7,92.73
+0.5,lattice,mild,random,1,0,99.9,99.900667
+0.5,lattice,mild,random,1,10,99.3,89.35
+0.5,lattice,mild,random,1,20,97,77.640667
+0.5,lattice,mild,random,1,30,90.8,63.54
+0.5,lattice,mild,random,1,40,72.7,43.470667
+0.5,lattice,mild,random,1,50,2.1,16.624667
+0.5,lattice,mild,random,1,60,0,3.1606667
+0.5,lattice,mild,random,1,70,0,1.1046667
+0.5,lattice,mild,random,1,80,0,0.51666667
+0.5,lattice,mild,random,1,90,0,0.216
+0.5,lattice,mild,random,1,100,0,0
+0.5,lattice,mild,random,5,0,99.9,99.900667
+0.5,lattice,mild,random,5,10,99.8,99.801333
+0.5,lattice,mild,random,5,20,99,99.009333
+0.5,lattice,mild,random,5,30,98.6,98.606667
+0.5,lattice,mild,random,5,40,98.4,98.406667
+0.5,lattice,mild,random,5,50,98.2,98.207333
+0.5,lattice,mild,random,5,60,96.9,96.915333
+0.5,lattice,mild,random,5,70,96.2,96.219333
+0.5,lattice,mild,random,5,80,95,95.028667
+0.5,lattice,mild,random,5,90,94,94.029333
+0.5,lattice,mild,random,5,100,92.5,92.522667
+0.5,lattice,mild,most ties first,1,0,99.9,99.900667
+0.5,lattice,mild,most ties first,1,10,99.3,89.35
+0.5,lattice,mild,most ties first,1,20,97,77.640667
+0.5,lattice,mild,most ties first,1,30,90.8,63.54
+0.5,lattice,mild,most ties first,1,40,72.7,43.470667
+0.5,lattice,mild,most ties first,1,50,2.1,16.624667
+0.5,lattice,mild,most ties first,1,60,0,3.1606667
+0.5,lattice,mild,most ties first,1,70,0,1.1046667
+0.5,lattice,mild,most ties first,1,80,0,0.51666667
+0.5,lattice,mild,most ties first,1,90,0,0.216
+0.5,lattice,mild,most ties first,1,100,0,0
+0.5,lattice,mild,most ties first,5,0,99.9,99.900667
+0.5,lattice,mild,most ties first,5,10,99.8,99.801333
+0.5,lattice,mild,most ties first,5,20,99,99.009333
+0.5,lattice,mild,most ties first,5,30,98.6,98.606667
+0.5,lattice,mild,most ties first,5,40,98.4,98.406667
+0.5,lattice,mild,most ties first,5,50,98.2,98.207333
+0.5,lattice,mild,most ties first,5,60,96.9,96.915333
+0.5,lattice,mild,most ties first,5,70,96.2,96.219333
+0.5,lattice,mild,most ties first,5,80,95,95.028667
+0.5,lattice,mild,most ties first,5,90,94,94.029333
+0.5,lattice,mild,most ties first,5,100,92.5,92.522667
+0.5,lattice,strong,random,1,0,100,100
+0.5,lattice,strong,random,1,10,100,89.976667
+0.5,lattice,strong,random,1,20,100,80.017333
+0.5,lattice,strong,random,1,30,100,69.805333
+0.5,lattice,strong,random,1,40,98.1,57.506
+0.5,lattice,strong,random,1,50,4,34.728
+0.5,lattice,strong,random,1,60,0,9.636
+0.5,lattice,strong,random,1,70,0,3.118
+0.5,lattice,strong,random,1,80,0,1.258
+0.5,lattice,strong,random,1,90,0,0.47733333
+0.5,lattice,strong,random,1,100,0,0
+0.5,lattice,strong,random,5,0,100,100
+0.5,lattice,strong,random,5,10,100,100
+0.5,lattice,strong,random,5,20,100,100
+0.5,lattice,strong,random,5,30,100,100
+0.5,lattice,strong,random,5,40,100,100
+0.5,lattice,strong,random,5,50,100,100
+0.5,lattice,strong,random,5,60,99.6,99.604
+0.5,lattice,strong,random,5,70,98.6,98.607333
+0.5,lattice,strong,random,5,80,97.2,97.209333
+0.5,lattice,strong,random,5,90,94.7,94.714667
+0.5,lattice,strong,random,5,100,91.2,91.208667
+0.5,lattice,strong,most ties first,1,0,100,100
+0.5,lattice,strong,most ties first,1,10,100,89.976667
+0.5,lattice,strong,most ties first,1,20,100,80.017333
+0.5,lattice,strong,most ties first,1,30,100,69.805333
+0.5,lattice,strong,most ties first,1,40,98.1,57.506
+0.5,lattice,strong,most ties first,1,50,4,34.728
+0.5,lattice,strong,most ties first,1,60,0,9.636
+0.5,lattice,strong,most ties first,1,70,0,3.118
+0.5,lattice,strong,most ties first,1,80,0,1.258
+0.5,lattice,strong,most ties first,1,90,0,0.47733333
+0.5,lattice,strong,most ties first,1,100,0,0
+0.5,lattice,strong,most ties first,5,0,100,100
+0.5,lattice,strong,most ties first,5,10,100,100
+0.5,lattice,strong,most ties first,5,20,100,100
+0.5,lattice,strong,most ties first,5,30,100,100
+0.5,lattice,strong,most ties first,5,40,100,100
+0.5,lattice,strong,most ties first,5,50,100,100
+0.5,lattice,strong,most ties first,5,60,99.6,99.604
+0.5,lattice,strong,most ties first,5,70,98.6,98.607333
+0.5,lattice,strong,most ties first,5,80,97.2,97.209333
+0.5,lattice,strong,most ties first,5,90,94.7,94.714667
+0.5,lattice,strong,most ties first,5,100,91.2,91.208667
+0.5,random,same,random,1,0,86,86.099333
+0.5,random,same,random,1,10,77.2,69.618
+0.5,random,same,random,1,20,63.2,50.842667
+0.5,random,same,random,1,30,42.6,30.232667
+0.5,random,same,random,1,40,19.1,12.094667
+0.5,random,same,random,1,50,0.2,2.5906667
+0.5,random,same,random,1,60,0,0.59266667
+0.5,random,same,random,1,70,0,0.29333333
+0.5,random,same,random,1,80,0,0.14866667
+0.5,random,same,random,1,90,0,0.059333333
+0.5,random,same,random,1,100,0,0
+0.5,random,same,random,5,0,86,86.099333
+0.5,random,same,random,5,10,86,86.099333
+0.5,random,same,random,5,20,86,86.099333
+0.5,random,same,random,5,30,86,86.099333
+0.5,random,same,random,5,40,86,86.099333
+0.5,random,same,random,5,50,86,86.099333
+0.5,random,same,random,5,60,86,86.099333
+0.5,random,same,random,5,70,86,86.099333
+0.5,random,same,random,5,80,86,86.099333
+0.5,random,same,random,5,90,86,86.099333
+0.5,random,same,random,5,100,86,86.099333
+0.5,random,same,most ties first,1,0,86,86.099333
+0.5,random,same,most ties first,1,10,77.2,69.618
+0.5,random,same,most ties first,1,20,63.2,50.842667
+0.5,random,same,most ties first,1,30,42.6,30.232667
+0.5,random,same,most ties first,1,40,19.1,12.094667
+0.5,random,same,most ties first,1,50,0.2,2.5906667
+0.5,random,same,most ties first,1,60,0,0.59266667
+0.5,random,same,most ties first,1,70,0,0.29333333
+0.5,random,same,most ties first,1,80,0,0.14866667
+0.5,random,same,most ties first,1,90,0,0.059333333
+0.5,random,same,most ties first,1,100,0,0
+0.5,random,same,most ties first,5,0,86,86.099333
+0.5,random,same,most ties first,5,10,86,86.099333
+0.5,random,same,most ties first,5,20,86,86.099333
+0.5,random,same,most ties first,5,30,86,86.099333
+0.5,random,same,most ties first,5,40,86,86.099333
+0.5,random,same,most ties first,5,50,86,86.099333
+0.5,random,same,most ties first,5,60,86,86.099333
+0.5,random,same,most ties first,5,70,86,86.099333
+0.5,random,same,most ties first,5,80,86,86.099333
+0.5,random,same,most ties first,5,90,86,86.099333
+0.5,random,same,most ties first,5,100,86,86.099333
+0.5,random,mild,random,1,0,99.9,99.9
+0.5,random,mild,random,1,10,99.4,89.444
+0.5,random,mild,random,1,20,97.3,77.891333
+0.5,random,mild,random,1,30,90.3,63.236
+0.5,random,mild,random,1,40,72.7,43.622
+0.5,random,mild,random,1,50,4.1,17.384
+0.5,random,mild,random,1,60,0,3.088
+0.5,random,mild,random,1,70,0,1.136
+0.5,random,mild,random,1,80,0,0.52
+0.5,random,mild,random,1,90,0,0.20866667
+0.5,random,mild,random,1,100,0,0
+0.5,random,mild,random,5,0,99.9,99.9
+0.5,random,mild,random,5,10,99.8,99.802
+0.5,random,mild,random,5,20,99.8,99.801333
+0.5,random,mild,random,5,30,99.7,99.702667
+0.5,random,mild,random,5,40,98.9,98.913333
+0.5,random,mild,random,5,50,98.2,98.219333
+0.5,random,mild,random,5,60,97.2,97.228
+0.5,random,mild,random,5,70,96.2,96.228667
+0.5,random,mild,random,5,80,95,95.032
+0.5,random,mild,random,5,90,93.3,93.337333
+0.5,random,mild,random,5,100,92.3,92.335333
+0.5,random,mild,most ties first,1,0,99.9,99.9
+0.5,random,mild,most ties first,1,10,99.4,89.444
+0.5,random,mild,most ties first,1,20,97.3,77.891333
+0.5,random,mild,most ties first,1,30,90.3,63.236
+0.5,random,mild,most ties first,1,40,72.7,43.622
+0.5,random,mild,most ties first,1,50,4.1,17.384
+0.5,random,mild,most ties first,1,60,0,3.088
+0.5,random,mild,most ties first,1,70,0,1.136
+0.5,random,mild,most ties first,1,80,0,0.52
+0.5,random,mild,most ties first,1,90,0,0.20866667
+0.5,random,mild,most ties first,1,100,0,0
+0.5,random,mild,most ties first,5,0,99.9,99.9
+0.5,random,mild,most ties first,5,10,99.8,99.802
+0.5,random,mild,most ties first,5,20,99.8,99.801333
+0.5,random,mild,most ties first,5,30,99.7,99.702667
+0.5,random,mild,most ties first,5,40,98.9,98.913333
+0.5,random,mild,most ties first,5,50,98.2,98.219333
+0.5,random,mild,most ties first,5,60,97.2,97.228
+0.5,random,mild,most ties first,5,70,96.2,96.228667
+0.5,random,mild,most ties first,5,80,95,95.032
+0.5,random,mild,most ties first,5,90,93.3,93.337333
+0.5,random,mild,most ties first,5,100,92.3,92.335333
+0.5,random,strong,random,1,0,100,100
+0.5,random,strong,random,1,10,100,89.976667
+0.5,random,strong,random,1,20,100,80.016667
+0.5,random,strong,random,1,30,99.6,69.544
+0.5,random,strong,random,1,40,97.4,57.321333
+0.5,random,strong,random,1,50,5.4,37.54
+0.5,random,strong,random,1,60,0,9.9226667
+0.5,random,strong,random,1,70,0,3.0786667
+0.5,random,strong,random,1,80,0,1.22
+0.5,random,strong,random,1,90,0,0.43266667
+0.5,random,strong,random,1,100,0,0
+0.5,random,strong,random,5,0,100,100
+0.5,random,strong,random,5,10,100,100
+0.5,random,strong,random,5,20,100,100
+0.5,random,strong,random,5,30,100,100
+0.5,random,strong,random,5,40,100,100
+0.5,random,strong,random,5,50,99.9,99.900667
+0.5,random,strong,random,5,60,99.7,99.701333
+0.5,random,strong,random,5,70,99.1,99.104667
+0.5,random,strong,random,5,80,97.9,97.907333
+0.5,random,strong,random,5,90,94.8,94.814667
+0.5,random,strong,random,5,100,92.2,92.212
+0.5,random,strong,most ties first,1,0,100,100
+0.5,random,strong,most ties first,1,10,100,89.976667
+0.5,random,strong,most ties first,1,20,100,80.016667
+0.5,random,strong,most ties first,1,30,99.6,69.544
+0.5,random,strong,most ties first,1,40,97.4,57.321333
+0.5,random,strong,most ties first,1,50,5.4,37.54
+0.5,random,strong,most ties first,1,60,0,9.9226667
+0.5,random,strong,most ties first,1,70,0,3.0786667
+0.5,random,strong,most ties first,1,80,0,1.22
+0.5,random,strong,most ties first,1,90,0,0.43266667
+0.5,random,strong,most ties first,1,100,0,0
+0.5,random,strong,most ties first,5,0,100,100
+0.5,random,strong,most ties first,5,10,100,100
+0.5,random,strong,most ties first,5,20,100,100
+0.5,random,strong,most ties first,5,30,100,100
+0.5,random,strong,most ties first,5,40,100,100
+0.5,random,strong,most ties first,5,50,99.9,99.900667
+0.5,random,strong,most ties first,5,60,99.7,99.701333
+0.5,random,strong,most ties first,5,70,99.1,99.104667
+0.5,random,strong,most ties first,5,80,97.9,97.907333
+0.5,random,strong,most ties first,5,90,94.8,94.814667
+0.5,random,strong,most ties first,5,100,92.2,92.212
+0.5,uneven,same,random,1,0,96.4,96.402
+0.5,uneven,same,random,1,10,95.4,84.471333
+0.5,uneven,same,random,1,20,92.9,71.300667
+0.5,uneven,same,random,1,30,89.1,57.424667
+0.5,uneven,same,random,1,40,59.5,42.247333
+0.5,uneven,same,random,1,50,0,27.017333
+0.5,uneven,same,random,1,60,0,12.48
+0.5,uneven,same,random,1,70,0,3.6146667
+0.5,uneven,same,random,1,80,0,0.79266667
+0.5,uneven,same,random,1,90,0,0.18
+0.5,uneven,same,random,1,100,0,0
+0.5,uneven,same,random,5,0,96.4,96.402
+0.5,uneven,same,random,5,10,96.4,96.402
+0.5,uneven,same,random,5,20,96.4,96.402
+0.5,uneven,same,random,5,30,96.4,96.402
+0.5,uneven,same,random,5,40,96.4,96.402
+0.5,uneven,same,random,5,50,96.4,96.402
+0.5,uneven,same,random,5,60,96.4,96.402
+0.5,uneven,same,random,5,70,96.4,96.402
+0.5,uneven,same,random,5,80,96.4,96.402
+0.5,uneven,same,random,5,90,96.4,96.402
+0.5,uneven,same,random,5,100,96.4,96.402
+0.5,uneven,same,most ties first,1,0,96.4,96.402
+0.5,uneven,same,most ties first,1,10,54.8,44.916667
+0.5,uneven,same,most ties first,1,20,5.2,4.7166667
+0.5,uneven,same,most ties first,1,30,0,0.35533333
+0.5,uneven,same,most ties first,1,40,0,0.16266667
+0.5,uneven,same,most ties first,1,50,0,0.098666667
+0.5,uneven,same,most ties first,1,60,0,0.051333333
+0.5,uneven,same,most ties first,1,70,0,0.024
+0.5,uneven,same,most ties first,1,80,0,0.008
+0.5,uneven,same,most ties first,1,90,0,0.0013333333
+0.5,uneven,same,most ties first,1,100,0,0
+0.5,uneven,same,most ties first,5,0,96.4,96.402
+0.5,uneven,same,most ties first,5,10,96.4,96.402
+0.5,uneven,same,most ties first,5,20,96.4,96.402
+0.5,uneven,same,most ties first,5,30,96.4,96.402
+0.5,uneven,same,most ties first,5,40,96.4,96.402
+0.5,uneven,same,most ties first,5,50,96.4,96.402
+0.5,uneven,same,most ties first,5,60,96.4,96.402
+0.5,uneven,same,most ties first,5,70,96.4,96.402
+0.5,uneven,same,most ties first,5,80,96.4,96.402
+0.5,uneven,same,most ties first,5,90,96.4,96.402
+0.5,uneven,same,most ties first,5,100,96.4,96.402
+0.5,uneven,mild,random,1,0,99.5,98.830667
+0.5,uneven,mild,random,1,10,99.3,87.228
+0.5,uneven,mild,random,1,20,98.5,74.937333
+0.5,uneven,mild,random,1,30,96.5,61.635333
+0.5,uneven,mild,random,1,40,62.3,47.387333
+0.5,uneven,mild,random,1,50,0.3,31.744
+0.5,uneven,mild,random,1,60,0,16.080667
+0.5,uneven,mild,random,1,70,0,5.3966667
+0.5,uneven,mild,random,1,80,0,1.34
+0.5,uneven,mild,random,1,90,0,0.33466667
+0.5,uneven,mild,random,1,100,0,0
+0.5,uneven,mild,random,5,0,99.5,98.830667
+0.5,uneven,mild,random,5,10,99.3,98.631333
+0.5,uneven,mild,random,5,20,99.2,98.528
+0.5,uneven,mild,random,5,30,98.5,97.837333
+0.5,uneven,mild,random,5,40,98.3,97.64
+0.5,uneven,mild,random,5,50,98.1,97.440667
+0.5,uneven,mild,random,5,60,97.7,97.044667
+0.5,uneven,mild,random,5,70,97.5,96.846667
+0.5,uneven,mild,random,5,80,97.2,96.55
+0.5,uneven,mild,random,5,90,96.2,95.557333
+0.5,uneven,mild,random,5,100,95.3,94.663333
+0.5,uneven,mild,most ties first,1,0,99.5,98.830667
+0.5,uneven,mild,most ties first,1,10,86,69.458
+0.5,uneven,mild,most ties first,1,20,14.7,13.733333
+0.5,uneven,mild,most ties first,1,30,0,1.59
+0.5,uneven,mild,most ties first,1,40,0,0.75333333
+0.5,uneven,mild,most ties first,1,50,0,0.48933333
+0.5,uneven,mild,most ties first,1,60,0,0.30466667
+0.5,uneven,mild,most ties first,1,70,0,0.18266667
+0.5,uneven,mild,most ties first,1,80,0,0.098
+0.5,uneven,mild,most ties first,1,90,0,0.040666667
+0.5,uneven,mild,most ties first,1,100,0,0
+0.5,uneven,mild,most ties first,5,0,99.5,98.830667
+0.5,uneven,mild,most ties first,5,10,98.5,97.844667
+0.5,uneven,mild,most ties first,5,20,97.9,97.246
+0.5,uneven,mild,most ties first,5,30,97.5,96.847333
+0.5,uneven,mild,most ties first,5,40,97.2,96.546
+0.5,uneven,mild,most ties first,5,50,96.6,95.948
+0.5,uneven,mild,most ties first,5,60,96,95.358667
+0.5,uneven,mild,most ties first,5,70,95.7,95.059333
+0.5,uneven,mild,most ties first,5,80,95.6,94.960667
+0.5,uneven,mild,most ties first,5,90,95.4,94.762
+0.5,uneven,mild,most ties first,5,100,95.3,94.663333
+0.5,uneven,strong,random,1,0,99.9,98.239333
+0.5,uneven,strong,random,1,10,99.9,86.744
+0.5,uneven,strong,random,1,20,99.8,74.895333
+0.5,uneven,strong,random,1,30,99.6,62.612
+0.5,uneven,strong,random,1,40,57.2,49.472667
+0.5,uneven,strong,random,1,50,0.1,35.492667
+0.5,uneven,strong,random,1,60,0,20.698
+0.5,uneven,strong,random,1,70,0,7.974
+0.5,uneven,strong,random,1,80,0,2.278
+0.5,uneven,strong,random,1,90,0,0.584
+0.5,uneven,strong,random,1,100,0,0
+0.5,uneven,strong,random,5,0,99.9,98.239333
+0.5,uneven,strong,random,5,10,99.9,98.235333
+0.5,uneven,strong,random,5,20,99.9,98.228
+0.5,uneven,strong,random,5,30,99.9,98.226667
+0.5,uneven,strong,random,5,40,99.8,98.130667
+0.5,uneven,strong,random,5,50,99.4,97.742
+0.5,uneven,strong,random,5,60,99.1,97.449333
+0.5,uneven,strong,random,5,70,98.9,97.254667
+0.5,uneven,strong,random,5,80,98.3,96.667333
+0.5,uneven,strong,random,5,90,96.7,95.088
+0.5,uneven,strong,random,5,100,94.6,93.030667
+0.5,uneven,strong,most ties first,1,0,99.9,98.239333
+0.5,uneven,strong,most ties first,1,10,99,78.464667
+0.5,uneven,strong,most ties first,1,20,34.6,33.624
+0.5,uneven,strong,most ties first,1,30,0,4.9566667
+0.5,uneven,strong,most ties first,1,40,0,2.1233333
+0.5,uneven,strong,most ties first,1,50,0,1.234
+0.5,uneven,strong,most ties first,1,60,0,0.758
+0.5,uneven,strong,most ties first,1,70,0,0.448
+0.5,uneven,strong,most ties first,1,80,0,0.24533333
+0.5,uneven,strong,most ties first,1,90,0,0.11
+0.5,uneven,strong,most ties first,1,100,0,0
+0.5,uneven,strong,most ties first,5,0,99.9,98.239333
+0.5,uneven,strong,most ties first,5,10,99.9,98.239333
+0.5,uneven,strong,most ties first,5,20,99.6,97.952667
+0.5,uneven,strong,most ties first,5,30,99.1,97.460667
+0.5,uneven,strong,most ties first,5,40,98.5,96.869333
+0.5,uneven,strong,most ties first,5,50,97.3,95.694
+0.5,uneven,strong,most ties first,5,60,95.8,94.224667
+0.5,uneven,strong,most ties first,5,70,95.1,93.534
+0.5,uneven,strong,most ties first,5,80,94.9,93.329333
+0.5,uneven,strong,most ties first,5,90,94.7,93.131333
+0.5,uneven,strong,most ties first,5,100,94.6,93.030667
