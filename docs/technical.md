@@ -32,7 +32,7 @@ The four commands are four separate stages, see [contracts](contracts.md). Defin
 |---|---|
 | `make install` | Installs the locked libraries. Use a virtual environment |
 | `make test` | Runs the tests (Node is needed for the demo tests) |
-| `make exp1` to `make exp10` | Repeats an experiment and compares the files. Most take a few minutes on 4 cores, experiments 1, 6 and 9 longer. Experiment 5 needs spaCy: [steps](language.md#use-and-reproduction). Experiments 11 to 13 need outside data: [steps](results-external.md#reproduction) |
+| `make exp1` to `make exp10` | Repeats an experiment and compares the files. Most take a few minutes on 4 cores, experiments 1, 6 and 9 longer. Experiment 5 needs spaCy: [steps](language.md#use-and-reproduction). Experiments 11 to 15 need outside data: [steps](results-external.md#reproduction) |
 | `make check` | Compares saved results with the second implementations |
 | `make demo`, `make browser` | Builds the demo and the test for people, tries them in a real browser (needs Playwright; `BROWSER=firefox` or `webkit`) |
 | `make figures`, `make paper`, `make logo` | Rebuilds figures, PDF and logo |
@@ -43,10 +43,10 @@ The four commands are four separate stages, see [contracts](contracts.md). Defin
 |---|---|
 | `src/k0shield/` | Measures, networks, spreading, $K_0$, command line |
 | `demo/` | The page and its source |
-| `experiments/`, `results/`, `figures/` | Thirteen experiments with pilots and main runs |
+| `experiments/`, `results/`, `figures/` | Fifteen experiments with pilots and main runs |
 | `replication/` | Second implementations of every experiment |
 | `usertest/` | Ten-minute test for people, ready and [not run](protocol-usertest.md) |
-| `docs/` | [Model](model.md), [K-theory](ktheory.md), [measures](measures.md), protocols [1](protocol-exp1.md), [2](protocol-exp2.md), [3](protocol-exp3.md), [4](protocol-exp4.md), [5](protocol-exp5.md), [6](protocol-exp6.md), [7](protocol-exp7.md), [8](protocol-exp8.md), [9](protocol-exp9.md), [10](protocol-exp10.md), [11 to 13](protocol-external.md), [decisions and state](state.md) |
+| `docs/` | [Model](model.md), [K-theory](ktheory.md), [measures](measures.md), protocols [1](protocol-exp1.md), [2](protocol-exp2.md), [3](protocol-exp3.md), [4](protocol-exp4.md), [5](protocol-exp5.md), [6](protocol-exp6.md), [7](protocol-exp7.md), [8](protocol-exp8.md), [9](protocol-exp9.md), [10](protocol-exp10.md), [11 to 13](protocol-external.md), [14](protocol-exp14.md), [15](protocol-exp15.md), [decisions and state](state.md) |
 | `paper/`, `literature/` | Draft paper and sources |
 
 It joins two projects: [SOCIAL MATTER](https://github.com/markfili-sketch/social-matter), on how messages spread, and

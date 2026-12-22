@@ -3,7 +3,7 @@
 ## Not shown
 
 - **No test with people.** A [ten-minute test](protocol-usertest.md) is ready and nobody has taken it. We do not know whether showing origins changes what a person believes, shares or reports.
-- **Little real data.** Emails, departments and networks are invented. [Three experiments](results-external.md) use replies, posts and book lists of other people, and only totals are kept. No business email, no links checked by people.
+- **Little real data.** Emails, departments and networks are invented. [Five experiments](results-external.md) use replies, posts, book lists, news stories and short answers of other people, and only totals are kept. No business email, no links checked by people.
 - **No outside review.** Every check was made inside the project, and a second program is not a second person.
 
 ## Where the tools fail

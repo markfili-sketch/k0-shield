@@ -37,6 +37,8 @@
 | EXP-6 to EXP-9, networks | Protocols, main runs, second implementations ([results](results-networks.md)) | Done. K-theory negative again |
 | EXP-10, early alarm | Protocol, main run, second implementation of all of it | Done. Condition on worse records failed |
 | EXP-11 to EXP-13, outside data | Protocol frozen after a pilot, main runs, second program (not for the filter itself) | Done, mixed ([results](results-external.md)) |
+| EXP-14, evidence in real stories | Protocol frozen after a pilot, main run, second program without the intervals | Done. One prediction wrong ([results](results-exp14.md)) |
+| EXP-15, joining equal texts | Protocol frozen before the test, main run, second program | Done, negative. Off by default ([results](results-exp15.md)) |
 | Hostile texts in the prompt | 19 attacks, in Python and in the page | Done. Lowers the risk, does not remove it |
 | Demo | Real browser: values, keyboard, phone width, dark mode, no network request | Done in the engines of Chrome, Firefox and Safari |
 | Paper | Numbers compared with the results by a test | Draft, self-review |
