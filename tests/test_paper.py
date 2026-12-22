@@ -140,6 +140,18 @@ def test_experiments_6_and_11_to_13():
     assert f"{share(main)} repeat the text" in PAPER and f"and {share(same)} when it must be identical" in PAPER
 
 
+def test_experiment_14():
+    r = read("exp14-main/analysis.json")
+    assert (f"{100 * r['share']:.0f}% do ({r['agreeing replies with evidence']} of {r['replies that agree']}, "
+            f"interval {100 * r['share_low']:.0f}% to {100 * r['share_high']:.0f}%)") in PAPER
+    assert f"with chance {r['auc']['origins']:.2f} (0.45 to 0.67" in PAPER
+    counts = r["stories with an outcome"]
+    assert f"With {counts['true']} true and {counts['false']} false stories" in PAPER
+    readme = (ROOT / "README.md").read_text()
+    assert f"In {r['stories']} real stories, {100 * r['share']:.0f}% of the agreeing replies" in readme
+    assert f"In {sum(counts.values())} news stories" in readme
+
+
 def test_experiment_10():
     with open(ROOT / "results/exp10-main/early.csv") as file:
         rows = {(r["domain"], r["quality"], r["score"]): r for r in csv.DictReader(file)}

@@ -1,6 +1,6 @@
 # Repetition or Confirmation? Origins, Networks and a Negative Result for K-Theory
 
-**Markiyan Filipchuk**, K₀ Lab ([k0lab.com](https://k0lab.com)). Draft of version 2, 22 December 2026. Not peer reviewed. Most data are synthetic, and three experiments use data of other people.
+**Markiyan Filipchuk**, K₀ Lab ([k0lab.com](https://k0lab.com)). Draft of version 2, 22 December 2026. Not peer reviewed. Most data are synthetic, and four experiments use data of other people.
 
 ## Abstract
 
@@ -16,7 +16,7 @@ start with the people who connect groups depends on the network, and a second or
 
 Version 2 adds six simulated experiments. K-theory fails again on directed and on uneven networks. When people differ, random checkers are much weaker than the third experiment suggested, and the best connected people are the ones who should check. An alarm on origins rings earlier than one on volume, but becomes unsafe when disguised copies grow more common. A language filter built on rules fails in English and in Italian.
 
-Three experiments use data of other people. The filter fails again on labels given by people. Two thirds of 28,814 reported posts recorded as originals repeat the text of another account. On 100 books, counting origins finds the truth no more often than counting voices, as far as we can show. Effectiveness with real people has not been tested, and we claim no protection.
+Four experiments use data of other people. The filter fails again on labels given by people. Two thirds of 28,814 reported posts recorded as originals repeat the text of another account. On 100 books, counting origins finds the truth no more often than counting voices, as far as we can show. In 137 stories on Twitter most agreeing replies cite some evidence, against our prediction, and the number of origins does not separate true stories from false ones. Effectiveness with real people has not been tested, and we claim no protection.
 
 ## 1. Question
 
@@ -224,9 +224,9 @@ checking at random and 20% cross-group ties, an echo still reaches 3% of them in
 **Triangles or distance (6).** Earlier studies changed both at once. In 600 sets of four networks each person kept the same number of ties into every group, and only the arrangement changed. At 20% cross-group ties more triangles inside groups add 4.0 points of cascades (3.8 to 4.2) and
 a longer mean distance removes 1.2 (0.9 to 1.4). At 10% a longer distance *adds* 2.3 points (1.4 to 3.3), and nothing can be claimed for triangles. The effects are small, and distance has no fixed sign.
 
-## 11. Experiments 11 to 13: data of other people
+## 11. Experiments 11 to 14: data of other people
 
-So far everything was invented here. These three use texts, labels and records from outside, with a protocol frozen after a pilot ([terms and protocol](../docs/protocol-external.md), [full results](../docs/results-external.md)). Only totals are in the
+So far everything was invented here. These four use texts, labels and records from outside, with a protocol frozen after a pilot ([terms and protocol](../docs/protocol-external.md), [results of 11 to 13](../docs/results-external.md), [results of 14](../docs/results-exp14.md)). Only totals are in the
 repository.
 
 **The filter on labels given by people (11).** On 4,186 replies from 264 Twitter discussions about rumours, only 13% of the replies support the rumour. The frozen filter counts 3.0% of the others as confirmations (up to 4.1%) but finds only 10.8% of the confirmations. So
@@ -238,10 +238,14 @@ would record 3,982 origins. This is the error that experiment 2 found most harmf
 **Counting origins to find the truth (13).** Online bookstores list the authors of a book, often wrongly. On 100 books checked by hand, the list with most *origins* is right 82.8% of the time and the list with most stores 80.0%. The interval of the difference goes from −0.5 to 6.5 points, so
 **no benefit is shown**. Joining too many stores into one origin does harm.
 
+**Evidence in the replies (14).** In 137 English stories on Twitter other researchers marked which tweets cite evidence. We had predicted that at most 30% of the agreeing replies would. **We were wrong:** 63% do (408 of 645, interval 57% to 70%). So an agreeing reply is not always an echo, and treating
+every reply as a copy loses real sources. But the number of documented origins does not tell true stories from false ones: a true story has the higher count with chance 0.56 (0.45 to 0.67, where 0.5 is a coin toss). With 61 true and 29 false stories only a large difference could be seen. Nobody
+checked the evidence itself, and the discussions largely overlap with those of experiment 11.
+
 ## 12. Limits
 
 - **Nobody has tested this with people.** We do not know whether seeing $U$ changes a decision. K0 Shield is a laboratory and a set of tools, not a proven defence.
-- Experiments 1 to 10 use synthetic data. Experiments 11 to 13 use outside data for three parts only, and none of it is business email. Real chains must be reconstructed, and that is the hard part. Our checkers always see true origins, the best case.
+- Experiments 1 to 10 use synthetic data. Experiments 11 to 14 use outside data for a few parts only, and none of it is business email. Real chains must be reconstructed, and that is the hard part. Our checkers always see true origins, the best case.
 - Ten accounts run by one person look like ten origins.
 - Experiments 1 and 9 cover networks of 200 people and one rule of spreading. They do not say that K-theory is useless for networks in general.
 - Experiment 4 has two simple careless forgers. Others may leave different traces, or none.
@@ -253,7 +257,7 @@ would record 3,982 origins. This is the error that experiment 2 found most harmf
 `make exp1` to `make exp10` repeat the experiments and compare the files (experiment 5 has its [own steps](../docs/language.md#use-and-reproduction)). A second implementation, which shares only the network generator and the recipe of the starting positions, checked all 6,600 networks for the algebra, 40 networks
 (61,440 runs) for the spreading of experiment 1, and all 198,000 runs of experiment 3. Experiments 2, 4 and 10 have a second implementation that shares only the recipe of the random draws. It gives the same numbers, apart from the bootstrap intervals, which it leaves out, and
 the logistic model of experiment 2, whose alarm rates agree within 0.8 points because the first program stopped its solver early.
-Experiments 6 to 9 have [their own checks](../docs/results-networks.md#checks). Experiments 11 to 13 need [data that we do not distribute](../docs/results-external.md#reproduction), and a second program agrees on their counts. The rules of the language filter have no second implementation. The numbers in this text are compared with the
+Experiments 6 to 9 have [their own checks](../docs/results-networks.md#checks). Experiments 11 to 14 need [data that we do not distribute](../docs/results-external.md#reproduction), and a second program agrees on their counts. The rules of the language filter have no second implementation. The numbers in this text are compared with the
 saved results by `tests/test_paper.py`.
 
 ## References
