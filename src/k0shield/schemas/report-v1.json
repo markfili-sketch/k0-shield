@@ -1,0 +1,177 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 2 output, stage 4 input: measures with their states",
+ "type": "object",
+ "properties": {
+  "version": {
+   "const": 1
+  },
+  "domain": {
+   "enum": [
+    "cyber",
+    "information"
+   ]
+  },
+  "filter": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "windows": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "window": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "measures": {
+      "type": "object",
+      "properties": {
+       "N": {
+        "$ref": "#/$defs/value"
+       },
+       "U": {
+        "$ref": "#/$defs/value"
+       },
+       "U_low": {
+        "$ref": "#/$defs/value"
+       },
+       "U_high": {
+        "$ref": "#/$defs/value"
+       },
+       "traced": {
+        "$ref": "#/$defs/value"
+       },
+       "H_G": {
+        "$ref": "#/$defs/value"
+       },
+       "H_S": {
+        "$ref": "#/$defs/value"
+       },
+       "V": {
+        "$ref": "#/$defs/value"
+       },
+       "C": {
+        "$ref": "#/$defs/value"
+       },
+       "reactions": {
+        "$ref": "#/$defs/value"
+       }
+      },
+      "required": [
+       "N",
+       "U",
+       "U_low",
+       "U_high",
+       "traced",
+       "H_G",
+       "H_S",
+       "V",
+       "C",
+       "reactions"
+      ],
+      "additionalProperties": false
+     },
+     "priority_action": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string",
+        "minLength": 1
+       },
+       "contact": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1
+        },
+        "maxItems": 2
+       }
+      },
+      "required": [
+       "text",
+       "contact"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "required": [
+     "window",
+     "measures",
+     "priority_action"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "version",
+  "domain",
+  "filter",
+  "windows"
+ ],
+ "additionalProperties": false,
+ "$defs": {
+  "value": {
+   "type": "object",
+   "properties": {
+    "value": {},
+    "state": {
+     "enum": [
+      "observed",
+      "derived",
+      "estimated",
+      "heuristic",
+      "missing"
+     ]
+    },
+    "note": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "value",
+    "state",
+    "note"
+   ],
+   "additionalProperties": false,
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "state": {
+        "const": "missing"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "value": {
+        "type": "null"
+       },
+       "note": {
+        "minLength": 1
+       }
+      }
+     },
+     "else": {
+      "properties": {
+       "value": {
+        "not": {
+         "type": "null"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

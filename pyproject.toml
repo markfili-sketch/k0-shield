@@ -13,10 +13,13 @@ dependencies = []
 
 [project.optional-dependencies]
 lab = ["numpy", "scipy", "scikit-learn", "python-flint", "matplotlib"]
-test = ["pytest", "networkx"]
+test = ["pytest", "networkx", "jsonschema"]
 
 [project.scripts]
 k0-shield = "k0shield.cli:main"
+
+[tool.setuptools.package-data]
+k0shield = ["schemas/*.json"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

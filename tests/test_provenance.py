@@ -142,7 +142,7 @@ def test_episodes():
 
 def test_command_line(capsys, tmp_path):
     assert cli.main(["measure", str(EXAMPLES / "emails.json"), "--json"]) == 0
-    first, second = json.loads(capsys.readouterr().out)
+    first, second = json.loads(capsys.readouterr().out)["windows"]
     assert first["measures"]["N"]["value"] == 100 and first["measures"]["U"]["value"] == 1
     assert second["measures"]["N"]["value"] == 10 and second["measures"]["U"]["value"] == 10
     assert cli.main(["measure", str(EXAMPLES / "news.json")]) == 0
