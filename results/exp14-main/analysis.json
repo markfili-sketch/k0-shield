@@ -1,0 +1,76 @@
+{
+ "pilot": false,
+ "stories": 137,
+ "outcomes": {
+  "true": 61,
+  "false": 30,
+  "open": 46
+ },
+ "supporting first tweets": 277,
+ "their evidence": {
+  "points to a source": 197,
+  "none that can be followed": 39,
+  "own": 41
+ },
+ "replies with a label": 4300,
+ "replies that agree": 645,
+ "agreeing replies with evidence": 408,
+ "share": 0.63256,
+ "share_low": 0.57097,
+ "share_high": 0.69834,
+ "stories with an outcome": {
+  "true": 61,
+  "false": 29
+ },
+ "mean": {
+  "messages": {
+   "true": 7.13115,
+   "false": 5.34483
+  },
+  "first tweets": {
+   "true": 2.18033,
+   "false": 1.93103
+  },
+  "origins": {
+   "true": 1.21311,
+   "false": 0.89655
+  },
+  "own evidence": {
+   "true": 0.31148,
+   "false": 0.31034
+  },
+  "open": {
+   "true": 0.95082,
+   "false": 1.03448
+  }
+ },
+ "auc": {
+  "messages": 0.5407,
+  "first tweets": 0.53816,
+  "origins": 0.56218,
+  "own evidence": 0.51724,
+  "open": 0.47456
+ },
+ "auc of origins, interval": [
+  0.45223,
+  0.66563
+ ],
+ "origins minus other": {
+  "messages": {
+   "mean": 0.02148,
+   "low": -0.10119,
+   "high": 0.14613
+  },
+  "first tweets": {
+   "mean": 0.02402,
+   "low": -0.08508,
+   "high": 0.13624
+  }
+ },
+ "conditions": {
+  "origins separate true from false": false,
+  "origins beat first tweets": false,
+  "origins beat messages": false
+ },
+ "at most 30% of agreeing replies have evidence": false
+}

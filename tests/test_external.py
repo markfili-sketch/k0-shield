@@ -68,3 +68,25 @@ def test_results_page_matches_the_saved_results():
     c = load(13)["10 books in common, 0.8 the same"]
     cells = [f"{100 * c[k]['counting origins (U)'] + 1e-9:.1f}%" for k in ("test books", "development books")]
     assert row("**Most origins ($U$)**", *(f"**{v}**" for v in cells))
+
+
+def test_exp14_page_and_rules():
+    from exp14_run import auc, count, kinds, site
+    assert auc(np.array([2., 1, 1, 0]), np.array([True, True, False, False])) == .875
+    assert kinds({"evidentiality": "witnessed, url-given"}) == {"witnessed", "url-given"}
+    link = lambda u: {"entities": {"urls": [{"expanded_url": u}]}}
+    assert site(link("http://www.example.org/a")) == "example.org" and site(link("http://bit.ly/x")) is None
+    story = {"first": [("1", {"witnessed"}, None), ("2", {"url-given"}, "a.org"), ("3", {"url-given"}, "a.org"),
+                       ("4", {"source-quoted"}, None)], "agreed": [set()]}
+    assert count(story) == {"messages": 5, "first tweets": 4, "origins": 2, "own evidence": 1, "open": 1}
+    root = Path(__file__).parents[1]
+    page = (root / "docs/results-exp14.md").read_text(encoding="utf-8")
+    r = json.loads((root / "results/exp14-main/analysis.json").read_text())
+    known, a = r["stories with an outcome"], r["auc"]
+    low, high = r["auc of origins, interval"]
+    for text in (f"{r['share']:.0%}** ({r['agreeing replies with evidence']} of {r['replies that agree']}, "
+                 f"interval {r['share_low']:.0%} to {r['share_high']:.0%})",
+                 f"AUC {a['origins']:.2f}, interval {low:.2f} to {high:.2f}",
+                 f"First tweets {a['first tweets']:.2f}, all supporting messages {a['messages']:.2f}",
+                 f"{known['true']} true and {known['false']} false stories"):
+        assert text in page, text

@@ -82,7 +82,7 @@ We predicted that both conditions would fail, and the second held. So the groups
 | False origins were an assumption of EXP-2 | They are common in one real collection of false posts |
 | Counting origins should help to find the truth | Still not shown |
 
-Still missing: links checked by people (so $C$ stays `missing`), business emails, a test with people, and the complete PHEME data.
+Still missing: links checked by people (so $C$ stays `missing`), business emails and a test with people. The complete PHEME data followed in [EXP-14](results-exp14.md).
 
 ## Reproduction
 
