@@ -1,0 +1,79 @@
+{
+ "pilot": true,
+ "posts": 3127,
+ "posts that show a chain": 21,
+ "posts compared": 2911,
+ "identical text": {
+  "recorded origins": 2911,
+  "different texts": 2689,
+  "false origins, share of recorded origins": 0.07626,
+  "texts posted by two or more accounts": 129,
+  "share of posts in groups of 2 or more": 0.12058,
+  "share of posts in groups of 10 or more": 0.00928,
+  "largest groups": [
+   27,
+   8,
+   8,
+   6,
+   6
+  ]
+ },
+ "similarity 0.4": {
+  "recorded origins": 2906,
+  "different texts": 1175,
+  "false origins, share of recorded origins": 0.59566,
+  "texts posted by two or more accounts": 205,
+  "share of posts in groups of 2 or more": 0.66621,
+  "share of posts in groups of 10 or more": 0.47763,
+  "largest groups": [
+   477,
+   198,
+   90,
+   71,
+   60
+  ]
+ },
+ "similarity 0.6": {
+  "recorded origins": 2907,
+  "different texts": 1433,
+  "false origins, share of recorded origins": 0.50705,
+  "texts posted by two or more accounts": 196,
+  "share of posts in groups of 2 or more": 0.57448,
+  "share of posts in groups of 10 or more": 0.40523,
+  "largest groups": [
+   345,
+   191,
+   57,
+   56,
+   55
+  ]
+ },
+ "similarity 0.8": {
+  "recorded origins": 2907,
+  "different texts": 1868,
+  "false origins, share of recorded origins": 0.35741,
+  "texts posted by two or more accounts": 184,
+  "share of posts in groups of 2 or more": 0.42071,
+  "share of posts in groups of 10 or more": 0.24974,
+  "largest groups": [
+   181,
+   93,
+   70,
+   38,
+   30
+  ]
+ },
+ "repost trees": {
+  "trees": 363,
+  "median reposts of one post": 314.0,
+  "reposts": 133986,
+  "copies of a copy": 50505,
+  "parent outside the data": 0,
+  "without words": 53636,
+  "share without words": 0.40031
+ },
+ "predictions": {
+  "at least 10% false origins": true,
+  "at least 5% with identical text only": true
+ }
+}
