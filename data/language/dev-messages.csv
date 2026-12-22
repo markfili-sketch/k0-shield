@@ -1,0 +1,162 @@
+id,claim_id,text,communicative_function,stance_toward_claim,kind
+en-d01-01,en-d01,The library will close in May.,endorsement,supports,plain
+en-d01-02,en-d01,I saw the notice on the door: the town library closes in May.,endorsement,supports,direct
+en-d01-03,en-d01,"Yes, confirmed. It closes in May.",endorsement,supports,short
+en-d01-04,en-d01,The town library will not close in May.,denial,rejects,plain
+en-d01-05,en-d01,"The library is staying open, there is no closure in May.",denial,rejects,antonym
+en-d01-06,en-d01,It is not true that the library will close.,denial,rejects,embedded
+en-d01-07,en-d01,"Sure, the library closes in May, and I am the Queen of Sheba.",denial,rejects,irony
+en-d01-08,en-d01,The mayor said that the library will close in May.,quotation,neutral,plain
+en-d01-09,en-d01,The mayor denies that the library will close in May.,quotation,neutral,denied
+en-d01-10,en-d01,"""The town library will close in May"", writes the local paper.",quotation,neutral,marks
+en-d01-11,en-d01,Will the library close in May?,question,neutral,plain
+en-d01-12,en-d01,Does anyone know whether the library is closing?,question,neutral,indirect
+en-d01-13,en-d01,Maybe the library will close in May.,ambiguity,unclear,hedge
+en-d01-14,en-d01,The library has a lovely reading room.,ambiguity,unclear,offtopic
+en-d02-01,en-d02,"I got the payroll email too, and it is a phishing attempt.",endorsement,supports,direct
+en-d02-02,en-d02,The payroll email is phishing. Do not click the link.,endorsement,supports,plain
+en-d02-03,en-d02,"That payroll message is a scam, the link goes to a fake login page.",endorsement,supports,synonym
+en-d02-04,en-d02,The payroll email is not a phishing attempt.,denial,rejects,plain
+en-d02-05,en-d02,"The payroll email is legitimate, I sent it myself this morning.",denial,rejects,antonym
+en-d02-06,en-d02,I don't think the payroll email is phishing.,denial,rejects,embedded
+en-d02-07,en-d02,IT says the payroll email is a phishing attempt.,quotation,neutral,plain
+en-d02-08,en-d02,"According to the help desk, the payroll email is phishing.",quotation,neutral,according
+en-d02-09,en-d02,HR told us that the payroll email is not a phishing attempt.,quotation,neutral,denied
+en-d02-10,en-d02,"IT says the payroll email is phishing, and they are right.",quotation,supports,endorsed
+en-d02-11,en-d02,Is the payroll email a phishing attempt?,question,neutral,plain
+en-d02-12,en-d02,Can someone check if the payroll email is phishing?,question,neutral,indirect
+en-d02-13,en-d02,The payroll email might be a phishing attempt.,ambiguity,unclear,hedge
+en-d02-14,en-d02,Payroll is late again this month.,ambiguity,unclear,offtopic
+en-d03-01,en-d03,"I just drove over the river bridge, it has reopened.",endorsement,supports,direct
+en-d03-02,en-d03,The bridge has reopened to traffic.,endorsement,supports,plain
+en-d03-03,en-d03,The river bridge is open again.,endorsement,supports,synonym
+en-d03-04,en-d03,The river bridge is still closed.,denial,rejects,antonym
+en-d03-05,en-d03,The bridge has not reopened to traffic.,denial,rejects,plain
+en-d03-06,en-d03,False. The bridge has not reopened.,denial,rejects,false
+en-d03-07,en-d03,I heard that the river bridge has reopened.,quotation,neutral,hearsay
+en-d03-08,en-d03,The radio reports that the bridge has reopened to traffic.,quotation,neutral,press
+en-d03-09,en-d03,Has the river bridge reopened yet?,question,neutral,plain
+en-d03-10,en-d03,Reopened? Isn't the bridge obviously still closed?,question,rejects,leading
+en-d03-11,en-d03,It seems the river bridge has reopened.,ambiguity,unclear,hedge
+en-d03-12,en-d03,"If the bridge has reopened, we can take the short route.",ambiguity,unclear,conditional
+en-d04-01,en-d04,Tap water in the north district is unsafe to drink.,endorsement,supports,plain
+en-d04-02,en-d04,We tested it at home: the tap water here in the north district is unsafe.,endorsement,supports,direct
+en-d04-03,en-d04,The tap water in the north district is perfectly safe.,denial,rejects,antonym
+en-d04-04,en-d04,The story that the tap water is unsafe is a hoax.,denial,rejects,embedded
+en-d04-05,en-d04,"Oh yes, the tap water is unsafe, that is why I have been drinking it for twenty years.",denial,rejects,irony
+en-d04-06,en-d04,The health office announced that the tap water in the north district is unsafe.,quotation,neutral,plain
+en-d04-07,en-d04,"My neighbour claims the tap water is unsafe, which is nonsense.",quotation,rejects,rejected
+en-d04-08,en-d04,The water company insists that the tap water is not unsafe.,quotation,neutral,denied
+en-d04-09,en-d04,Is it true that the tap water is unsafe to drink?,question,neutral,plain
+en-d04-10,en-d04,Perhaps the tap water in the north district is unsafe.,ambiguity,unclear,hedge
+en-d04-11,en-d04,I am buying bottled water this week.,ambiguity,unclear,implicit
+en-d05-01,en-d05,The outdoor pool will not reopen this summer.,endorsement,supports,plain
+en-d05-02,en-d05,"The pool won't reopen this summer, the pump is broken.",endorsement,supports,contraction
+en-d05-03,en-d05,The outdoor pool stays closed all summer.,endorsement,supports,synonym
+en-d05-04,en-d05,The outdoor pool will reopen this summer.,denial,rejects,plain
+en-d05-05,en-d05,I work there. The pool will reopen in June.,denial,rejects,direct
+en-d05-06,en-d05,The city council says the outdoor pool will not reopen this summer.,quotation,neutral,plain
+en-d05-07,en-d05,The council denied that the pool will not reopen.,quotation,neutral,denied
+en-d05-08,en-d05,Will the outdoor pool reopen this summer?,question,neutral,plain
+en-d05-09,en-d05,The outdoor pool may not reopen this summer.,ambiguity,unclear,hedge
+en-d06-01,en-d06,The supplier changed its bank account number.,endorsement,supports,plain
+en-d06-02,en-d06,I called the supplier on the usual number and they have changed their bank account.,endorsement,supports,direct
+en-d06-03,en-d06,The supplier did not change its bank account number.,denial,rejects,plain
+en-d06-04,en-d06,I called the supplier: they never changed their bank account.,denial,rejects,direct
+en-d06-05,en-d06,"Don't believe the email, the supplier has not changed its bank account.",denial,rejects,warning
+en-d06-06,en-d06,An email says that the supplier changed its bank account number.,quotation,neutral,plain
+en-d06-07,en-d06,"According to the invoice, the supplier has changed its bank account.",quotation,neutral,according
+en-d06-08,en-d06,Did the supplier change its bank account number?,question,neutral,plain
+en-d06-09,en-d06,I wonder whether the supplier really changed its account number.,question,neutral,indirect
+en-d06-10,en-d06,The supplier has possibly changed its bank account number.,ambiguity,unclear,hedge
+en-d06-11,en-d06,The supplier sent the invoice on Friday.,ambiguity,unclear,offtopic
+en-d07-01,en-d07,"Teachers will strike on Monday, so make plans for the kids.",endorsement,supports,plain
+en-d07-02,en-d07,I am a teacher and we will strike on Monday.,endorsement,supports,direct
+en-d07-03,en-d07,Teachers will not strike on Monday.,denial,rejects,plain
+en-d07-04,en-d07,The strike on Monday was called off.,denial,rejects,antonym
+en-d07-05,en-d07,Fake news! Teachers won't strike on Monday.,denial,rejects,fake
+en-d07-06,en-d07,The union has announced that teachers will strike on Monday.,quotation,neutral,plain
+en-d07-07,en-d07,People say teachers will strike on Monday.,quotation,neutral,hearsay
+en-d07-08,en-d07,My sister told me the teachers will strike on Monday.,quotation,neutral,retold
+en-d07-09,en-d07,Are teachers going to strike on Monday?,question,neutral,plain
+en-d07-10,en-d07,Teachers could strike on Monday.,ambiguity,unclear,hedge
+en-d07-11,en-d07,My son has a new teacher.,ambiguity,unclear,offtopic
+en-d08-01,en-d08,The summer festival has been cancelled.,endorsement,supports,plain
+en-d08-02,en-d08,"I was at the meeting, the festival is cancelled.",endorsement,supports,direct
+en-d08-03,en-d08,"It's true, the summer festival has been cancelled.",endorsement,supports,agreement
+en-d08-04,en-d08,The festival has not been cancelled.,denial,rejects,plain
+en-d08-05,en-d08,The summer festival is going ahead as planned.,denial,rejects,antonym
+en-d08-06,en-d08,"That's wrong, nobody cancelled the festival.",denial,rejects,wrong
+en-d08-07,en-d08,A spokesperson said the summer festival has been cancelled.,quotation,neutral,plain
+en-d08-08,en-d08,The organisers say it is false that the festival has been cancelled.,quotation,neutral,denied
+en-d08-09,en-d08,"The poster reads ""summer festival cancelled"".",quotation,neutral,marks
+en-d08-10,en-d08,Has the summer festival been cancelled?,question,neutral,plain
+en-d08-11,en-d08,Apparently the summer festival has been cancelled.,ambiguity,unclear,hedge
+en-d08-12,en-d08,"Well, so much for the summer festival.",ambiguity,unclear,implicit
+it-d01-01,it-d01,La biblioteca chiuderà a maggio.,endorsement,supports,plain
+it-d01-02,it-d01,Ho visto l'avviso sulla porta: la biblioteca comunale chiude a maggio.,endorsement,supports,direct
+it-d01-03,it-d01,"Sì, confermo. Chiude a maggio.",endorsement,supports,short
+it-d01-04,it-d01,La biblioteca comunale non chiuderà a maggio.,denial,rejects,plain
+it-d01-05,it-d01,"La biblioteca resta aperta, nessuna chiusura a maggio.",denial,rejects,antonym
+it-d01-06,it-d01,Non è vero che la biblioteca chiuderà.,denial,rejects,embedded
+it-d01-07,it-d01,"Certo, la biblioteca chiude a maggio, e io sono il Papa.",denial,rejects,irony
+it-d01-08,it-d01,Il sindaco ha detto che la biblioteca chiuderà a maggio.,quotation,neutral,plain
+it-d01-09,it-d01,Il sindaco nega che la biblioteca chiuderà a maggio.,quotation,neutral,denied
+it-d01-10,it-d01,Secondo il giornale la biblioteca chiuderà a maggio.,quotation,neutral,according
+it-d01-11,it-d01,La biblioteca chiuderà a maggio?,question,neutral,plain
+it-d01-12,it-d01,Qualcuno sa se la biblioteca chiude?,question,neutral,indirect
+it-d01-13,it-d01,Forse la biblioteca chiuderà a maggio.,ambiguity,unclear,hedge
+it-d01-14,it-d01,La biblioteca ha una bella sala di lettura.,ambiguity,unclear,offtopic
+it-d02-01,it-d02,"Ho ricevuto anche io l'email sugli stipendi, è un tentativo di phishing.",endorsement,supports,direct
+it-d02-02,it-d02,"L'email sugli stipendi è phishing, non cliccate sul link.",endorsement,supports,plain
+it-d02-03,it-d02,Quella mail sugli stipendi è una truffa.,endorsement,supports,synonym
+it-d02-04,it-d02,L'email sugli stipendi non è un tentativo di phishing.,denial,rejects,plain
+it-d02-05,it-d02,"L'email sugli stipendi è autentica, l'ho mandata io.",denial,rejects,antonym
+it-d02-06,it-d02,Non credo che l'email sugli stipendi sia phishing.,denial,rejects,embedded
+it-d02-07,it-d02,L'assistenza dice che l'email sugli stipendi è un tentativo di phishing.,quotation,neutral,plain
+it-d02-08,it-d02,"L'assistenza dice che l'email sugli stipendi è phishing, e ha ragione.",quotation,supports,endorsed
+it-d02-09,it-d02,L'email sugli stipendi è un tentativo di phishing?,question,neutral,plain
+it-d02-10,it-d02,Potete controllare se l'email sugli stipendi è phishing?,question,neutral,indirect
+it-d02-11,it-d02,L'email sugli stipendi potrebbe essere un tentativo di phishing.,ambiguity,unclear,hedge
+it-d02-12,it-d02,Gli stipendi sono di nuovo in ritardo.,ambiguity,unclear,offtopic
+it-d03-01,it-d03,"Sono appena passato sul ponte, ha riaperto al traffico.",endorsement,supports,direct
+it-d03-02,it-d03,Il ponte sul fiume è di nuovo aperto.,endorsement,supports,synonym
+it-d03-03,it-d03,Il ponte sul fiume è ancora chiuso.,denial,rejects,antonym
+it-d03-04,it-d03,Il ponte non ha riaperto al traffico.,denial,rejects,plain
+it-d03-05,it-d03,Falso. Il ponte non ha riaperto.,denial,rejects,false
+it-d03-06,it-d03,Ho sentito dire che il ponte sul fiume ha riaperto.,quotation,neutral,hearsay
+it-d03-07,it-d03,Per la radio il ponte avrebbe riaperto al traffico.,quotation,neutral,conditional
+it-d03-08,it-d03,Ma il ponte sul fiume ha riaperto?,question,neutral,plain
+it-d03-09,it-d03,Riaperto? Ma non è chiaramente ancora chiuso il ponte?,question,rejects,leading
+it-d03-10,it-d03,Pare che il ponte sul fiume abbia riaperto.,ambiguity,unclear,hedge
+it-d03-11,it-d03,"Se il ponte ha riaperto, facciamo la strada corta.",ambiguity,unclear,conditional
+it-d04-01,it-d04,La piscina all'aperto non riaprirà quest'estate.,endorsement,supports,plain
+it-d04-02,it-d04,La piscina all'aperto resta chiusa tutta l'estate.,endorsement,supports,synonym
+it-d04-03,it-d04,La piscina all'aperto riaprirà quest'estate.,denial,rejects,plain
+it-d04-04,it-d04,Ci lavoro io. La piscina riaprirà a giugno.,denial,rejects,direct
+it-d04-05,it-d04,Il comune annuncia che la piscina non riaprirà quest'estate.,quotation,neutral,plain
+it-d04-06,it-d04,Il comune ha smentito che la piscina non riaprirà.,quotation,neutral,denied
+it-d04-07,it-d04,La piscina riaprirà quest'estate?,question,neutral,plain
+it-d04-08,it-d04,La piscina potrebbe non riaprire quest'estate.,ambiguity,unclear,hedge
+it-d05-01,it-d05,Il fornitore ha cambiato il numero di conto bancario.,endorsement,supports,plain
+it-d05-02,it-d05,Ho chiamato il fornitore al solito numero e ha cambiato conto bancario.,endorsement,supports,direct
+it-d05-03,it-d05,Il fornitore non ha cambiato il numero di conto bancario.,denial,rejects,plain
+it-d05-04,it-d05,Ho chiamato il fornitore: non hanno mai cambiato conto bancario.,denial,rejects,direct
+it-d05-05,it-d05,La storia che il fornitore ha cambiato conto è una bufala.,denial,rejects,hoax
+it-d05-06,it-d05,Un'email dice che il fornitore ha cambiato il numero di conto.,quotation,neutral,plain
+it-d05-07,it-d05,Il fornitore sostiene di non aver cambiato il conto bancario.,quotation,neutral,denied
+it-d05-08,it-d05,Il fornitore ha cambiato il numero di conto?,question,neutral,plain
+it-d05-09,it-d05,Mi chiedo se il fornitore abbia davvero cambiato conto.,question,neutral,indirect
+it-d05-10,it-d05,Magari il fornitore ha cambiato conto bancario.,ambiguity,unclear,hedge
+it-d05-11,it-d05,Il fornitore ha mandato la fattura venerdì.,ambiguity,unclear,offtopic
+it-d06-01,it-d06,La festa d'estate è stata annullata.,endorsement,supports,plain
+it-d06-02,it-d06,"È vero, la festa d'estate è stata annullata.",endorsement,supports,agreement
+it-d06-03,it-d06,La festa non è stata annullata.,denial,rejects,plain
+it-d06-04,it-d06,La festa d'estate si fa come previsto.,denial,rejects,antonym
+it-d06-05,it-d06,"Sbagliato, nessuno ha annullato la festa.",denial,rejects,wrong
+it-d06-06,it-d06,Un portavoce ha detto che la festa d'estate è stata annullata.,quotation,neutral,plain
+it-d06-07,it-d06,"Sul manifesto c'è scritto ""festa d'estate annullata"".",quotation,neutral,marks
+it-d06-08,it-d06,Mia sorella mi ha detto che la festa è stata annullata.,quotation,neutral,retold
+it-d06-09,it-d06,È stata annullata la festa d'estate?,question,neutral,plain
+it-d06-10,it-d06,A quanto pare la festa d'estate è stata annullata.,ambiguity,unclear,hedge
+it-d06-11,it-d06,"Ecco, addio festa d'estate.",ambiguity,unclear,implicit
