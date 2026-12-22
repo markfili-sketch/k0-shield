@@ -24,3 +24,5 @@ tar xjf "$out/pheme/raw/pheme-rumour-scheme-dataset.tar.bz2" -C "$out/pheme/raw"
 curl -fsSL -o "$out/answers.zip" https://s3.amazonaws.com/video.udacity-data.com/topher/2019/January/5c4147f9_data/data.zip
 echo "28a7b734b5b2d85a27c85c5da0885250831bfc6975902bc2b9c270cd21fb9ad3  $out/answers.zip" | sha256sum -c -
 mkdir -p "$out/answers" && unzip -qn "$out/answers.zip" 'data/*' -d "$out/answers"
+# EXP-16: COUNTER, licence CC BY-NC-SA 4.0.
+curl -fsSL -o "$out/counter.parquet" https://huggingface.co/datasets/ucrelnlp/counter/resolve/9ab56bc4d2b1f1e4ec187b7c2c9e0b2bbfd66c92/default/train/0000.parquet
