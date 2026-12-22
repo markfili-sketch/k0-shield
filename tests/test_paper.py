@@ -96,6 +96,25 @@ def test_experiment_5():
             assert text in PAPER
 
 
+def test_experiments_6_to_9():
+    """The paper repeats docs/results-networks.md, which tests/test_results_networks.py checks."""
+    data = read("exp9-main/analysis.json")
+    for regime, name in (("directed", "for directed networks"), ("uneven", "for uneven ones")):
+        g = data[regime]["same family"]["cascade_k2s3"]["B2 to B3"]
+        text = f"({g['low']:.2f} to {g['high']:.2f}) {name}".replace("-0.00)", "0.00)")
+        assert f"{g['gain']:.2f}" in PAPER and text in PAPER
+    h1, h2, _, h4 = read("exp7-main/analysis.json")["primary"].values()
+    assert f"{-h1['mean']:.1f} points of cascades ({-h1['high']:.1f} to {-h1['low']:.1f})" in PAPER
+    assert f"{h2['mean']:.1f} points ({h2['low']:.1f} to {h2['high']:.1f})" in PAPER
+    assert f"up to {h4['mean']:.1f}% of true messages" in PAPER
+    reached = read("exp7-main/followup.json")["mean reached at 20% cross, half check, random order"]
+    assert f"still reaches {reached['lattice same']['mean']:.0f}% of them" in PAPER
+    assert f"but {reached['uneven strong']['mean']:.0f}% when ties" in PAPER
+    r = read("exp8-main/analysis.json")["share 0.2, start 2, go on 1"]
+    assert f"{r['once']['mean']:.1f}% must stop at once" in PAPER
+    assert f"{r['for good']['mean']:.1f}% must stop for good" in PAPER
+
+
 def test_experiment_10():
     with open(ROOT / "results/exp10-main/early.csv") as file:
         rows = {(r["domain"], r["quality"], r["score"]): r for r in csv.DictReader(file)}
